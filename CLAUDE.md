@@ -147,9 +147,6 @@ reports/translation-debug/         # 리포트 출력 (.gitignore)
 | claude-code | Claude Code | Anthropic | github-releases |
 | codex-cli | Codex CLI | OpenAI | github-releases |
 | gemini-cli | Gemini CLI | Google | github-releases |
-| oh-my-claudecode | oh-my-claudecode | Yeachan Heo | github-releases |
-| oh-my-opencode | oh-my-opencode | Yeongyu Kim | github-releases |
-| openclaw | OpenClaw | OpenClaw | github-releases |
 
 ## Coding Conventions
 

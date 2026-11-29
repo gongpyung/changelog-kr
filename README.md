@@ -31,9 +31,6 @@
 | **Claude Code** | Anthropic | GitHub Releases | ✅ |
 | **Codex CLI** | OpenAI | GitHub Releases | ✅ |
 | **Gemini CLI** | Google | GitHub Releases | ✅ |
-| **oh-my-claudecode** | Yeachan Heo | GitHub Releases | ✅ |
-| **oh-my-opencode** | Yeongyu Kim | GitHub Releases | ✅ |
-| **OpenClaw** | OpenClaw | GitHub Releases | ✅ |
 
 > 💡 새로운 서비스 추가를 원하시면 [Issue](https://github.com/gongpyung/changelog-kr/issues)를 열어주세요!
 
@@ -116,10 +113,7 @@ changelog-kr/
 │       ├── claude-code/
 │       │   └── translations/*.json  # 버전별 번역
 │       ├── codex-cli/
-│       ├── gemini-cli/
-│       ├── oh-my-claudecode/
-│       ├── oh-my-opencode/
-│       └── openclaw/
+│       └── gemini-cli/
 ├── 📂 scripts/
 │   ├── build-site.mjs               # 사이트 빌드
 │   ├── detect-new-versions.mjs      # 새 버전 감지
