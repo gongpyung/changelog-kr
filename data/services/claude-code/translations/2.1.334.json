@@ -1,0 +1,1712 @@
+{
+  "version": "2.1.334",
+  "date": "2026-12-01",
+  "parsedAt": "2026-12-03T07:33:24.323Z",
+  "translationStatus": "pending",
+  "entries": [
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)",
+      "translated": "Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Added `/desktop` and `claude --desktop` on Arm computers",
+      "translated": "Windows: Added `/desktop` and `claude --desktop` on Arm computers"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets",
+      "translated": "Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages",
+      "translated": "Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added `placement: \"full\"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its `Client` taking keys from the start",
+      "translated": "Added `placement: \"full\"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its `Client` taking keys from the start"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added `cacheWrite5m`, `cacheWrite1h` and, for Haiku 5.5, `longPrompt` to `modelPricing`, and `cache_write_5m`, `cache_write_1h`, `long_prompt` to gateway `pricing.overrides`; old keys still work",
+      "translated": "Added `cacheWrite5m`, `cacheWrite1h` and, for Haiku 5.5, `longPrompt` to `modelPricing`, and `cache_write_5m`, `cache_write_1h`, `long_prompt` to gateway `pricing.overrides`; old keys still work"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added folder-level REVIEW.md support to `/code-review`: local reviews also follow REVIEW.md files in folders above a committed change",
+      "translated": "Added folder-level REVIEW.md support to `/code-review`: local reviews also follow REVIEW.md files in folders above a committed change"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Gateway: Added `claude gateway --config <file> --check config` to check a config file without starting, and a start now reports a bad managed policy before it connects to Postgres",
+      "translated": "Gateway: Added `claude gateway --config <file> --check config` to check a config file without starting, and a start now reports a bad managed policy before it connects to Postgres"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed requests failing with thinking turned off on models that don't accept turning it off: Claude Code now resends without that setting, so the model may think on those requests",
+      "translated": "Fixed requests failing with thinking turned off on models that don't accept turning it off: Claude Code now resends without that setting, so the model may think on those requests"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed sessions with an mTLS client certificate switching to expired or unusable certificate files on disk after a single temporary HTTP 400 certificate error",
+      "translated": "Fixed sessions with an mTLS client certificate switching to expired or unusable certificate files on disk after a single temporary HTTP 400 certificate error"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed worktrees starting from the wrong branch or local HEAD after Claude moved into another repository, and with `--worktree` in some bare repositories whose default branch isn't `main`",
+      "translated": "Fixed worktrees starting from the wrong branch or local HEAD after Claude moved into another repository, and with `--worktree` in some bare repositories whose default branch isn't `main`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed resuming an unchanged worktree dropping an unpushed commit that only its branch still had",
+      "translated": "Fixed resuming an unchanged worktree dropping an unpushed commit that only its branch still had"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a plugin's SessionStart hook being skipped in terminal and background sessions when the plugin finished loading after the session started; a mod on that event can now hear it twice",
+      "translated": "Fixed a plugin's SessionStart hook being skipped in terminal and background sessions when the plugin finished loading after the session started; a mod on that event can now hear it twice"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed plugins enabled through `--settings` or user settings not loading on the second start of a new machine, including resumed and background sessions",
+      "translated": "Fixed plugins enabled through `--settings` or user settings not loading on the second start of a new machine, including resumed and background sessions"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed sessions stuck behind a gateway that rewrites API errors: an unknown 400 or 422 is silently resent, then without earlier thinking; `CLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBE=1` turns it off",
+      "translated": "Fixed sessions stuck behind a gateway that rewrites API errors: an unknown 400 or 422 is silently resent, then without earlier thinking; `CLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBE=1` turns it off"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed needless auto-compaction, or a false \"Prompt is too long\" error, after a response hit the output token limit before it wrote any text",
+      "translated": "Fixed needless auto-compaction, or a false \"Prompt is too long\" error, after a response hit the output token limit before it wrote any text"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a session failing on every request after Claude called a tool with an input that is not an object",
+      "translated": "Fixed a session failing on every request after Claude called a tool with an input that is not an object"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed most cases of Claude Code exiting when a session holds a message it can't display: that message now shows a placeholder",
+      "translated": "Fixed most cases of Claude Code exiting when a session holds a message it can't display: that message now shows a placeholder"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/context` drawing the compact buffer as used space when auto-compact is off",
+      "translated": "Fixed `/context` drawing the compact buffer as used space when auto-compact is off"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/ide` and auto-connect not finding the editor on Linux hosts with no `ps` installed",
+      "translated": "Fixed `/ide` and auto-connect not finding the editor on Linux hosts with no `ps` installed"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the computer use permissions panel: it now updates as you grant each permission, names your terminal, and opens one window for Accessibility",
+      "translated": "Fixed the computer use permissions panel: it now updates as you grant each permission, names your terminal, and opens one window for Accessibility"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude asking which design system to use for every deck or design after you turned your organization's default design system off for yourself",
+      "translated": "Fixed Claude asking which design system to use for every deck or design after you turned your organization's default design system off for yourself"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "macOS: Fixed `git` failing certificate checks in sandboxed commands when a corporate CA is trusted through the keychain or `NODE_EXTRA_CA_CERTS`",
+      "translated": "macOS: Fixed `git` failing certificate checks in sandboxed commands when a corporate CA is trusted through the keychain or `NODE_EXTRA_CA_CERTS`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed /compact and auto-compact sometimes keeping the model's draft notes in front of the conversation summary",
+      "translated": "Fixed /compact and auto-compact sometimes keeping the model's draft notes in front of the conversation summary"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Fixed a runner or orchestrator hanging forever on a call that never finishes, and a stopped runner staying alive: each call now ends after 60 seconds by default",
+      "translated": "Self-hosted runner: Fixed a runner or orchestrator hanging forever on a call that never finishes, and a stopped runner staying alive: each call now ends after 60 seconds by default"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `prompt.attachment` hooks not being asked again on resume after their plugin was updated",
+      "translated": "Fixed `prompt.attachment` hooks not being asked again on resume after their plugin was updated"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a failing telemetry collector or signal on the Claude apps gateway dropping exports to other collectors and signals and repeatedly delaying model requests",
+      "translated": "Fixed a failing telemetry collector or signal on the Claude apps gateway dropping exports to other collectors and signals and repeatedly delaying model requests"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude plugin update` not saying that a plugin's npm or bun packages could not be installed when the plugin is a folder of its marketplace's repository",
+      "translated": "Fixed `claude plugin update` not saying that a plugin's npm or bun packages could not be installed when the plugin is a folder of its marketplace's repository"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed OTLP/HTTP exports in Claude Desktop sessions still sending an expired sign-in token after the token was renewed",
+      "translated": "Fixed OTLP/HTTP exports in Claude Desktop sessions still sending an expired sign-in token after the token was renewed"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/design-sync` showing no component previews for Storybooks that use CSF factories (`preview.meta`, `meta.story`)",
+      "translated": "Fixed `/design-sync` showing no component previews for Storybooks that use CSF factories (`preview.meta`, `meta.story`)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Remote Control: Fixed it turning back on by itself after you switched it off in `/config` while it showed a sign-in failure",
+      "translated": "Remote Control: Fixed it turning back on by itself after you switched it off in `/config` while it showed a sign-in failure"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the PowerShell permission prompt showing thousands of characters of encoded text when PowerShell couldn't be started",
+      "translated": "Fixed the PowerShell permission prompt showing thousands of characters of encoded text when PowerShell couldn't be started"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/design-sync` refusing to run in a signed-in session after a Claude Code process of this version or later ran on the same machine with an API key",
+      "translated": "Fixed `/design-sync` refusing to run in a signed-in session after a Claude Code process of this version or later ran on the same machine with an API key"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Remote Control and self-hosted runner sessions exiting when a message from their host arrived in two parts",
+      "translated": "Fixed Remote Control and self-hosted runner sessions exiting when a message from their host arrived in two parts"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed @-mentions picked from the menu finding no agent when the agent's name contains \"agent-\"",
+      "translated": "Fixed @-mentions picked from the menu finding no agent when the agent's name contains \"agent-\""
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/cd` not loading the new folder's CLAUDE.md after entering and leaving a worktree",
+      "translated": "Fixed `/cd` not loading the new folder's CLAUDE.md after entering and leaving a worktree"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude -p --resume` failing with no message for a session title that contains a colon",
+      "translated": "Fixed `claude -p --resume` failing with no message for a session title that contains a colon"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude purge` reporting success when the history file is a symlink: it now reports that item as not deleted and says where to remove the prompts",
+      "translated": "Fixed `claude purge` reporting success when the history file is a symlink: it now reports that item as not deleted and says where to remove the prompts"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/export` never finishing after a subagent ran when a mod draws assistant messages",
+      "translated": "Fixed `/export` never finishing after a subagent ran when a mod draws assistant messages"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Stop being ignored for up to a minute in cloud sessions waiting for refreshed credentials",
+      "translated": "Fixed Stop being ignored for up to a minute in cloud sessions waiting for refreshed credentials"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a running workflow's progress not being saved after the session moved to another folder or worktree",
+      "translated": "Fixed a running workflow's progress not being saved after the session moved to another folder or worktree"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `--continue` not restoring the permission mode and worktree of a session that held only slash commands",
+      "translated": "Fixed `--continue` not restoring the permission mode and worktree of a session that held only slash commands"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a branch made with `/branch` under `--agent` losing the agent when resumed",
+      "translated": "Fixed a branch made with `/branch` under `--agent` losing the agent when resumed"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/model` not naming the effort level in screen reader mode",
+      "translated": "Fixed `/model` not naming the effort level in screen reader mode"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed saving a plugin's options turning an untouched list option into one string",
+      "translated": "Fixed saving a plugin's options turning an untouched list option into one string"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed plugin install records: a failed read of the list during an install no longer drops other plugins' records, and project or local installs are recorded for the launch folder after a shell `cd`",
+      "translated": "Fixed plugin install records: a failed read of the list during an install no longer drops other plugins' records, and project or local installs are recorded for the launch folder after a shell `cd`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed hold-to-talk voice dictation losing the last words when Space was pressed or held again while \"Transcribing…\" was showing",
+      "translated": "Fixed hold-to-talk voice dictation losing the last words when Space was pressed or held again while \"Transcribing…\" was showing"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/design-sync` stopping with \"still connecting\" when run as the first prompt (`claude /design-sync`): it now waits up to 10 seconds for the connection",
+      "translated": "Fixed `/design-sync` stopping with \"still connecting\" when run as the first prompt (`claude /design-sync`): it now waits up to 10 seconds for the connection"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/design-sync` refusing to publish large design systems to Claude: it now takes up to 4,080 files, up from 1,024",
+      "translated": "Fixed `/design-sync` refusing to publish large design systems to Claude: it now takes up to 4,080 files, up from 1,024"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `.worktreeinclude` skipping files whose names are not ASCII",
+      "translated": "Fixed `.worktreeinclude` skipping files whose names are not ASCII"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Code Mode drawing tool calls as empty rows, hiding a script's error, and calling a finished script lost after a resume, when a mod adds to or rewrites tool results",
+      "translated": "Fixed Code Mode drawing tool calls as empty rows, hiding a script's error, and calling a finished script lost after a resume, when a mod adds to or rewrites tool results"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Code Mode counting a script's tool calls toward the context size, which caused early compaction, and sending an image or PDF again after the API rejected it",
+      "translated": "Fixed Code Mode counting a script's tool calls toward the context size, which caused early compaction, and sending an image or PDF again after the API rejected it"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Code Mode freezing the terminal while checking a script's `rm` of many files, refusing a hook-allowed MCP skill, and showing an MCP call as called after you pressed Esc at its permission prompt",
+      "translated": "Fixed Code Mode freezing the terminal while checking a script's `rm` of many files, refusing a hook-allowed MCP skill, and showing an MCP call as called after you pressed Esc at its permission prompt"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed subagents in Code Mode failing again in 2.1.333 with \"Agent stalled\" and losing their command when a script ran for more than 10 minutes",
+      "translated": "Fixed subagents in Code Mode failing again in 2.1.333 with \"Agent stalled\" and losing their command when a script ran for more than 10 minutes"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed some cases of Code Mode scripts overwriting an outside edit of a file after `/compact`",
+      "translated": "Fixed some cases of Code Mode scripts overwriting an outside edit of a file after `/compact`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed settings changes going unnoticed when the file was replaced just as Claude Code began watching it",
+      "translated": "Fixed settings changes going unnoticed when the file was replaced just as Claude Code began watching it"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed MCP servers causing high CPU use when they ask for a zero retry delay and keep closing their event stream, and memory growing each time a connection drops and reconnects",
+      "translated": "Fixed MCP servers causing high CPU use when they ask for a zero retry delay and keep closing their event stream, and memory growing each time a connection drops and reconnects"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Fixed official plugin marketplace updates failing when another program briefly held one of its files",
+      "translated": "Windows: Fixed official plugin marketplace updates failing when another program briefly held one of its files"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed one-line JSON tool output not expanding on click in fullscreen mode",
+      "translated": "Fixed one-line JSON tool output not expanding on click in fullscreen mode"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed several Skill calls in one reply each re-sending the agent list and MCP server instructions",
+      "translated": "Fixed several Skill calls in one reply each re-sending the agent list and MCP server instructions"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Vim mode's `p`, `x`, `s`, `r`, `~`, text objects and Visual-mode edits breaking an image or pasted-text placeholder, which dropped its content from the prompt",
+      "translated": "Fixed Vim mode's `p`, `x`, `s`, `r`, `~`, text objects and Visual-mode edits breaking an image or pasted-text placeholder, which dropped its content from the prompt"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Vim mode keys acting unlike Vim: `b` skipping empty lines, `db` joining lines, `dF` taking an extra character, `ci\"` at escaped quotes, `;` after `t`, and arrow keys after `r` or `f`",
+      "translated": "Fixed Vim mode keys acting unlike Vim: `b` skipping empty lines, `db` joining lines, `dF` taking an extra character, `ci\"` at escaped quotes, `;` after `t`, and arrow keys after `r` or `f`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Markdown table borders out of line when a cell holds a tab, an ideographic space or a no-break space, and MCP tool results out of line when their keys have wide characters",
+      "translated": "Fixed Markdown table borders out of line when a cell holds a tab, an ideographic space or a no-break space, and MCP tool results out of line when their keys have wide characters"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the cursor landing one character off on wrapped prompt lines that start with a full-width space",
+      "translated": "Fixed the cursor landing one character off on wrapped prompt lines that start with a full-width space"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed MCP forms blocking Accept after a valid pick, a pasted date such as “tomorrow” staying marked invalid, and a typed date being replaced by an older answer",
+      "translated": "Fixed MCP forms blocking Accept after a valid pick, a pasted date such as “tomorrow” staying marked invalid, and a typed date being replaced by an older answer"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the reason being left out when an Agent SDK `PreCompact` callback hook blocks a compaction",
+      "translated": "Fixed the reason being left out when an Agent SDK `PreCompact` callback hook blocks a compaction"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the git commands printed by `claude plugin tag` failing when the repository path has a space",
+      "translated": "Fixed the git commands printed by `claude plugin tag` failing when the repository path has a space"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude plugin details` not listing agents that `plugin.json` names by file (anthropics/claude-code#99999)",
+      "translated": "Fixed `claude plugin details` not listing agents that `plugin.json` names by file (anthropics/claude-code#99999)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/memory` naming `~/.claude/CLAUDE.md` when `CLAUDE_CONFIG_DIR` points elsewhere (anthropics/claude-code#113013)",
+      "translated": "Fixed `/memory` naming `~/.claude/CLAUDE.md` when `CLAUDE_CONFIG_DIR` points elsewhere (anthropics/claude-code#113013)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed missing checkboxes on task list items that start with a heading, quote, list or code block",
+      "translated": "Fixed missing checkboxes on task list items that start with a heading, quote, list or code block"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the Grep tool's description naming an `include` parameter that doesn't exist (anthropics/claude-code#112938)",
+      "translated": "Fixed the Grep tool's description naming an `include` parameter that doesn't exist (anthropics/claude-code#112938)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the LSP tool showing results from git-ignored files with non-ASCII names, and wrong paths on Windows for servers that encode the drive colon as `%3A`; ignored files are now left out there too",
+      "translated": "Fixed the LSP tool showing results from git-ignored files with non-ASCII names, and wrong paths on Windows for servers that encode the drive colon as `%3A`; ignored files are now left out there too"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/stats` leaving out today where daylight saving time skips midnight, and showing no models after switching date range while scrolled",
+      "translated": "Fixed `/stats` leaving out today where daylight saving time skips midnight, and showing no models after switching date range while scrolled"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed files that start with a UTF-8 byte-order mark being misread: `.mcp.json` in `/team-onboarding`, custom themes, a plugin's `.lsp.json` and `claude gateway`'s managed settings",
+      "translated": "Fixed files that start with a UTF-8 byte-order mark being misread: `.mcp.json` in `/team-onboarding`, custom themes, a plugin's `.lsp.json` and `claude gateway`'s managed settings"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed colors being lost in command output (some 256-color and true colors, or any sent with underline) and, for colors written with colons, on the later lines of a multi-line status line",
+      "translated": "Fixed colors being lost in command output (some 256-color and true colors, or any sent with underline) and, for colors written with colons, on the later lines of a multi-line status line"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/plugin list` marking a working plugin as \"couldn't load\" when a namesake from another marketplace failed, and a disabled favorite being listed twice in the Installed tab",
+      "translated": "Fixed `/plugin list` marking a working plugin as \"couldn't load\" when a namesake from another marketplace failed, and a disabled favorite being listed twice in the Installed tab"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/hooks` showing no hooks for an event whose plugin hooks have a matcher it does not take",
+      "translated": "Fixed `/hooks` showing no hooks for an event whose plugin hooks have a matcher it does not take"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a stray icon and misaligned row in the `/` menu for commands named `agent-*`, `file-*`, `mcp-resource-*` or `mcp-template*` (anthropics/claude-code#73911)",
+      "translated": "Fixed a stray icon and misaligned row in the `/` menu for commands named `agent-*`, `file-*`, `mcp-resource-*` or `mcp-template*` (anthropics/claude-code#73911)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/remote-env` reporting success when the setting couldn't be saved",
+      "translated": "Fixed `/remote-env` reporting success when the setting couldn't be saved"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed path suggestions, in the prompt and the `/add-dir` dialog, showing results for older text over what you typed since",
+      "translated": "Fixed path suggestions, in the prompt and the `/add-dir` dialog, showing results for older text over what you typed since"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed stream-json input: a user message whose `uuid` is null is handled as one without a uuid",
+      "translated": "Fixed stream-json input: a user message whose `uuid` is null is handled as one without a uuid"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed scheduled tasks with a cron step over 59 minutes or 23 hours being listed with an interval they do not run at",
+      "translated": "Fixed scheduled tasks with a cron step over 59 minutes or 23 hours being listed with an interval they do not run at"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed sign-in waiting forever when its sign-in page could not be shown",
+      "translated": "Fixed sign-in waiting forever when its sign-in page could not be shown"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed voice dictation falling back to English when the language is Norwegian Bokmål or Nynorsk",
+      "translated": "Fixed voice dictation falling back to English when the language is Norwegian Bokmål or Nynorsk"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed full-width digits not choosing an option in questions with previews",
+      "translated": "Fixed full-width digits not choosing an option in questions with previews"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed importing MCP servers from Claude Desktop giving two servers the same name",
+      "translated": "Fixed importing MCP servers from Claude Desktop giving two servers the same name"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed WebFetch not converting pages whose content type is written in capitals, and reporting \"Command failed with no output\" when it could not connect to a host with several addresses",
+      "translated": "Fixed WebFetch not converting pages whose content type is written in capitals, and reporting \"Command failed with no output\" when it could not connect to a host with several addresses"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude auth status` reversing Hebrew and Arabic folder names, which left the VS Code session history empty (anthropics/claude-code#99816)",
+      "translated": "Fixed `claude auth status` reversing Hebrew and Arabic folder names, which left the VS Code session history empty (anthropics/claude-code#99816)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude -p --continue` exiting with no message when the previous conversation could not be loaded",
+      "translated": "Fixed `claude -p --continue` exiting with no message when the previous conversation could not be loaded"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Bash reporting a failure when a grep, rg, diff or git diff with a variable set before it, such as `LC_ALL=C grep`, finds no match, except after `&&`",
+      "translated": "Fixed Bash reporting a failure when a grep, rg, diff or git diff with a variable set before it, such as `LC_ALL=C grep`, finds no match, except after `&&`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `CwdChanged` and `FileChanged` hooks: `watchPaths` from HTTP hooks being ignored, and a slower hook from an earlier `cd` replacing the paths of a later one",
+      "translated": "Fixed `CwdChanged` and `FileChanged` hooks: `watchPaths` from HTTP hooks being ignored, and a slower hook from an earlier `cd` replacing the paths of a later one"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed agent team messages showing \"[invalid id]\" as the pane ID under cmux (anthropics/claude-code#112605)",
+      "translated": "Fixed agent team messages showing \"[invalid id]\" as the pane ID under cmux (anthropics/claude-code#112605)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/insights` failing when a saved session contains a tool call with no name (anthropics/claude-code#101933)",
+      "translated": "Fixed `/insights` failing when a saved session contains a tool call with no name (anthropics/claude-code#101933)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Read numbering a file's lines from 0 when it is called with offset 0",
+      "translated": "Fixed Read numbering a file's lines from 0 when it is called with offset 0"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the Agent SDK blaming a libc mismatch when `cwd` does not exist (anthropics/claude-code#97275)",
+      "translated": "Fixed the Agent SDK blaming a libc mismatch when `cwd` does not exist (anthropics/claude-code#97275)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Glob and Grep finding nothing for a pattern that starts with `./`, and Grep for a list with a brace pattern, such as `*.{ts,tsx},*.js`",
+      "translated": "Fixed Glob and Grep finding nothing for a pattern that starts with `./`, and Grep for a list with a brace pattern, such as `*.{ts,tsx},*.js`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed wrong line numbers after the first change in the snippet Claude is given when a file it read changes on disk",
+      "translated": "Fixed wrong line numbers after the first change in the snippet Claude is given when a file it read changes on disk"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a user's shell alias named `hash` or `typeset` running in every Bash command (anthropics/claude-code#101498)",
+      "translated": "Fixed a user's shell alias named `hash` or `typeset` running in every Bash command (anthropics/claude-code#101498)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a plugin from a claude.ai-hosted marketplace refusing to update or download again in another project where it was enabled",
+      "translated": "Fixed a plugin from a claude.ai-hosted marketplace refusing to update or download again in another project where it was enabled"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the Bedrock setup's profile picker listing `[services …]` and other sections of `~/.aws/config` that are not profiles",
+      "translated": "Fixed the Bedrock setup's profile picker listing `[services …]` and other sections of `~/.aws/config` that are not profiles"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed nested braces in a rule's or skill's `paths` (such as `src/{a,b/{c,d}}/*.ts`) expanding wrongly, so some of the files they name never matched",
+      "translated": "Fixed nested braces in a rule's or skill's `paths` (such as `src/{a,b/{c,d}}/*.ts`) expanding wrongly, so some of the files they name never matched"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed NotebookEdit reporting a markdown cell as a code cell to hooks and SDK hosts",
+      "translated": "Fixed NotebookEdit reporting a markdown cell as a code cell to hooks and SDK hosts"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Read sending a notebook's output image with the wrong format when its bytes don't match its saved type",
+      "translated": "Fixed Read sending a notebook's output image with the wrong format when its bytes don't match its saved type"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `${user_config.KEY}` in plugin skills and agents not using the option's declared default",
+      "translated": "Fixed `${user_config.KEY}` in plugin skills and agents not using the option's declared default"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed an agents view row going back to \"needs input\" when a suggested reply was saved while its question was being answered",
+      "translated": "Fixed an agents view row going back to \"needs input\" when a suggested reply was saved while its question was being answered"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude Code hanging after the worktree exit question when a later step failed",
+      "translated": "Fixed Claude Code hanging after the worktree exit question when a later step failed"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the LSP tool giving the line of an annotation or comment instead of the symbol's name",
+      "translated": "Fixed the LSP tool giving the line of an annotation or comment instead of the symbol's name"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed /resume renaming or previewing the wrong session after collapsing and reopening its group",
+      "translated": "Fixed /resume renaming or previewing the wrong session after collapsing and reopening its group"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `--tmux` and `--worktree` after `--`, or as another flag's value, being read as flags (anthropics/claude-code#111498)",
+      "translated": "Fixed `--tmux` and `--worktree` after `--`, or as another flag's value, being read as flags (anthropics/claude-code#111498)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a background session's status being undone by a `/clear` or `/cd` saved at the same moment",
+      "translated": "Fixed a background session's status being undone by a `/clear` or `/cd` saved at the same moment"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed teammates and TaskCompleted hooks getting a task's old subject or description when the same update changes it",
+      "translated": "Fixed teammates and TaskCompleted hooks getting a task's old subject or description when the same update changes it"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed pasted text being swallowed when a key chord such as Ctrl+X was waiting for its second key",
+      "translated": "Fixed pasted text being swallowed when a key chord such as Ctrl+X was waiting for its second key"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a false \"matches no known tool\" warning for `Cd(...)` deny rules (anthropics/claude-code#104546)",
+      "translated": "Fixed a false \"matches no known tool\" warning for `Cd(...)` deny rules (anthropics/claude-code#104546)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed IDE diagnostics being lost for a whole turn when the IDE's reply contained a malformed entry",
+      "translated": "Fixed IDE diagnostics being lost for a whole turn when the IDE's reply contained a malformed entry"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed an agent team teammate no longer showing that it waits for its lead's approval when an earlier tool call of the same turn was answered first",
+      "translated": "Fixed an agent team teammate no longer showing that it waits for its lead's approval when an earlier tool call of the same turn was answered first"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed LSP tool calls wrongly reporting no server for a file during a plugin reload, and plugin language servers that list an upper-case extension such as `.R` getting documents as plain text",
+      "translated": "Fixed LSP tool calls wrongly reporting no server for a file during a plugin reload, and plugin language servers that list an upper-case extension such as `.R` getting documents as plain text"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Edit writing curly quotes into code when the text it replaced was given with a `\\u2019`-style escape",
+      "translated": "Fixed Edit writing curly quotes into code when the text it replaced was given with a `\\u2019`-style escape"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a freeze when opening the transcript after tool output with very deeply nested JSON",
+      "translated": "Fixed a freeze when opening the transcript after tool output with very deeply nested JSON"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed skills not reloading when their folder is located under a `.git` directory",
+      "translated": "Fixed skills not reloading when their folder is located under a `.git` directory"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed /teleport, /autofix-pr and cloud agents asking you to log in right after your login was refreshed",
+      "translated": "Fixed /teleport, /autofix-pr and cloud agents asking you to log in right after your login was refreshed"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a cloud session's worker skipping SessionEnd hooks when its session was archived",
+      "translated": "Fixed a cloud session's worker skipping SessionEnd hooks when its session was archived"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed files attached to the message Claude was working on, other than images, going missing when a cloud session moved to a new container mid-turn",
+      "translated": "Fixed files attached to the message Claude was working on, other than images, going missing when a cloud session moved to a new container mid-turn"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed sessions with more than 4,096 skills resending the skill list and losing prompt cache on every resume",
+      "translated": "Fixed sessions with more than 4,096 skills resending the skill list and losing prompt cache on every resume"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed some plugin installs using far more disk space than the plugin needs: past a limit, the plugin is now refused with an error",
+      "translated": "Fixed some plugin installs using far more disk space than the plugin needs: past a limit, the plugin is now refused with an error"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed macOS's dialog for installing the developer tools opening when a mod runs git on a Mac that doesn't have them",
+      "translated": "Fixed macOS's dialog for installing the developer tools opening when a mod runs git on a Mac that doesn't have them"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved Claude apps gateway logs: fewer warnings when Postgres or an upstream is down, none when a client disconnects before the reply starts, and the model in some refused requests' audit rows",
+      "translated": "Improved Claude apps gateway logs: fewer warnings when Postgres or an upstream is down, none when a client disconnects before the reply starts, and the model in some refused requests' audit rows"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved the account email check: it now also refuses your git email as a client's identity, and runs with an API key, Bedrock or Google Cloud's Agent Platform; disable the Privacy plugin to stop it",
+      "translated": "Improved the account email check: it now also refuses your git email as a client's identity, and runs with an API key, Bedrock or Google Cloud's Agent Platform; disable the Privacy plugin to stop it"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved the Claude apps gateway to warn at startup when a managed MCP server holds a `${...}` placeholder that Claude Code would send as written",
+      "translated": "Improved the Claude apps gateway to warn at startup when a managed MCP server holds a `${...}` placeholder that Claude Code would send as written"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved adding a GitHub event to a cloud scheduled task: Claude now knows the request's fields and events, so fewer attempts fail",
+      "translated": "Improved adding a GitHub event to a cloud scheduled task: Claude now knows the request's fields and events, so fewer attempts fail"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed auto-compact's per-model auto setting to near 400K on most current 1M models, `-p` and SDK runs too (rolling out; on now with third-party providers or telemetry off); see `/autocompact`",
+      "translated": "Changed auto-compact's per-model auto setting to near 400K on most current 1M models, `-p` and SDK runs too (rolling out; on now with third-party providers or telemetry off); see `/autocompact`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed Grep to apply fewer ignore files in some sessions, so it can show files that they used to hide",
+      "translated": "Changed Grep to apply fewer ignore files in some sessions, so it can show files that they used to hide"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed managed `PostToolUse` hooks so that when a tool can't use a rewrite, Claude gets an error that says so; return the tool's own output shape to keep the rewrite",
+      "translated": "Changed managed `PostToolUse` hooks so that when a tool can't use a rewrite, Claude gets an error that says so; return the tool's own output shape to keep the rewrite"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `--system-prompt` with a `__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__` line on Bedrock, Agent Platform, Foundry, gateways or with experimental betas off: the text above it gets its own cache breakpoint",
+      "translated": "Changed `--system-prompt` with a `__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__` line on Bedrock, Agent Platform, Foundry, gateways or with experimental betas off: the text above it gets its own cache breakpoint"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed the survey's question on sharing the session transcript: Yes is now y then Tab",
+      "translated": "Changed the survey's question on sharing the session transcript: Yes is now y then Tab"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `/design-sync` to say why when a session can't publish your design system to Claude, and to publish with telemetry off too",
+      "translated": "Changed `/design-sync` to say why when a session can't publish your design system to Claude, and to publish with telemetry off too"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added an \"Open diff\" link to edit and write permission cards in chats opened from the session list, except in the new look",
+      "translated": "[VSCode] Added an \"Open diff\" link to edit and write permission cards in chats opened from the session list, except in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added Remove, Edit and Send now for queued messages in the new look",
+      "translated": "[VSCode] Added Remove, Edit and Send now for queued messages in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added a Try again button under replies that failed on a server error, overload or lost connection, in the new look",
+      "translated": "[VSCode] Added a Try again button under replies that failed on a server error, overload or lost connection, in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added Quote and Side question for text selected in a reply, as buttons, in the right-click menu and in the Command Palette, in the new look",
+      "translated": "[VSCode] Added Quote and Side question for text selected in a reply, as buttons, in the right-click menu and in the Command Palette, in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added a button in the new look that jumps back to the bottom of the conversation after scrolling up",
+      "translated": "[VSCode] Added a button in the new look that jumps back to the bottom of the conversation after scrolling up"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added a count of changed lines in the chat header and a \"Review Session Changes\" command that open the files Claude edited in a session in one diff tab",
+      "translated": "[VSCode] Added a count of changed lines in the chat header and a \"Review Session Changes\" command that open the files Claude edited in a session in one diff tab"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added Mermaid diagrams in Claude's replies in the new look, with Show source to read their text and a button that opens them in an editor tab",
+      "translated": "[VSCode] Added Mermaid diagrams in Claude's replies in the new look, with Show source to read their text and a button that opens them in an editor tab"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added a box at the start of each scheduled task round in the new look, with its time and prompt",
+      "translated": "[VSCode] Added a box at the start of each scheduled task round in the new look, with its time and prompt"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added \"Turn off new look…\" to the command menu of the new look",
+      "translated": "[VSCode] Added \"Turn off new look…\" to the command menu of the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added Ctrl+Shift+Enter (Cmd+Shift+Enter on macOS) for the \"allow more\" answer of a permission prompt where it asked for a click, and made its ignored-key notices reach VoiceOver sooner",
+      "translated": "[VSCode] Added Ctrl+Shift+Enter (Cmd+Shift+Enter on macOS) for the \"allow more\" answer of a permission prompt where it asked for a click, and made its ignored-key notices reach VoiceOver sooner"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added a row in the new look that shows when Claude is still writing a file, an edit or a command",
+      "translated": "[VSCode] Added a row in the new look that shows when Claude is still writing a file, an edit or a command"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added a dot on the Session history button and a \"Needs input\" label in the history, in the new look, for a session you switched away from that is waiting for you",
+      "translated": "[VSCode] Added a dot on the Session history button and a \"Needs input\" label in the history, in the new look, for a session you switched away from that is waiting for you"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the sign-in screen briefly appearing over a working sign-in after a settings change",
+      "translated": "[VSCode] Fixed the sign-in screen briefly appearing over a working sign-in after a settings change"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed display in the new look: plugin bars and pictures cut off in short panels and wide tabs, the chat jumping under plugin rows, and long chats looking empty while they open",
+      "translated": "[VSCode] Fixed display in the new look: plugin bars and pictures cut off in short panels and wide tabs, the chat jumping under plugin rows, and long chats looking empty while they open"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the diff tab for a proposed edit opening over a chat in an editor tab",
+      "translated": "[VSCode] Fixed the diff tab for a proposed edit opening over a chat in an editor tab"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed a session's automatic title replacing the name being typed while renaming it in the session list",
+      "translated": "[VSCode] Fixed a session's automatic title replacing the name being typed while renaming it in the session list"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed an agent's transcript showing text meant for Claude around its subagent's report in auto mode",
+      "translated": "[VSCode] Fixed an agent's transcript showing text meant for Claude around its subagent's report in auto mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed plugin drawings: links lost keyboard focus and clicks at each redraw, and drawings did not show on `/compact` output or a canceled compaction in the new look",
+      "translated": "[VSCode] Fixed plugin drawings: links lost keyboard focus and clicks at each redraw, and drawings did not show on `/compact` output or a canceled compaction in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed messages looking sent while they waited behind a plugin's question in the new look; they now show as queued and can be edited or removed",
+      "translated": "[VSCode] Fixed messages looking sent while they waited behind a plugin's question in the new look; they now show as queued and can be edited or removed"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the extension's background helper process counting as a session in the `claude_code.session.count` metric and admins' usage analytics",
+      "translated": "[VSCode] Fixed the extension's background helper process counting as a session in the `claude_code.session.count` metric and admins' usage analytics"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed \"Open Claude in Terminal\" missing screen reader mode when showing the updated terms, and screen readers stopping on the separator dots of banners in the new look",
+      "translated": "[VSCode] Fixed \"Open Claude in Terminal\" missing screen reader mode when showing the updated terms, and screen readers stopping on the separator dots of banners in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed \"Edit prompt and retry\" on a paused response replacing the text in the message box",
+      "translated": "[VSCode] Fixed \"Edit prompt and retry\" on a paused response replacing the text in the message box"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Accept and Reject Proposed Changes doing nothing from the command palette with more than one window",
+      "translated": "[VSCode] Fixed Accept and Reject Proposed Changes doing nothing from the command palette with more than one window"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed raw `<pasted_content>` tags showing in prompts after forking or rewinding a session",
+      "translated": "[VSCode] Fixed raw `<pasted_content>` tags showing in prompts after forking or rewinding a session"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the mode button in the new look saying \"Manual\" during a slow start when the session then ran in another mode",
+      "translated": "[VSCode] Fixed the mode button in the new look saying \"Manual\" during a slow start when the session then ran in another mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed charts staying hidden for a minute when a long session opens on a slow computer, and Shift+click or drag selection failing after Select All just after a chart was drawn",
+      "translated": "[VSCode] Fixed charts staying hidden for a minute when a long session opens on a slow computer, and Shift+click or drag selection failing after Select All just after a chart was drawn"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Yes on a permission request ignoring clicks until the mouse moved in the new look",
+      "translated": "[VSCode] Fixed Yes on a permission request ignoring clicks until the mouse moved in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Cmd/Ctrl+Esc doing nothing on the Welcome page, in an empty window, or while signed out",
+      "translated": "[VSCode] Fixed Cmd/Ctrl+Esc doing nothing on the Welcome page, in an empty window, or while signed out"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed typing being interrupted when a request for more usage is answered late",
+      "translated": "[VSCode] Fixed typing being interrupted when a request for more usage is answered late"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Windows paths in replies and plans losing the backslash before folders such as `.claude` or `__tests__` in the new look",
+      "translated": "[VSCode] Fixed Windows paths in replies and plans losing the backslash before folders such as `.claude` or `__tests__` in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the session list closing after a window reload",
+      "translated": "[VSCode] Fixed the session list closing after a window reload"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the extension not starting when a floating editor window was slow to reopen",
+      "translated": "[VSCode] Fixed the extension not starting when a floating editor window was slow to reopen"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed diffs in the new look: blank at first and closed by a second click, removed lines faint in some themes, string colors below a docstring, and code wrapping inside `->` or `--force`",
+      "translated": "[VSCode] Fixed diffs in the new look: blank at first and closed by a second click, removed lines faint in some themes, string colors below a docstring, and code wrapping inside `->` or `--force`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed `chat.editor.fontSize` values of 12 and 14 in the user settings.json being ignored in the new look",
+      "translated": "[VSCode] Fixed `chat.editor.fontSize` values of 12 and 14 in the user settings.json being ignored in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the limit-reached banner in the panel calling the weekly limit \"weekly Sonnet limit\" on Pro and Enterprise plans",
+      "translated": "[VSCode] Fixed the limit-reached banner in the panel calling the weekly limit \"weekly Sonnet limit\" on Pro and Enterprise plans"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Yes on a file edit in the new look dropping changes made in a read-only diff tab by Replace All or by another extension",
+      "translated": "[VSCode] Fixed Yes on a file edit in the new look dropping changes made in a read-only diff tab by Replace All or by another extension"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed failed tests, builds, type checks and linters piped through commands such as `head` or `tail` showing as passed in the new look",
+      "translated": "[VSCode] Fixed failed tests, builds, type checks and linters piped through commands such as `head` or `tail` showing as passed in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed chats losing your shell's `OTEL_EXPORTER_OTLP_ENDPOINT` when a window reopens on a Claude Code chat with GitHub Copilot Chat on and its OpenTelemetry export off",
+      "translated": "[VSCode] Fixed chats losing your shell's `OTEL_EXPORTER_OTLP_ENDPOINT` when a window reopens on a Claude Code chat with GitHub Copilot Chat on and its OpenTelemetry export off"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed unanswered Consumer Terms showing as a crash: the panel now says what to do and how to answer them",
+      "translated": "[VSCode] Fixed unanswered Consumer Terms showing as a crash: the panel now says what to do and how to answer them"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the Learn Claude Code checklist asking people in Auto mode to switch to Edit automatically, and renamed that step",
+      "translated": "[VSCode] Fixed the Learn Claude Code checklist asking people in Auto mode to switch to Edit automatically, and renamed that step"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the usage limit banner in the new look still saying the limit was hit after it had reset, and added a note to its warning when usage credits are on",
+      "translated": "[VSCode] Fixed the usage limit banner in the new look still saying the limit was hit after it had reset, and added a note to its warning when usage credits are on"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved how failures show in the new look: failed slash commands, edits, reads and MCP calls, blocked tool calls and crashes now say plainly what went wrong, and steps that never ran say so",
+      "translated": "[VSCode] Improved how failures show in the new look: failed slash commands, edits, reads and MCP calls, blocked tool calls and crashes now say plainly what went wrong, and steps that never ran say so"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved the working line in the new look: it shows the elapsed time and says when Claude is thinking, Claude Code is starting, a slow Stop hook runs or the server is overloaded or silent",
+      "translated": "[VSCode] Improved the working line in the new look: it shows the elapsed time and says when Claude is thinking, Claude Code is starting, a slow Stop hook runs or the server is overloaded or silent"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved agents in the new look: rows name the agent and its task, the agent map shows each working one's latest step and folds earlier ones, and a finished agent's card shows its report",
+      "translated": "[VSCode] Improved agents in the new look: rows name the agent and its task, the agent map shows each working one's latest step and folds earlier ones, and a finished agent's card shows its report"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved permission cards for commands in the new look: many now say why a command can't be checked or needs care",
+      "translated": "[VSCode] Improved permission cards for commands in the new look: many now say why a command can't be checked or needs care"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved the model menu in the new look on Bedrock: application inference profile ARNs show as a model family or a short ID, with the full ARN in the tooltip",
+      "translated": "[VSCode] Improved the model menu in the new look on Bedrock: application inference profile ARNs show as a model family or a short ID, with the full ARN in the tooltip"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved how fast long conversations finish loading in remote windows (SSH, WSL, containers) on Pro and Max plans with no mods installed",
+      "translated": "[VSCode] Improved how fast long conversations finish loading in remote windows (SSH, WSL, containers) on Pro and Max plans with no mods installed"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved the permission card in the new look: the row above it takes less room, so more of Claude's reason shows",
+      "translated": "[VSCode] Improved the permission card in the new look: the row above it takes less room, so more of Claude's reason shows"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved reading in the new look: the `/` menu shows what each command does, links show where they lead, and code in your messages and in Claude's questions shows as code",
+      "translated": "[VSCode] Improved reading in the new look: the `/` menu shows what each command does, links show where they lead, and code in your messages and in Claude's questions shows as code"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved MCP results in the new look: one or two pictures now show first instead of behind a long text",
+      "translated": "[VSCode] Improved MCP results in the new look: one or two pictures now show first instead of behind a long text"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved tool rows in the new look: JSON lists of records show as tables, plans show their titles, Claude in Chrome steps take one line, and `git diff` wraps changed lines",
+      "translated": "[VSCode] Improved tool rows in the new look: JSON lists of records show as tables, plans show their titles, Claude in Chrome steps take one line, and `git diff` wraps changed lines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved the speed of opening chats with very long turns, of replies with many code blocks, tables or formulas, and of copying long chats with a dark theme in the new look",
+      "translated": "[VSCode] Improved the speed of opening chats with very long turns, of replies with many code blocks, tables or formulas, and of copying long chats with a dark theme in the new look"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved your messages in the new look: deeply nested @-mentioned files show by name, and prompts from plugins, `/loop` or a scheduled task name their sender",
+      "translated": "[VSCode] Improved your messages in the new look: deeply nested @-mentioned files show by name, and prompts from plugins, `/loop` or a scheduled task name their sender"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved command rows in the new look: changed files in `git status`, the failing line of a Python traceback, file names in PowerShell lists and commands after an inline script stay in view",
+      "translated": "[VSCode] Improved command rows in the new look: changed files in `git status`, the failing line of a Python traceback, file names in PowerShell lists and commands after an inline script stay in view"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved command answers in the new look: `/code-review` findings get a row each with a file link, plain confirmations read as notes, and `/skill-doctor` columns stay lined up",
+      "translated": "[VSCode] Improved command answers in the new look: `/code-review` findings get a row each with a file link, plain confirmations read as notes, and `/skill-doctor` columns stay lined up"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved lists in the new look: older models fold under \"More models\", claude.ai connectors you never connected fold behind one row, and low, wide panels and questions show more rows",
+      "translated": "[VSCode] Improved lists in the new look: older models fold under \"More models\", claude.ai connectors you never connected fold behind one row, and low, wide panels and questions show more rows"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved the mode menu's descriptions of Manual, Edit automatically and Auto",
+      "translated": "[VSCode] Improved the mode menu's descriptions of Manual, Edit automatically and Auto"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved background work in the new look: a Show output link opens live output and Stop, rows name the command, and monitor events show the line caught",
+      "translated": "[VSCode] Improved background work in the new look: a Show output link opens live output and Stop, rows name the command, and monitor events show the line caught"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed the limit on grouped sessions from 1,000 to 10,000 per project, and added a notice when adding to a group would exceed it",
+      "translated": "[VSCode] Changed the limit on grouped sessions from 1,000 to 10,000 per project, and added a notice when adding to a group would exceed it"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed diffs to open beside the conversation when Claude is alone in a local window of its own that is 800 px or wider, so that they no longer hide the request",
+      "translated": "[VSCode] Changed diffs to open beside the conversation when Claude is alone in a local window of its own that is 800 px or wider, so that they no longer hide the request"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed usage reset times to follow VS Code's display language when the time format setting is left at its default",
+      "translated": "[VSCode] Changed usage reset times to follow VS Code's display language when the time format setting is left at its default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed the MCP servers dialog to offer Reconnect before Authenticate for a server that failed to connect",
+      "translated": "[VSCode] Changed the MCP servers dialog to offer Reconnect before Authenticate for a server that failed to connect"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed the panel to say \"session\" instead of \"conversation\" or \"chat\" in menus, dialogs and notices, and the \"New Conversation\" command to \"New Session\"",
+      "translated": "[VSCode] Changed the panel to say \"session\" instead of \"conversation\" or \"chat\" in menus, dialogs and notices, and the \"New Conversation\" command to \"New Session\""
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed the open file's path to go with your next message right after VS Code starts or reloads, not only after a click in it; `claudeCode.attachOpenFile` turns it off",
+      "translated": "[VSCode] Changed the open file's path to go with your next message right after VS Code starts or reloads, not only after a click in it; `claudeCode.attachOpenFile` turns it off"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added a Git providers setting, off by default, that lets Team and Enterprise Owners limit which GitHub organizations and personal accounts can be linked to their organization",
+      "translated": "[Claude Code on the web] Added a Git providers setting, off by default, that lets Team and Enterprise Owners limit which GitHub organizations and personal accounts can be linked to their organization"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added One-time and Custom to the frequency menu in the New scheduled task dialog, so a cloud Claude Code task can run once or on a cron schedule",
+      "translated": "[Claude Code on the web] Added One-time and Custom to the frequency menu in the New scheduled task dialog, so a cloud Claude Code task can run once or on a cron schedule"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added a confirmation before Rewind in a cloud session, where there's no Undo, with a \"Don't show again\" option",
+      "translated": "[Claude Code on the web] Added a confirmation before Rewind in a cloud session, where there's no Undo, with a \"Don't show again\" option"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added the environment and machine names and IDs to `/status` in your sessions on self-hosted environments, with a copy button for each ID",
+      "translated": "[Claude Code on the web] Added the environment and machine names and IDs to `/status` in your sessions on self-hosted environments, with a copy button for each ID"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added a confirmation before regenerating or deleting a scheduled task's API token",
+      "translated": "[Claude Code on the web] Added a confirmation before regenerating or deleting a scheduled task's API token"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added a warning in a self-hosted environment's admin details when some runners are too old for a model; it names the model and the minimum Claude Code version",
+      "translated": "[Claude Code on the web] Added a warning in a self-hosted environment's admin details when some runners are too old for a model; it names the model and the minimum Claude Code version"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the Files pane saying \"No matching files\" when a running cloud session didn't answer the search in time; it now says the search failed and offers Try again",
+      "translated": "[Claude Code on the web] Fixed the Files pane saying \"No matching files\" when a running cloud session didn't answer the search in time; it now says the search failed and offers Try again"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed a new cloud session sometimes starting without environment variables or a setup script you saved after you began typing your first message",
+      "translated": "[Claude Code on the web] Fixed a new cloud session sometimes starting without environment variables or a setup script you saved after you began typing your first message"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed typing a new date for a one-time scheduled task clearing the whole date as soon as you started on the year",
+      "translated": "[Claude Code on the web] Fixed typing a new date for a one-time scheduled task clearing the whole date as soon as you started on the year"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed scheduled tasks sometimes skipping a run when a saved GitHub token expired just as the run was due; the token is now renewed and checked again",
+      "translated": "[Claude Code on the web] Fixed scheduled tasks sometimes skipping a run when a saved GitHub token expired just as the run was due; the token is now renewed and checked again"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed API calls that use a network secret failing with a 502 error when the API took over 30 seconds to start responding; it now has up to 5 minutes",
+      "translated": "[Claude Code on the web] Fixed API calls that use a network secret failing with a 502 error when the API took over 30 seconds to start responding; it now has up to 5 minutes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed cloud environment variable values that run into an unquoted #, such as COLOR=#fff, being silently cut on save; Save now stops and tells you which line to fix",
+      "translated": "[Claude Code on the web] Fixed cloud environment variable values that run into an unquoted #, such as COLOR=#fff, being silently cut on save; Save now stops and tells you which line to fix"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the branch list for a new cloud session: Enter now picks what you typed or the only match, and your pick stays across Anthropic-hosted environments on one repository",
+      "translated": "[Claude Code on the web] Fixed the branch list for a new cloud session: Enter now picks what you typed or the only match, and your pick stays across Anthropic-hosted environments on one repository"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the Archived tab of your sessions sometimes listing only the cloud session you had just archived, with your older archived sessions missing",
+      "translated": "[Claude Code on the web] Fixed the Archived tab of your sessions sometimes listing only the cloud session you had just archived, with your older archived sessions missing"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the browser's Back button opening a not-found page after you delete a scheduled task from its own page",
+      "translated": "[Claude Code on the web] Fixed the browser's Back button opening a not-found page after you delete a scheduled task from its own page"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the browser's Back button dropping unsaved changes in the scheduled task dialog without asking; for Claude Code tasks it now asks first",
+      "translated": "[Claude Code on the web] Fixed the browser's Back button dropping unsaved changes in the scheduled task dialog without asking; for Claude Code tasks it now asks first"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed most cases of an open cloud or Remote Control session switching back to the model picked there after the model was changed on another device",
+      "translated": "[Claude Code on the web] Fixed most cases of an open cloud or Remote Control session switching back to the model picked there after the model was changed on another device"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed images, very large diffs and files only renamed sometimes missing from a cloud session's Changes pane; they are now listed without a diff",
+      "translated": "[Claude Code on the web] Fixed images, very large diffs and files only renamed sometimes missing from a cloud session's Changes pane; they are now listed without a diff"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed paused self-hosted sessions left open in the browser not resuming when you click or type in the message box, and Rewind to here failing in some of them",
+      "translated": "[Claude Code on the web] Fixed paused self-hosted sessions left open in the browser not resuming when you click or type in the message box, and Rewind to here failing in some of them"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed choosing Private for a session showing an error when you had already stopped sharing it, such as in another tab",
+      "translated": "[Claude Code on the web] Fixed choosing Private for a session showing an error when you had already stopped sharing it, such as in another tab"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed scheduled tasks: Save grayed out while typing GitHub filter names, a one-time task's name or instructions not saving after it ran, and some notifications opening Home",
+      "translated": "[Claude Code on the web] Fixed scheduled tasks: Save grayed out while typing GitHub filter names, a one-time task's name or instructions not saving after it ran, and some notifications opening Home"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed a message to a cloud session being sent without an attached file when its upload failed; the message and file now stay in the box so you can try again",
+      "translated": "[Claude Code on the web] Fixed a message to a cloud session being sent without an attached file when its upload failed; the message and file now stay in the box so you can try again"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed `gh api --paginate` failing after the first page of a github.com repository's list, such as its issues, in cloud sessions",
+      "translated": "[Claude Code on the web] Fixed `gh api --paginate` failing after the first page of a github.com repository's list, such as its issues, in cloud sessions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the new session page switching to an Anthropic-hosted environment after your organization's default self-hosted one was deleted; it now asks you to choose",
+      "translated": "[Claude Code on the web] Fixed the new session page switching to an Anthropic-hosted environment after your organization's default self-hosted one was deleted; it now asks you to choose"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some crashes and failed starts in a self-hosted environment showing as an API or sign-in error; the card now says Claude Code stopped or couldn't start",
+      "translated": "[Claude Code on the web] Fixed some crashes and failed starts in a self-hosted environment showing as an API or sign-in error; the card now says Claude Code stopped or couldn't start"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the settings button on a cloud environment's row in the environment menu being hidden from screen readers",
+      "translated": "[Claude Code on the web] Fixed the settings button on a cloud environment's row in the environment menu being hidden from screen readers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed a one-time scheduled task's time resetting to 9:00 AM when you edit it to repeat daily or weekly; the form now starts from the task's saved time",
+      "translated": "[Claude Code on the web] Fixed a one-time scheduled task's time resetting to 9:00 AM when you edit it to repeat daily or weekly; the form now starts from the task's saved time"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed an open cloud session sometimes looking idle with no Stop button after a message from another device, or being marked read while you were away",
+      "translated": "[Claude Code on the web] Fixed an open cloud session sometimes looking idle with no Stop button after a message from another device, or being marked read while you were away"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed Add repository in a cloud session saying no repositories were found when GitHub isn't connected; it now asks you to connect GitHub",
+      "translated": "[Claude Code on the web] Fixed Add repository in a cloud session saying no repositories were found when GitHub isn't connected; it now asks you to connect GitHub"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some cloud sessions started from an uploaded local repository resuming outside it after another repository was added; they now resume in the uploaded one",
+      "translated": "[Claude Code on the web] Fixed some cloud sessions started from an uploaded local repository resuming outside it after another repository was added; they now resume in the uploaded one"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed cloud sessions watching a GitHub pull request often getting a second update with nothing new in it after a reviewer left inline comments without a summary",
+      "translated": "[Claude Code on the web] Fixed cloud sessions watching a GitHub pull request often getting a second update with nothing new in it after a reviewer left inline comments without a summary"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed connectors failing to connect in some older cloud sessions when you reopen them",
+      "translated": "[Claude Code on the web] Fixed connectors failing to connect in some older cloud sessions when you reopen them"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed a false HTTP 403 error sometimes appearing in cloud sessions when git rejected a push because the remote branch had newer commits",
+      "translated": "[Claude Code on the web] Fixed a false HTTP 403 error sometimes appearing in cloud sessions when git rejected a push because the remote branch had newer commits"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the Enable notifications prompt opening while you type in a session, which could lose some of your words; it now waits until you pause with the message box empty",
+      "translated": "[Claude Code on the web] Fixed the Enable notifications prompt opening while you type in a session, which could lose some of your words; it now waits until you pause with the message box empty"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed a scheduled task losing the GitHub trigger you had just added when saved with a blank filter condition; Save now stops at the blank condition",
+      "translated": "[Claude Code on the web] Fixed a scheduled task losing the GitHub trigger you had just added when saved with a blank filter condition; Save now stops at the blank condition"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some cloud sessions not offering Create PR for commits pushed after their pull request merged",
+      "translated": "[Claude Code on the web] Fixed some cloud sessions not offering Create PR for commits pushed after their pull request merged"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some background tasks in a self-hosted session still counting as running after the session lost its runner; most now show \"Not connected\"",
+      "translated": "[Claude Code on the web] Fixed some background tasks in a self-hosted session still counting as running after the session lost its runner; most now show \"Not connected\""
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some new cloud sessions failing to start because the branch you last picked had since been deleted on GitHub; they now start from the repository's default branch",
+      "translated": "[Claude Code on the web] Fixed some new cloud sessions failing to start because the branch you last picked had since been deleted on GitHub; they now start from the repository's default branch"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed clicking the X or Edit on a waiting message in a cloud session being refused when the message box already had a draft; the message's text now usually joins the draft",
+      "translated": "[Claude Code on the web] Fixed clicking the X or Edit on a waiting message in a cloud session being refused when the message box already had a draft; the message's text now usually joins the draft"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed Free accounts being sent to the plans page on the web when opening a session someone shared by link; they can now usually read it",
+      "translated": "[Claude Code on the web] Fixed Free accounts being sent to the plans page on the web when opening a session someone shared by link; they can now usually read it"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed archiving a cloud session sometimes stopping its background tasks without asking; Archive now usually asks first when one is still running",
+      "translated": "[Claude Code on the web] Fixed archiving a cloud session sometimes stopping its background tasks without asking; Archive now usually asks first when one is still running"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved scheduled task status: the list can say a cloud task's last run failed, didn't run or needs input, and History can say why a run failed",
+      "translated": "[Claude Code on the web] Improved scheduled task status: the list can say a cloud task's last run failed, didn't run or needs input, and History can say why a run failed"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved the Allowed domains box in cloud environment settings: it grows to show more of your list instead of scrolling after a few lines",
+      "translated": "[Claude Code on the web] Improved the Allowed domains box in cloud environment settings: it grows to show more of your list instead of scrolling after a few lines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved a self-hosted environment's admin details: any session's row opens to show its ID and any runner, and runner IDs now wrap instead of being cut off",
+      "translated": "[Claude Code on the web] Improved a self-hosted environment's admin details: any session's row opens to show its ID and any runner, and runner IDs now wrap instead of being cut off"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved revoking a self-hosted session's or runner's token in admin settings: a message now says that the token was revoked",
+      "translated": "[Claude Code on the web] Improved revoking a self-hosted session's or runner's token in admin settings: a message now says that the token was revoked"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved the Default environment list in admin settings: environments are grouped under Anthropic-hosted and Self-hosted headings",
+      "translated": "[Claude Code on the web] Improved the Default environment list in admin settings: environments are grouped under Anthropic-hosted and Self-hosted headings"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved cloud sessions with several repositories: the Changes pane names the repository and can switch it, and diff comments now usually tell Claude which one",
+      "translated": "[Claude Code on the web] Improved cloud sessions with several repositories: the Changes pane names the repository and can switch it, and diff comments now usually tell Claude which one"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved the scheduled task dialog: templates on the Scheduled tasks page usually open it filled in, and the repository usually sits below Trigger, not in Advanced settings",
+      "translated": "[Claude Code on the web] Improved the scheduled task dialog: templates on the Scheduled tasks page usually open it filled in, and the repository usually sits below Trigger, not in Advanced settings"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved scheduled tasks: most cloud runs link back to their task, and a task's page labels a connector that needs connecting or was removed",
+      "translated": "[Claude Code on the web] Improved scheduled tasks: most cloud runs link back to their task, and a task's page labels a connector that needs connecting or was removed"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved asking Claude in a cloud session which repositories you can add: the list can now include GitHub Enterprise Server ones once you've connected your account there",
+      "translated": "[Claude Code on the web] Improved asking Claude in a cloud session which repositories you can add: the list can now include GitHub Enterprise Server ones once you've connected your account there"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved opening files in a cloud session that isn't running: file links in the chat and Open file in the Changes pane can now start the session, then open the file",
+      "translated": "[Claude Code on the web] Improved opening files in a cloud session that isn't running: file links in the chat and Open file in the Changes pane can now start the session, then open the file"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Changed unlinking a GitHub account to no longer turn off members' own scheduled tasks on its repositories; those run under Claude's agent identity are still turned off",
+      "translated": "[Claude Code on the web] Changed unlinking a GitHub account to no longer turn off members' own scheduled tasks on its repositories; those run under Claude's agent identity are still turned off"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Changed renaming a cloud run of a scheduled task to rename only that run; before, it could rename the scheduled task too",
+      "translated": "[Claude Code on the web] Changed renaming a cloud run of a scheduled task to rename only that run; before, it could rename the scheduled task too"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Changed cloud scheduled tasks you set up manually on claude.ai/code without a repository: most new ones are now Claude Code tasks that open there, not Chat tasks",
+      "translated": "[Claude Code on the web] Changed cloud scheduled tasks you set up manually on claude.ai/code without a repository: most new ones are now Claude Code tasks that open there, not Chat tasks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Changed new cloud sessions on a repository to start without waiting for a descriptive branch name; if none is ready, the branch gets a random-word name",
+      "translated": "[Claude Code on the web] Changed new cloud sessions on a repository to start without waiting for a descriptive branch name; if none is ready, the branch gets a random-word name"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Remote Control] Fixed Send now on a waiting message ending background subagents in sessions started with `claude remote-control` (v2.1.321 or later); they now keep running",
+      "translated": "[Remote Control] Fixed Send now on a waiting message ending background subagents in sessions started with `claude remote-control` (v2.1.321 or later); they now keep running"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Remote Control] Fixed the Stop button coming back in some sessions, with nothing running, after you press Stop at claude.ai/code while Claude is replying",
+      "translated": "[Remote Control] Fixed the Stop button coming back in some sessions, with nothing running, after you press Stop at claude.ai/code while Claude is replying"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Remote Control] Fixed some files in a session's Changes pane failing to open, or opening the wrong file, when Claude Code was started in a subfolder; requires Claude Code v2.1.292 or later",
+      "translated": "[Remote Control] Fixed some files in a session's Changes pane failing to open, or opening the wrong file, when Claude Code was started in a subfolder; requires Claude Code v2.1.292 or later"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Remote Control] Fixed some sessions on a default branch other than main being compared with main, which could list changes the session never made and offer Create PR",
+      "translated": "[Remote Control] Fixed some sessions on a default branch other than main being compared with main, which could list changes the session never made and offer Create PR"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Remote Control] Changed archiving a working, connected session from its menu to ask first; the question says the session may keep running on your computer",
+      "translated": "[Remote Control] Changed archiving a working, connected session from its menu to ask first; the question says the session may keep running on your computer"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Added a read-only list of GitHub repositories to a Slack channel's Configure page for people who can't edit the list there",
+      "translated": "[Claude Tag] Added a read-only list of GitHub repositories to a Slack channel's Configure page for people who can't edit the list there"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Added a Connected apps section at the top of Claude Tag admin settings that shows your Slack connection, with a button to manage it",
+      "translated": "[Claude Tag] Added a Connected apps section at the top of Claude Tag admin settings that shows your Slack connection, with a button to manage it"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Added \"Copy settings to…\" to the menu on Slack workspace and channel pages in Claude Tag admin settings, to share access bundles attached there with other workspaces and channels",
+      "translated": "[Claude Tag] Added \"Copy settings to…\" to the menu on Slack workspace and channel pages in Claude Tag admin settings, to share access bundles attached there with other workspaces and channels"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed a channel's or workspace's Environment setting naming your organization's default when the workspace or Slack page sets another; it now says where it's inherited from",
+      "translated": "[Claude Tag] Fixed a channel's or workspace's Environment setting naming your organization's default when the workspace or Slack page sets another; it now says where it's inherited from"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed the Configure page not offering channel managers a way to create the channel's own access bundle when another bundle was already attached to the channel",
+      "translated": "[Claude Tag] Fixed the Configure page not offering channel managers a way to create the channel's own access bundle when another bundle was already attached to the channel"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed `MCP_TOOL_TIMEOUT` set in a cloud environment's variables being ignored in nearly all sessions Anthropic hosts",
+      "translated": "[Claude Tag] Fixed `MCP_TOOL_TIMEOUT` set in a cloud environment's variables being ignored in nearly all sessions Anthropic hosts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed a custom connector's page in Claude Tag admin settings showing \"This connector isn't connected any more\" after you changed its hosts; it now opens at its new host",
+      "translated": "[Claude Tag] Fixed a custom connector's page in Claude Tag admin settings showing \"This connector isn't connected any more\" after you changed its hosts; it now opens at its new host"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed bundle summaries in Add a channel rule and Auto-join channels leaving out connectors and domains; they now count a bundle's connectors, repositories and allowed domains",
+      "translated": "[Claude Tag] Fixed bundle summaries in Add a channel rule and Auto-join channels leaving out connectors and domains; they now count a bundle's connectors, repositories and allowed domains"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed typing a date in the Hour field on the Network events tab of Claude Tag's Activity page; each keystroke was rewritten and could leave the wrong date",
+      "translated": "[Claude Tag] Fixed typing a date in the Hour field on the Network events tab of Claude Tag's Activity page; each keystroke was rewritten and could leave the wrong date"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed limit boxes on Claude Tag's spend limits page dropping a typed comma, so 62,50 became 6250; 62,50 now shows an error and can't be saved",
+      "translated": "[Claude Tag] Fixed limit boxes on Claude Tag's spend limits page dropping a typed comma, so 62,50 became 6250; 62,50 now shows an error and can't be saved"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed headings in a Slack message from Claude sometimes turning into plain text when Claude edited that message later",
+      "translated": "[Claude Tag] Fixed headings in a Slack message from Claude sometimes turning into plain text when Claude edited that message later"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed Stop in a Slack channel thread sometimes stopping Claude's other work in the channel when pressed while Claude was still starting",
+      "translated": "[Claude Tag] Fixed Stop in a Slack channel thread sometimes stopping Claude's other work in the channel when pressed while Claude was still starting"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed lost edits: leaving the spend limits page with an unsaved organization-wide or default limit asks first, and holding Backspace to clear text keeps saved Blocked channel patterns",
+      "translated": "[Claude Tag] Fixed lost edits: leaving the spend limits page with an unsaved organization-wide or default limit asks first, and holding Backspace to clear text keeps saved Blocked channel patterns"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed a Slack thread sometimes staying silent when Claude starts a task there from the channel and fails right at the start; Claude now posts a failure notice",
+      "translated": "[Claude Tag] Fixed a Slack thread sometimes staying silent when Claude starts a task there from the channel and fails right at the start; Claude now posts a failure notice"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed untagged replies in a channel thread sometimes never reaching Claude while its session was restarting after a self-hosted runner failed; they now reach the next runner",
+      "translated": "[Claude Tag] Fixed untagged replies in a channel thread sometimes never reaching Claude while its session was restarting after a self-hosted runner failed; they now reach the next runner"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed Claude's Slack notice that its environment isn't available linking to a page without that setting; it now links Claude Tag settings",
+      "translated": "[Claude Tag] Fixed Claude's Slack notice that its environment isn't available linking to a page without that setting; it now links Claude Tag settings"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed Slack still showing \"Working…\" and Stop after a thread's first message was deleted, and the Home tab's model menu listing some models by raw ID",
+      "translated": "[Claude Tag] Fixed Slack still showing \"Working…\" and Stop after a thread's first message was deleted, and the Home tab's model menu listing some models by raw ID"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed OAuth client-credentials and JWT-bearer connections failing when the provider's token response gives the token's lifetime as text instead of a number",
+      "translated": "[Claude Tag] Fixed OAuth client-credentials and JWT-bearer connections failing when the provider's token response gives the token's lifetime as text instead of a number"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Improved adding plugins and skills to a Slack channel or workspace in admin settings: Owners and some admins can now search the rest of the organization's library there",
+      "translated": "[Claude Tag] Improved adding plugins and skills to a Slack channel or workspace in admin settings: Owners and some admins can now search the rest of the organization's library there"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Improved Claude's \"Your Claude connection expired\" message in Slack: pressing Reconnect Claude account after its link expired can now also get you a private reply with a new link",
+      "translated": "[Claude Tag] Improved Claude's \"Your Claude connection expired\" message in Slack: pressing Reconnect Claude account after its link expired can now also get you a private reply with a new link"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Changed Personal connectors in Claude Tag admin settings from a row with an Edit dialog to a tab of their own under Claude's access",
+      "translated": "[Claude Tag] Changed Personal connectors in Claude Tag admin settings from a row with an Edit dialog to a tab of their own under Claude's access"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Removed the earlier Claude in Slack app's remaining answers in workspaces not connected to Claude Tag, Pro and Max accounts included; most people now get a notice instead",
+      "translated": "[Claude Tag] Removed the earlier Claude in Slack app's remaining answers in workspaces not connected to Claude Tag, Pro and Max accounts included; most people now get a notice instead"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Code Review] Fixed Code Review's Add a repository dialog letting you select a repository already on your list when its GitHub name has capital letters; it's now checked and grayed out",
+      "translated": "[Code Review] Fixed Code Review's Add a repository dialog letting you select a repository already on your list when its GitHub name has capital letters; it's now checked and grayed out"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Code Review] Improved the Repositories table in Code Review settings: it shows the review level for repositories reviewed through their GitHub organization, and opens to repositories you add",
+      "translated": "[Code Review] Improved the Repositories table in Code Review settings: it shows the review level for repositories reviewed through their GitHub organization, and opens to repositories you add"
+    }
+  ],
+  "translatedAt": "2026-12-03T07:42:59.594Z",
+  "translationEngine": "mock",
+  "translationProvider": "mock",
+  "translationModel": "",
+  "translationEndpointType": "",
+  "translationCharCount": 40138
+}
