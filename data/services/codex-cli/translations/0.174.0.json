@@ -1,0 +1,3014 @@
+{
+  "version": "0.174.0",
+  "date": "2026-12-04",
+  "parsedAt": "2026-12-04T07:59:24.595Z",
+  "translationStatus": "pending",
+  "entries": [
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Start a Cloud chat with `codex --cloud`, or reopen one with `codex resume --cloud`. Use `--env <ENV_ID>` to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)",
+      "translated": "Start a Cloud chat with `codex --cloud`, or reopen one with `codex resume --cloud`. Use `--env <ENV_ID>` to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Browse local and connected Cloud tasks together in the Agent Command Center. With `features.tui_workspace` enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. (#64930, #62986, #62990)",
+      "translated": "Browse local and connected Cloud tasks together in the Agent Command Center. With `features.tui_workspace` enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. (#64930, #62986, #62990)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Review `/diff` beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies. (#64258, #64211, #64254)",
+      "translated": "Review `/diff` beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies. (#64258, #64211, #64254)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905)",
+      "translated": "Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways can populate the model picker from their `/models` endpoint. (#64795, #64791, #63807)",
+      "translated": "Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways can populate the model picker from their `/models` endpoint. (#64795, #64791, #63807)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "`/status` opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report. (#64772, #64396)",
+      "translated": "`/status` opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report. (#64772, #64396)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "After a Cloud disconnect, the terminal can recover missed replies even in long chats, preserve your draft, and wait to send queued messages until history catches up. Press `Ctrl+R` if automatic reconnection fails. (#64770, #64932, #63599)",
+      "translated": "After a Cloud disconnect, the terminal can recover missed replies even in long chats, preserve your draft, and wait to send queued messages until history catches up. Press `Ctrl+R` if automatic reconnection fails. (#64770, #64932, #63599)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Read-only chats retain their restrictions across repeated resumes. Linux and Windows sandboxes also enforce filesystem restrictions when the same directory is reachable through a symlink or junction. (#64829, #64415, #64416)",
+      "translated": "Read-only chats retain their restrictions across repeated resumes. Linux and Windows sandboxes also enforce filesystem restrictions when the same directory is reachable through a symlink or junction. (#64829, #64415, #64416)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "`codex exec` honors configured approvals for new chats and inherits the saved policy and reviewer when resuming or forking. It warns when a human reviewer is required and declines requests that need interactive approval. (#63515)",
+      "translated": "`codex exec` honors configured approvals for new chats and inherits the saved policy and reviewer when resuming or forking. It warns when a human reviewer is required and declines requests that need interactive approval. (#63515)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Interrupting a turn during startup preserves the accepted prompt in history and stops a resumable shell command that was still starting. (#63523, #64753)",
+      "translated": "Interrupting a turn during startup preserves the accepted prompt in history and stops a resumable shell command that was still starting. (#63523, #64753)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Multiline pastes keep their line breaks and indentation in terminals that send pasted text as keystrokes, preventing a pasted newline from submitting the prompt early. (#63785)",
+      "translated": "Multiline pastes keep their line breaks and indentation in terminals that send pasted text as keystrokes, preventing a pasted newline from submitting the prompt early. (#63785)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Arabic and Hebrew text mixed with code, URLs, or numbers displays in the correct reading order in transcripts and resume previews. Copying preserves the original text. (#63844, #63845)",
+      "translated": "Arabic and Hebrew text mixed with code, URLs, or numbers displays in the correct reading order in transcripts and resume previews. Copying preserves the original text. (#63844, #63845)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "The bundled MCP status line guide shows how to lay out fields and badges and provide a plain-text fallback for older clients. (#64814)",
+      "translated": "The bundled MCP status line guide shows how to lay out fields and badges and provide a plain-text fallback for older clients. (#64814)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "The CLI README now illustrates a code change with its inline diff and a side-by-side preview of the benchmark results. (#63708)",
+      "translated": "The CLI README now illustrates a code change with its inline diff and a side-by-side preview of the benchmark results. (#63708)"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Remote plugin installs and updates verify the digest and signature of signed archives before extracting files. (#63487, #63489)",
+      "translated": "Remote plugin installs and updates verify the digest and signature of signed archives before extracting files. (#63487, #63489)"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Restoring long chats batches history pages and terminal writes, reducing repeated scrollback redraws. (#64005, #64204)",
+      "translated": "Restoring long chats batches history pages and terminal writes, reducing repeated scrollback redraws. (#64005, #64204)"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "The CLI now ships with ripgrep 16.0.0 for file searches. (#63811)",
+      "translated": "The CLI now ships with ripgrep 16.0.0 for file searches. (#63811)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62863 Ask the Responses API to omit the echoed tool catalog",
+      "translated": "Ask the Responses API to omit the echoed tool catalog"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62864 Keep agent concurrency guidance when native tools are disabled",
+      "translated": "Keep agent concurrency guidance when native tools are disabled"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62865 Defer Windows sandbox owner restoration until sign-in",
+      "translated": "Defer Windows sandbox owner restoration until sign-in"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62867 Enable configuration server OAuth during app-server startup",
+      "translated": "Enable configuration server OAuth during app-server startup"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62870 Use runtime authentication for TUI WebRTC calls",
+      "translated": "Use runtime authentication for TUI WebRTC calls"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62871 Preserve per-image metadata in app-server image generation items",
+      "translated": "Preserve per-image metadata in app-server image generation items"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62876 Prewarm MCP servers during cloud catalog refresh",
+      "translated": "Prewarm MCP servers during cloud catalog refresh"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62879 Allow new threads to opt out of Daybreak propagation",
+      "translated": "Allow new threads to opt out of Daybreak propagation"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62882 Compose managed domain rules across network config layers",
+      "translated": "Compose managed domain rules across network config layers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62883 Tag user reports with the latest reasoning removal status",
+      "translated": "Tag user reports with the latest reasoning removal status"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62884 Track explicit web search modes and expose indexed in the SDK",
+      "translated": "Track explicit web search modes and expose indexed in the SDK"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62888 Use a shared `ToolCallId` for dispatched tool invocations",
+      "translated": "Use a shared `ToolCallId` for dispatched tool invocations"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62889 Avoid temporary JSON buffers when sizing executed tool call metadata",
+      "translated": "Avoid temporary JSON buffers when sizing executed tool call metadata"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62893 Broaden legacy fallback for MCP discovery over HTTP",
+      "translated": "Broaden legacy fallback for MCP discovery over HTTP"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62894 Add an opt-in indexed web search default",
+      "translated": "Add an opt-in indexed web search default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62896 Allow model catalogs to set initial collaboration guidance",
+      "translated": "Allow model catalogs to set initial collaboration guidance"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62898 Distinguish conversation item IDs from Responses IDs in traces",
+      "translated": "Distinguish conversation item IDs from Responses IDs in traces"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62903 Enable concurrent reasoning summaries by default",
+      "translated": "Enable concurrent reasoning summaries by default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62904 Use automatic reasoning summaries by default in the TUI",
+      "translated": "Use automatic reasoning summaries by default in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62905 Add a reasoning summary picker to `/config`",
+      "translated": "Add a reasoning summary picker to `/config`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62906 Report HTTP MCP startup problems clearly in codex exec",
+      "translated": "Report HTTP MCP startup problems clearly in codex exec"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62931 Forward TUI clipboard copies to Rex clients",
+      "translated": "Forward TUI clipboard copies to Rex clients"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62932 Fix reasoning summary config lookup and request snapshot",
+      "translated": "Fix reasoning summary config lookup and request snapshot"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62933 Skip empty permissions messages in the initial context",
+      "translated": "Skip empty permissions messages in the initial context"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62986 Dock the Agent Command Center beside the conversation",
+      "translated": "Dock the Agent Command Center beside the conversation"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#62990 Make Command Center easier to navigate in the TUI workspace",
+      "translated": "Make Command Center easier to navigate in the TUI workspace"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63013 Support the Orca integrated terminal",
+      "translated": "Support the Orca integrated terminal"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63022 Fix clipboard text fallback and guard pending pastes in the TUI",
+      "translated": "Fix clipboard text fallback and guard pending pastes in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63036 Complete named settings for TUI slash commands",
+      "translated": "Complete named settings for TUI slash commands"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63046 Refresh the Code Mode exec catalog when helper signatures change",
+      "translated": "Refresh the Code Mode exec catalog when helper signatures change"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63047 Select and copy Markdown blocks in the transcript",
+      "translated": "Select and copy Markdown blocks in the transcript"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63054 Suppress TUI completion popups in shell mode",
+      "translated": "Suppress TUI completion popups in shell mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63056 Keep the TUI transcript selection cursor visible",
+      "translated": "Keep the TUI transcript selection cursor visible"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63058 Keep Cloud reply stream recovery retryable after transient failures",
+      "translated": "Keep Cloud reply stream recovery retryable after transient failures"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63069 Add an async user messaging opt-in for spawned subagents",
+      "translated": "Add an async user messaging opt-in for spawned subagents"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63075 Prevent MCP reply POSTs from resolving pending requests",
+      "translated": "Prevent MCP reply POSTs from resolving pending requests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63077 Share truncation logic for environment startup errors",
+      "translated": "Share truncation logic for environment startup errors"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63085 Preserve fenced code source in TUI transcript copy mode",
+      "translated": "Preserve fenced code source in TUI transcript copy mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63088 Fix linked worktree hook loading when the root `.codex` is a file",
+      "translated": "Fix linked worktree hook loading when the root `.codex` is a file"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63089 Prevent TUI startup hangs when a launcher restores blocking input",
+      "translated": "Prevent TUI startup hangs when a launcher restores blocking input"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63102 Show a loading indicator while the resume picker starts",
+      "translated": "Show a loading indicator while the resume picker starts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63145 Keep task status visible and fix paging in the agent command center",
+      "translated": "Keep task status visible and fix paging in the agent command center"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63146 Show task loading progress in the docked agent command center",
+      "translated": "Show task loading progress in the docked agent command center"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63151 Count wide-character wraps when inserting TUI history",
+      "translated": "Count wide-character wraps when inserting TUI history"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63152 Preserve the host terminal's cursor shape in default TUI sessions",
+      "translated": "Preserve the host terminal's cursor shape in default TUI sessions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63169 Increase Linux voice callback periods at 48 kHz",
+      "translated": "Increase Linux voice callback periods at 48 kHz"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63171 Fix account refresh for new cloud sessions",
+      "translated": "Fix account refresh for new cloud sessions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63174 Update `url` to 2.5.9 and `form_urlencoded` to 1.2.3",
+      "translated": "Update `url` to 2.5.9 and `form_urlencoded` to 1.2.3"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63175 Reuse runtime-authenticated Responses WebSockets",
+      "translated": "Reuse runtime-authenticated Responses WebSockets"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63176 Refresh terminal tips and show configured leader and agent shortcuts",
+      "translated": "Refresh terminal tips and show configured leader and agent shortcuts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63184 Let Codex open workspace files in the terminal sidebar",
+      "translated": "Let Codex open workspace files in the terminal sidebar"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63188 Extract TUI side conversation navigation hints",
+      "translated": "Extract TUI side conversation navigation hints"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63189 Widen sidebar tab close targets in the TUI",
+      "translated": "Widen sidebar tab close targets in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63191 Keep terminal background colors when foreground replies are missing",
+      "translated": "Keep terminal background colors when foreground replies are missing"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63192 Defer numbered TUI questions during active input",
+      "translated": "Defer numbered TUI questions during active input"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63193 Discard TUI typeahead after prompt rewind and fork",
+      "translated": "Discard TUI typeahead after prompt rewind and fork"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63194 Keep streamed TUI answers intact when notices interrupt them",
+      "translated": "Keep streamed TUI answers intact when notices interrupt them"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63195 Honor tmux mouse changes while the TUI is in alternate screen",
+      "translated": "Honor tmux mouse changes while the TUI is in alternate screen"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63196 Keep streamed output visible until inline history is repainted",
+      "translated": "Keep streamed output visible until inline history is repainted"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63208 Add creation-time sorting to Command Center search",
+      "translated": "Add creation-time sorting to Command Center search"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63211 Automatically resume disconnected cloud conversations in the TUI",
+      "translated": "Automatically resume disconnected cloud conversations in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63218 Keep turn diff updates out of the TUI replay buffer",
+      "translated": "Keep turn diff updates out of the TUI replay buffer"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63219 Exclude per-item usage attribution by default",
+      "translated": "Exclude per-item usage attribution by default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63233 Render flushed TUI input in the same frame",
+      "translated": "Render flushed TUI input in the same frame"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63235 Simplify eviction in the log ring buffer",
+      "translated": "Simplify eviction in the log ring buffer"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63237 Preserve mentions in cloud conversation transcripts",
+      "translated": "Preserve mentions in cloud conversation transcripts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63241 Avoid eager copies of plugin startup HTTP response bodies",
+      "translated": "Avoid eager copies of plugin startup HTTP response bodies"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63258 Show available slash commands in the disconnected TUI",
+      "translated": "Show available slash commands in the disconnected TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63262 Cancel folder trust prompts when the app server disconnects",
+      "translated": "Cancel folder trust prompts when the app server disconnects"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63266 Batch filesystem metadata checks for instruction and skill discovery",
+      "translated": "Batch filesystem metadata checks for instruction and skill discovery"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63278 Render terminal progress redraws in TUI command output",
+      "translated": "Render terminal progress redraws in TUI command output"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63281 Tag goal creation metrics with reasoning effort",
+      "translated": "Tag goal creation metrics with reasoning effort"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63312 Wake idle root threads on persisted agent messages",
+      "translated": "Wake idle root threads on persisted agent messages"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63317 Bump `cookie` from 0.18.1 to 0.18.3 in Cargo and Bazel lockfiles",
+      "translated": "Bump `cookie` from 0.18.1 to 0.18.3 in Cargo and Bazel lockfiles"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63320 Preserve structured output format during remote compaction",
+      "translated": "Preserve structured output format during remote compaction"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63327 Log probe results when Guardian V3 prepares a review",
+      "translated": "Log probe results when Guardian V3 prepares a review"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63329 Box the runtime registration future",
+      "translated": "Box the runtime registration future"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63331 Box the shared SQLite pool-opening future",
+      "translated": "Box the shared SQLite pool-opening future"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63332 Type-erase the ChatGPT token refresh future",
+      "translated": "Type-erase the ChatGPT token refresh future"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63333 Box the session startup cleanup future",
+      "translated": "Box the session startup cleanup future"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63336 Share config-loading future poll code across callers",
+      "translated": "Share config-loading future poll code across callers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63343 Use UTF-8 for skill creator file I/O",
+      "translated": "Use UTF-8 for skill creator file I/O"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63344 Box the MCP session recovery future",
+      "translated": "Box the MCP session recovery future"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63348 Refresh managed MCP requirements in place",
+      "translated": "Refresh managed MCP requirements in place"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63351 Abort the remote app-server worker when its client is dropped",
+      "translated": "Abort the remote app-server worker when its client is dropped"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63352 Keep `TuiKeymap::clone` out of line",
+      "translated": "Keep `TuiKeymap::clone` out of line"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63353 Share WebSocket dial future code across connection paths",
+      "translated": "Share WebSocket dial future code across connection paths"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63354 Deliver detached message board notices to native agents",
+      "translated": "Deliver detached message board notices to native agents"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63356 Box MCP transport setup and initialization retry futures",
+      "translated": "Box MCP transport setup and initialization retry futures"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63357 Scope Guardian subscriptions to live reviewers",
+      "translated": "Scope Guardian subscriptions to live reviewers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63361 Preserve Guardian v3 evidence delivery across root reloads",
+      "translated": "Preserve Guardian v3 evidence delivery across root reloads"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63363 Refresh Guardian v3 evidence before retrying an approval review",
+      "translated": "Refresh Guardian v3 evidence before retrying an approval review"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63364 Exclude user image attachments from Guardian review evidence",
+      "translated": "Exclude user image attachments from Guardian review evidence"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63365 Clean up network approvals when command startup is interrupted",
+      "translated": "Clean up network approvals when command startup is interrupted"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63368 Include completed audio transcripts in Guardian review context",
+      "translated": "Include completed audio transcripts in Guardian review context"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63376 Allow per-subagent service tiers in `spawn_agent`",
+      "translated": "Allow per-subagent service tiers in `spawn_agent`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63377 Fix project config diagnostics after an unknown setting",
+      "translated": "Fix project config diagnostics after an unknown setting"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63381 Omit final-answer schemas from legacy remote compaction",
+      "translated": "Omit final-answer schemas from legacy remote compaction"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63382 Avoid cloning turn history in `thread/fork`",
+      "translated": "Avoid cloning turn history in `thread/fork`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63386 Preserve slashes in default branch names for remote diffs",
+      "translated": "Preserve slashes in default branch names for remote diffs"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63388 Show and copy file paths from TUI sidebar previews",
+      "translated": "Show and copy file paths from TUI sidebar previews"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63390 Apply current approvals reviewer policy after thread revert",
+      "translated": "Apply current approvals reviewer policy after thread revert"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63392 Remove the disabled-app mention popup test",
+      "translated": "Remove the disabled-app mention popup test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63393 Consolidate Responses WebSocket streaming coverage",
+      "translated": "Consolidate Responses WebSocket streaming coverage"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63396 Remove the redundant TUI test for default collaboration mode",
+      "translated": "Remove the redundant TUI test for default collaboration mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63397 Remove duplicate MCP HTTP response size-limit test",
+      "translated": "Remove duplicate MCP HTTP response size-limit test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63398 Consolidate Responses WebSocket v2 continuation tests",
+      "translated": "Consolidate Responses WebSocket v2 continuation tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63400 Use session permission profiles for local `/diff`",
+      "translated": "Use session permission profiles for local `/diff`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63401 Remove the empty plugin list rendering test",
+      "translated": "Remove the empty plugin list rendering test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63404 Remove duplicate legacy MCP HTTP response size test",
+      "translated": "Remove duplicate legacy MCP HTTP response size test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63406 Specialize blocking OTLP/HTTP providers for single-signal export",
+      "translated": "Specialize blocking OTLP/HTTP providers for single-signal export"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63408 Remove the app-server's test-only thread summary helper",
+      "translated": "Remove the app-server's test-only thread summary helper"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63409 Remove redundant Responses WebSocket v2 beta header test",
+      "translated": "Remove redundant Responses WebSocket v2 beta header test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63414 Remove the empty-preview rollout summary test",
+      "translated": "Remove the empty-preview rollout summary test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63415 Terminate unregistered exec processes on startup interruption",
+      "translated": "Terminate unregistered exec processes on startup interruption"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63419 Preserve slash command selection across TUI connection changes",
+      "translated": "Preserve slash command selection across TUI connection changes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63422 Test subagent metadata on stored thread conversions",
+      "translated": "Test subagent metadata on stored thread conversions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63423 Remove test-only agent message grouping from TUI backtracking",
+      "translated": "Remove test-only agent message grouping from TUI backtracking"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63427 Make Codex tests more portable across environments",
+      "translated": "Make Codex tests more portable across environments"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63428 Keep active turns running when `/compact` is rejected",
+      "translated": "Keep active turns running when `/compact` is rejected"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63433 Remove the TUI's test-only MCP inventory conversion",
+      "translated": "Remove the TUI's test-only MCP inventory conversion"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63438 Route Statsig requests through Codex's HTTP client",
+      "translated": "Route Statsig requests through Codex's HTTP client"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63440 Defer tool search indexing until the first search",
+      "translated": "Defer tool search indexing until the first search"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63441 Keep TUI event receivers with their threads",
+      "translated": "Keep TUI event receivers with their threads"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63444 Resolve subagent nicknames in TUI transcripts",
+      "translated": "Resolve subagent nicknames in TUI transcripts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63445 Preserve the TUI logo's aspect ratio across terminal cell sizes",
+      "translated": "Preserve the TUI logo's aspect ratio across terminal cell sizes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63446 Avoid unnecessary clones in local thread conversions",
+      "translated": "Avoid unnecessary clones in local thread conversions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63448 Add Statsig bootstrap to the Codex backend client",
+      "translated": "Add Statsig bootstrap to the Codex backend client"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63454 Handle TCP resets in the code mode session recovery test",
+      "translated": "Handle TCP resets in the code mode session recovery test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63456 Defer paginated thread history updates on NFS",
+      "translated": "Defer paginated thread history updates on NFS"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63458 Avoid cloning realtime conversation events before sending them",
+      "translated": "Avoid cloning realtime conversation events before sending them"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63460 Avoid redundant buffer copies when applying patches",
+      "translated": "Avoid redundant buffer copies when applying patches"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63461 Request omission of preliminary reasoning ciphertext",
+      "translated": "Request omission of preliminary reasoning ciphertext"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63462 Support model and reasoning effort overrides in remote exec",
+      "translated": "Support model and reasoning effort overrides in remote exec"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63468 Honor explicit plugin disablement without a global default",
+      "translated": "Honor explicit plugin disablement without a global default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63471 Speed up remote control reconnects when a controller is active",
+      "translated": "Speed up remote control reconnects when a controller is active"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63473 Reuse config server discovery when loading managed policy",
+      "translated": "Reuse config server discovery when loading managed policy"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63474 Support encrypted context from MCP session-start hooks",
+      "translated": "Support encrypted context from MCP session-start hooks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63475 Trace lock acquisition during cloud catalog refresh",
+      "translated": "Trace lock acquisition during cloud catalog refresh"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63476 Add gateway enrollment to local managed requirements",
+      "translated": "Add gateway enrollment to local managed requirements"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63479 Exclude sequence numbers from Responses stream deltas by default",
+      "translated": "Exclude sequence numbers from Responses stream deltas by default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63484 Scaffold the plugin archive verification crate",
+      "translated": "Scaffold the plugin archive verification crate"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63487 Add signature verification for Plugin Service archives",
+      "translated": "Add signature verification for Plugin Service archives"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63489 Verify signed remote plugin archives before extraction",
+      "translated": "Verify signed remote plugin archives before extraction"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63490 Cache Plugin Service signing keys for archive verification",
+      "translated": "Cache Plugin Service signing keys for archive verification"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63491 Coalesce concurrent plugin signing key fetches",
+      "translated": "Coalesce concurrent plugin signing key fetches"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63497 Connect Codex Desktop MCP over Unix sockets",
+      "translated": "Connect Codex Desktop MCP over Unix sockets"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63513 Direct Guardian to read user instructions before its first verdict",
+      "translated": "Direct Guardian to read user instructions before its first verdict"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63514 Prewarm the Guardian v3 root reviewer for automatic approvals",
+      "translated": "Prewarm the Guardian v3 root reviewer for automatic approvals"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63515 Honor configured and saved approvals in `codex exec`",
+      "translated": "Honor configured and saved approvals in `codex exec`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63516 Avoid panics when TUI recovery diagnostics fail to write",
+      "translated": "Avoid panics when TUI recovery diagnostics fail to write"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63520 Wait for foreground terminal ownership before resuming the TUI",
+      "translated": "Wait for foreground terminal ownership before resuming the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63523 Preserve accepted prompts when turn setup is interrupted",
+      "translated": "Preserve accepted prompts when turn setup is interrupted"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63525 Require thread stores to provide a session model ID store",
+      "translated": "Require thread stores to provide a session model ID store"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63527 Test remote plugin archive verification end to end",
+      "translated": "Test remote plugin archive verification end to end"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63528 Verify eval plugin archives with scoped signing keys",
+      "translated": "Verify eval plugin archives with scoped signing keys"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63532 Let extensions supply per-request authentication for MCP servers",
+      "translated": "Let extensions supply per-request authentication for MCP servers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63533 Refresh the model catalog from Responses WebSocket handshakes",
+      "translated": "Refresh the model catalog from Responses WebSocket handshakes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63537 Reap idle local code-mode hosts after five seconds",
+      "translated": "Reap idle local code-mode hosts after five seconds"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63540 Deduplicate MCP text fallbacks in Code Mode output",
+      "translated": "Deduplicate MCP text fallbacks in Code Mode output"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63544 Avoid keyring unlock prompts on headless Linux",
+      "translated": "Avoid keyring unlock prompts on headless Linux"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63545 Report workspace kind on TUI composer turns",
+      "translated": "Report workspace kind on TUI composer turns"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63553 Use the active thread's provider in the TUI model picker",
+      "translated": "Use the active thread's provider in the TUI model picker"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63563 Release unchanged prompt image buffers when callers drop them",
+      "translated": "Release unchanged prompt image buffers when callers drop them"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63588 Avoid exec-server port races in selected capability tests",
+      "translated": "Avoid exec-server port races in selected capability tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63589 Scope `resume --approve-for-me` to the initial conversation",
+      "translated": "Scope `resume --approve-for-me` to the initial conversation"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63593 Remove legacy thread summary test helpers from the app server",
+      "translated": "Remove legacy thread summary test helpers from the app server"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63594 Add opt-in deferred image generation in code mode",
+      "translated": "Add opt-in deferred image generation in code mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63599 Let users retry a failed TUI reconnect with Ctrl+R",
+      "translated": "Let users retry a failed TUI reconnect with Ctrl+R"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63603 Test thread previews through the app-server rollout path",
+      "translated": "Test thread previews through the app-server rollout path"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63604 Remove the custom MCP tool approval precedence test",
+      "translated": "Remove the custom MCP tool approval precedence test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63605 Remove the test-only plugin guidance renderer",
+      "translated": "Remove the test-only plugin guidance renderer"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63613 Report per-server MCP startup durations",
+      "translated": "Report per-server MCP startup durations"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63614 Simplify plugin MCP approval policy tests",
+      "translated": "Simplify plugin MCP approval policy tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63618 Bump `etherparse` to 0.21.1 in the Linux sandbox",
+      "translated": "Bump `etherparse` to 0.21.1 in the Linux sandbox"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63619 Remove the TUI snapshot test for `/mcp` secret masking",
+      "translated": "Remove the TUI snapshot test for `/mcp` secret masking"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63621 Let idle child threads unload while the message board is connected",
+      "translated": "Let idle child threads unload while the message board is connected"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63635 Test plugin MCP tool approval overrides in the plugin cache",
+      "translated": "Test plugin MCP tool approval overrides in the plugin cache"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63639 Remove the legacy test-only `/mcp` renderer",
+      "translated": "Remove the legacy test-only `/mcp` renderer"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63641 Route in-memory message board notifications through app-server",
+      "translated": "Route in-memory message board notifications through app-server"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63647 Return startup timing with MCP connection attempts",
+      "translated": "Return startup timing with MCP connection attempts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63648 Remove the unused agent extension crate",
+      "translated": "Remove the unused agent extension crate"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63649 Frame pending native agent calls as Guardian approval requests",
+      "translated": "Frame pending native agent calls as Guardian approval requests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63652 Remove unused SQLite thread-listing helpers from rollout",
+      "translated": "Remove unused SQLite thread-listing helpers from rollout"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63654 Accept an explicit tool call in Guardian review requests",
+      "translated": "Accept an explicit tool call in Guardian review requests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63655 Avoid model lookups for thread metadata and goal updates",
+      "translated": "Avoid model lookups for thread metadata and goal updates"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63660 Remove the unused `codex-utils-readiness` crate",
+      "translated": "Remove the unused `codex-utils-readiness` crate"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63661 Remove no-op rate limit polling hooks from the TUI",
+      "translated": "Remove no-op rate limit polling hooks from the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63664 Make unified exec output closure race-safe",
+      "translated": "Make unified exec output closure race-safe"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63666 Defer parsing response items until completion when streaming is suppressed",
+      "translated": "Defer parsing response items until completion when streaming is suppressed"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63667 Keep rejected audio file IDs out of protocol events",
+      "translated": "Keep rejected audio file IDs out of protocol events"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63668 Make the remote MCP timeout test expire during discovery",
+      "translated": "Make the remote MCP timeout test expire during discovery"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63669 Remove unused HTTP client APIs",
+      "translated": "Remove unused HTTP client APIs"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63673 Batch Guardian review history cutoffs by root thread",
+      "translated": "Batch Guardian review history cutoffs by root thread"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63675 Wait for pending history writes before Guardian v3 reviews",
+      "translated": "Wait for pending history writes before Guardian v3 reviews"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63677 Fix Home and End navigation in the agent center",
+      "translated": "Fix Home and End navigation in the agent center"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63678 Remove unused spawned-thread lookups by agent path",
+      "translated": "Remove unused spawned-thread lookups by agent path"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63682 Remove unused core config loading wrappers",
+      "translated": "Remove unused core config loading wrappers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63683 Align sandbox retries with the permissions reviewed for them",
+      "translated": "Align sandbox retries with the permissions reviewed for them"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63692 Remove unused standalone connector listing helpers",
+      "translated": "Remove unused standalone connector listing helpers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63693 Preserve Guardian review evidence when callers are cancelled",
+      "translated": "Preserve Guardian review evidence when callers are cancelled"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63695 Measure initial output collection time for `exec_command`",
+      "translated": "Measure initial output collection time for `exec_command`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63701 Show URL elicitation instructions in the TUI confirmation",
+      "translated": "Show URL elicitation instructions in the TUI confirmation"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63708 Refresh the Codex CLI screenshot in the README",
+      "translated": "Refresh the Codex CLI screenshot in the README"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63710 Detect Ghostty truecolor when SSH omits `COLORTERM`",
+      "translated": "Detect Ghostty truecolor when SSH omits `COLORTERM`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63711 Bind sandbox CA access to the prepared managed proxy route",
+      "translated": "Bind sandbox CA access to the prepared managed proxy route"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63719 Trace fork history preparation and spawn-edge persistence",
+      "translated": "Trace fork history preparation and spawn-edge persistence"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63727 Remove the image generation extension's dependency on `codex-core`",
+      "translated": "Remove the image generation extension's dependency on `codex-core`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63729 Keep terminal pet animations in step with task status",
+      "translated": "Keep terminal pet animations in step with task status"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63730 Allow async user messages through code mode",
+      "translated": "Allow async user messages through code mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63735 Deduplicate model catalog strings in memory",
+      "translated": "Deduplicate model catalog strings in memory"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63736 Restore the TUI Working indicator when a Stop hook continues a turn",
+      "translated": "Restore the TUI Working indicator when a Stop hook continues a turn"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63740 Prefer terminal clipboard writes in VS Code dev containers",
+      "translated": "Prefer terminal clipboard writes in VS Code dev containers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63741 Add composer borders when the terminal background is unknown",
+      "translated": "Add composer borders when the terminal background is unknown"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63742 Use root evidence in Guardian reviews for hosted agents",
+      "translated": "Use root evidence in Guardian reviews for hosted agents"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63743 Review saved exec escalations when read denials apply",
+      "translated": "Review saved exec escalations when read denials apply"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63748 Fix blank lines and backgrounds in nested TUI rows",
+      "translated": "Fix blank lines and backgrounds in nested TUI rows"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63752 Add vertical layouts to custom status lines",
+      "translated": "Add vertical layouts to custom status lines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63755 Support inline code in custom status lines",
+      "translated": "Support inline code in custom status lines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63757 Add whitespace preservation to status line text",
+      "translated": "Add whitespace preservation to status line text"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63758 Search inline link labels in user messages",
+      "translated": "Search inline link labels in user messages"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63762 Add a process-wide runtime for Statsig evaluations",
+      "translated": "Add a process-wide runtime for Statsig evaluations"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63766 Support structured dynamic tool results in Code Mode",
+      "translated": "Support structured dynamic tool results in Code Mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63767 Stabilize code-mode panic and process metrics tests",
+      "translated": "Stabilize code-mode panic and process metrics tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63769 Track additional context in conversation world state",
+      "translated": "Track additional context in conversation world state"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63770 Include parent evidence in recorded Guardian reviews",
+      "translated": "Include parent evidence in recorded Guardian reviews"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63773 Make Bazel Rust tests portable across Linux environments",
+      "translated": "Make Bazel Rust tests portable across Linux environments"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63774 Preserve Daybreak selection across automatic goal continuations",
+      "translated": "Preserve Daybreak selection across automatic goal continuations"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63775 Require port grants for Linux sandbox proxy bridges",
+      "translated": "Require port grants for Linux sandbox proxy bridges"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63780 Add opt-in Statsig initialization to Codex core",
+      "translated": "Add opt-in Statsig initialization to Codex core"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63781 Reuse configuration server OAuth discovery across startup reads",
+      "translated": "Reuse configuration server OAuth discovery across startup reads"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63782 Recover when an MCP reply hits an expired HTTP session",
+      "translated": "Recover when an MCP reply hits an expired HTTP session"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63784 Prevent accidental TUI interrupts after a steer is accepted",
+      "translated": "Prevent accidental TUI interrupts after a steer is accepted"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63785 Preserve multiline pastes without bracketed paste markers",
+      "translated": "Preserve multiline pastes without bracketed paste markers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63786 Show a resize cursor on the TUI workspace divider",
+      "translated": "Show a resize cursor on the TUI workspace divider"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63788 Collapse turn details by default in the full-screen transcript",
+      "translated": "Collapse turn details by default in the full-screen transcript"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63789 Consolidate terminal capabilities in the TUI",
+      "translated": "Consolidate terminal capabilities in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63790 Centralize TUI terminal capability decisions",
+      "translated": "Centralize TUI terminal capability decisions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63793 Centralize terminal compatibility policy in the TUI",
+      "translated": "Centralize terminal compatibility policy in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63797 Centralize TUI clipboard decisions in terminal capabilities",
+      "translated": "Centralize TUI clipboard decisions in terminal capabilities"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63801 Centralize TUI image capability checks",
+      "translated": "Centralize TUI image capability checks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63802 Centralize terminal capability checks in the TUI",
+      "translated": "Centralize terminal capability checks in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63806 Harden SSH host checks for plugin marketplaces",
+      "translated": "Harden SSH host checks for plugin marketplaces"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63807 Discover model catalogs from HTTPS gateways",
+      "translated": "Discover model catalogs from HTTPS gateways"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63808 Fix API workload identity authentication at startup and refresh",
+      "translated": "Fix API workload identity authentication at startup and refresh"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63809 Preserve the saved Daybreak choice across live goal continuations",
+      "translated": "Preserve the saved Daybreak choice across live goal continuations"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63810 Use ChatGPT account preferences for Codex voice chat",
+      "translated": "Use ChatGPT account preferences for Codex voice chat"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63811 Update packaged ripgrep to 16.0.0",
+      "translated": "Update packaged ripgrep to 16.0.0"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63821 Enable fixed launch directories for shared MCP REPL servers",
+      "translated": "Enable fixed launch directories for shared MCP REPL servers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63832 Skip shadow skill selection without a metrics client",
+      "translated": "Skip shadow skill selection without a metrics client"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63834 Reduce n-gram allocations in dynamic skill selection",
+      "translated": "Reduce n-gram allocations in dynamic skill selection"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63837 Record root turn IDs in Guardian review analytics",
+      "translated": "Record root turn IDs in Guardian review analytics"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63838 Scope TUI rate limits to the active thread's provider",
+      "translated": "Scope TUI rate limits to the active thread's provider"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63843 Raise the per-value additional context limit to 10,000 tokens",
+      "translated": "Raise the per-value additional context limit to 10,000 tokens"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63844 Render bidirectional transcript text on terminals without native ordering",
+      "translated": "Render bidirectional transcript text on terminals without native ordering"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63845 Render bidirectional text in full-screen transcripts",
+      "translated": "Render bidirectional text in full-screen transcripts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63877 Show the quota plan in `/status`",
+      "translated": "Show the quota plan in `/status`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63886 Carry prompt wellbeing results through answer moderation",
+      "translated": "Carry prompt wellbeing results through answer moderation"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63887 Wait for subagent transcripts before enabling sidebar selection",
+      "translated": "Wait for subagent transcripts before enabling sidebar selection"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63888 Fix pasting packed bitmap images on Windows",
+      "translated": "Fix pasting packed bitmap images on Windows"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63889 Isolate Git discovery in remote apply_patch turn diff tests",
+      "translated": "Isolate Git discovery in remote apply_patch turn diff tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63894 Drain stdout through closure in the PTY attachment test",
+      "translated": "Drain stdout through closure in the PTY attachment test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63896 Publish process exit status and exit code together",
+      "translated": "Publish process exit status and exit code together"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63897 Move plugin skill namespace resolution into the skills loader",
+      "translated": "Move plugin skill namespace resolution into the skills loader"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63898 Drop the production dependency on `codex-core` from app-server transport",
+      "translated": "Drop the production dependency on `codex-core` from app-server transport"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63922 Make the context spill threshold configurable for MCP hooks",
+      "translated": "Make the context spill threshold configurable for MCP hooks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63926 Present encrypted subagent replies as evidence in Guardian reviews",
+      "translated": "Present encrypted subagent replies as evidence in Guardian reviews"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63929 Remove the connector dependency from `codex-tools`",
+      "translated": "Remove the connector dependency from `codex-tools`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63937 Limit the sandbox’s `codex-otel` dependency to Windows",
+      "translated": "Limit the sandbox’s `codex-otel` dependency to Windows"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63940 Keep Guardian V3 verdicts valid across unrelated context updates",
+      "translated": "Keep Guardian V3 verdicts valid across unrelated context updates"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63941 Let Guardian V3 review actions while evidence routing is pending",
+      "translated": "Let Guardian V3 review actions while evidence routing is pending"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63942 Remove unused Guardian evidence write acknowledgments",
+      "translated": "Remove unused Guardian evidence write acknowledgments"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63948 Use reset checks for attached Guardian V3 reviews",
+      "translated": "Use reset checks for attached Guardian V3 reviews"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63949 Add opt-in shadow intake for Guardian V3",
+      "translated": "Add opt-in shadow intake for Guardian V3"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63986 Extract shared network policy types from the proxy crate",
+      "translated": "Extract shared network policy types from the proxy crate"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63987 Harden Guardian v2 hosted messaging tests",
+      "translated": "Harden Guardian v2 hosted messaging tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63988 Restart Guardian v3 shadow intake when Auto Review resumes",
+      "translated": "Restart Guardian v3 shadow intake when Auto Review resumes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63989 Keep TUI tool groups independent when results arrive late",
+      "translated": "Keep TUI tool groups independent when results arrive late"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63990 Use lightweight settings for app-server thread metadata",
+      "translated": "Use lightweight settings for app-server thread metadata"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63992 Suppress Kitty graphics replies on every pet image chunk",
+      "translated": "Suppress Kitty graphics replies on every pet image chunk"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63993 Remove the shadow skill ranking experiment",
+      "translated": "Remove the shadow skill ranking experiment"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63994 Avoid cloning thread metadata during rollout read repair",
+      "translated": "Avoid cloning thread metadata during rollout read repair"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63995 Notify extensions when Guardian policy changes the approvals reviewer",
+      "translated": "Notify extensions when Guardian policy changes the approvals reviewer"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63996 Fix clipboard notices in the transcript overlay",
+      "translated": "Fix clipboard notices in the transcript overlay"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63997 Make TUI workspace divider drags more responsive",
+      "translated": "Make TUI workspace divider drags more responsive"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63998 Skip reasoning effort animations during TUI thread replay",
+      "translated": "Skip reasoning effort animations during TUI thread replay"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#63999 Preserve sidebar clicks when the terminal gains focus",
+      "translated": "Preserve sidebar clicks when the terminal gains focus"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64000 Skip `SessionEnd` hooks when child threads shut down",
+      "translated": "Skip `SessionEnd` hooks when child threads shut down"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64001 Initialize Statsig feature gates across Codex launch modes",
+      "translated": "Initialize Statsig feature gates across Codex launch modes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64002 Preserve initial turn input when suspension races with startup",
+      "translated": "Preserve initial turn input when suspension races with startup"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64003 Allow callers to redact encoded JSON request bodies from logs",
+      "translated": "Allow callers to redact encoded JSON request bodies from logs"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64004 Update the TUI thread replay snapshot to include composer borders",
+      "translated": "Update the TUI thread replay snapshot to include composer borders"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64005 Batch native scrollback replays during history refill",
+      "translated": "Batch native scrollback replays during history refill"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64006 Update the Bazel `zstd` dependency to 1.6.0",
+      "translated": "Update the Bazel `zstd` dependency to 1.6.0"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64007 Add `maxLines` to statusline text blocks",
+      "translated": "Add `maxLines` to statusline text blocks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64008 Add a directional `box` element for custom status lines",
+      "translated": "Add a directional `box` element for custom status lines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64009 Add flexible spacers to custom statusline layouts",
+      "translated": "Add flexible spacers to custom statusline layouts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64010 Add inline badges to custom statuslines",
+      "translated": "Add inline badges to custom statuslines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64011 Clean up abandoned MCP sessions during HTTP recovery",
+      "translated": "Clean up abandoned MCP sessions during HTTP recovery"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64012 Move environment selection tests into a dedicated file",
+      "translated": "Move environment selection tests into a dedicated file"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64013 Preserve native exit codes in Windows PowerShell hooks",
+      "translated": "Preserve native exit codes in Windows PowerShell hooks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64014 Surface session lookup errors in the TUI",
+      "translated": "Surface session lookup errors in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64015 Show background command launches and late results in the TUI",
+      "translated": "Show background command launches and late results in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64016 Bundle the Statsig client key in release builds",
+      "translated": "Bundle the Statsig client key in release builds"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64018 Keep interrupt guidance visible during TUI streaming",
+      "translated": "Keep interrupt guidance visible during TUI streaming"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64023 Support numeric MCP elicitation fields in the TUI",
+      "translated": "Support numeric MCP elicitation fields in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64024 Show TUI shortcut hints for the focused pane",
+      "translated": "Show TUI shortcut hints for the focused pane"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64025 Show Command Center shortcuts that match focus and input",
+      "translated": "Show Command Center shortcuts that match focus and input"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64026 Show status for subagent waits without targets in the TUI",
+      "translated": "Show status for subagent waits without targets in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64052 Honor per-executor plugin settings in capability discovery",
+      "translated": "Honor per-executor plugin settings in capability discovery"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64053 Extract TUI sidebar input routing into its own module",
+      "translated": "Extract TUI sidebar input routing into its own module"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64054 Refactor TUI sidebar chooser input handling",
+      "translated": "Refactor TUI sidebar chooser input handling"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64055 Add mouse controls to hide and restore the TUI sidebar",
+      "translated": "Add mouse controls to hide and restore the TUI sidebar"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64058 Fix Unicode fuzzy matching and slash popup activation",
+      "translated": "Fix Unicode fuzzy matching and slash popup activation"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64067 Fix code fence tracking in the TUI streaming preview",
+      "translated": "Fix code fence tracking in the TUI streaming preview"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64069 Prevent Kitty pet animation flicker in tmux",
+      "translated": "Prevent Kitty pet animation flicker in tmux"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64071 Resolve TUI image attachments relative to the file search root",
+      "translated": "Resolve TUI image attachments relative to the file search root"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64128 Test hosted root turn suspension before roster preparation",
+      "translated": "Test hosted root turn suspension before roster preparation"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64152 Drop the child session during Statsig startup test cleanup",
+      "translated": "Drop the child session during Statsig startup test cleanup"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64157 Use Guardian V3 to assess recorded tool calls",
+      "translated": "Use Guardian V3 to assess recorded tool calls"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64159 Simplify tool executor lifetimes",
+      "translated": "Simplify tool executor lifetimes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64160 Verify manual approval provenance in Guardian transcripts",
+      "translated": "Verify manual approval provenance in Guardian transcripts"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64164 Add compact filesystem context for workspace-write profiles",
+      "translated": "Add compact filesystem context for workspace-write profiles"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64166 Cap evidence stored on Guardian v3 shadow boards",
+      "translated": "Cap evidence stored on Guardian v3 shadow boards"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64179 Test and document MCP message board notification delivery",
+      "translated": "Test and document MCP message board notification delivery"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64184 Add metrics for Statsig updates and evaluations",
+      "translated": "Add metrics for Statsig updates and evaluations"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64187 Configure Guardian V3 shadow reviews from the root thread",
+      "translated": "Configure Guardian V3 shadow reviews from the root thread"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64192 Support PRIMARY selection in Wayland sessions",
+      "translated": "Support PRIMARY selection in Wayland sessions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64193 Keep TUI tool calls grouped across hidden reasoning",
+      "translated": "Keep TUI tool calls grouped across hidden reasoning"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64195 Preserve TUI row shading across redraws in Apple Terminal",
+      "translated": "Preserve TUI row shading across redraws in Apple Terminal"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64199 Fix TUI prompt editing with partially loaded history",
+      "translated": "Fix TUI prompt editing with partially loaded history"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64202 Smooth transitions between TUI reasoning headings",
+      "translated": "Smooth transitions between TUI reasoning headings"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64204 Batch terminal writes when inserting TUI history",
+      "translated": "Batch terminal writes when inserting TUI history"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64207 Save and cycle through side chats in TUI scrollback mode",
+      "translated": "Save and cycle through side chats in TUI scrollback mode"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64211 Open and highlight file line ranges in the TUI",
+      "translated": "Open and highlight file line ranges in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64214 Fix Unicode highlighting in fuzzy file search",
+      "translated": "Fix Unicode highlighting in fuzzy file search"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64219 Focus the sidebar chooser when clicking empty space",
+      "translated": "Focus the sidebar chooser when clicking empty space"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64221 Keep MCP startup from showing the TUI as working",
+      "translated": "Keep MCP startup from showing the TUI as working"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64230 Render matching file link labels once in the TUI",
+      "translated": "Render matching file link labels once in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64232 Consolidate TUI tests and prune snapshots",
+      "translated": "Consolidate TUI tests and prune snapshots"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64235 Fix `fd` search summaries in the terminal UI",
+      "translated": "Fix `fd` search summaries in the terminal UI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64236 Clear stale turn and review state when the TUI resumes",
+      "translated": "Clear stale turn and review state when the TUI resumes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64253 Restore hidden sidebars with the workspace shortcut",
+      "translated": "Restore hidden sidebars with the workspace shortcut"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64254 Render local Markdown images inline in TUI replies",
+      "translated": "Render local Markdown images inline in TUI replies"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64256 Keep the TUI status timer ticking with animations disabled",
+      "translated": "Keep the TUI status timer ticking with animations disabled"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64258 Open `/diff` in a TUI sidebar tab",
+      "translated": "Open `/diff` in a TUI sidebar tab"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64259 Resolve Command Center worktree groups in the background",
+      "translated": "Resolve Command Center worktree groups in the background"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64310 Fix lifecycle hook dispatch for hosted subagents",
+      "translated": "Fix lifecycle hook dispatch for hosted subagents"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64324 Compute the Responses WebSocket privacy flag before building the request",
+      "translated": "Compute the Responses WebSocket privacy flag before building the request"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64341 Persist command completions when approval is declined or fails",
+      "translated": "Persist command completions when approval is declined or fails"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64345 Gate hosted Guardian test helpers to non-Windows builds",
+      "translated": "Gate hosted Guardian test helpers to non-Windows builds"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64346 Drain unified exec launch failure events before session shutdown",
+      "translated": "Drain unified exec launch failure events before session shutdown"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64349 Preserve command approval items through turn interruption",
+      "translated": "Preserve command approval items through turn interruption"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64355 Share tool approval logic across initial attempts and retries",
+      "translated": "Share tool approval logic across initial attempts and retries"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64367 Finish approved remote one-shot commands after startup interruption",
+      "translated": "Finish approved remote one-shot commands after startup interruption"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64368 Interrupt running commands promptly when approval is canceled",
+      "translated": "Interrupt running commands promptly when approval is canceled"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64369 Respect sandbox read restrictions in remote plugin approvals",
+      "translated": "Respect sandbox read restrictions in remote plugin approvals"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64382 Clean up unused TUI image paste files on exit",
+      "translated": "Clean up unused TUI image paste files on exit"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64384 Report pending startup dialogs through terminal program status",
+      "translated": "Report pending startup dialogs through terminal program status"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64388 Bind Linux sandbox paths before shell snapshot replay",
+      "translated": "Bind Linux sandbox paths before shell snapshot replay"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64391 Remove dim styling from hook details in the TUI",
+      "translated": "Remove dim styling from hook details in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64393 Track server-confirmed thread permissions in the TUI",
+      "translated": "Track server-confirmed thread permissions in the TUI"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64396 Show confirmed thread permissions in TUI status",
+      "translated": "Show confirmed thread permissions in TUI status"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64398 Seal synthetic mounts in read-restricted Linux sandboxes",
+      "translated": "Seal synthetic mounts in read-restricted Linux sandboxes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64400 Fix TUI Markdown line breaks before inline code",
+      "translated": "Fix TUI Markdown line breaks before inline code"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64411 Fit the Agent Command Center grouping header to the panel",
+      "translated": "Fit the Agent Command Center grouping header to the panel"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64415 Preserve Linux sandbox restrictions across writable symlink aliases",
+      "translated": "Preserve Linux sandbox restrictions across writable symlink aliases"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64416 Honor declared filesystem permissions in Windows sandboxes",
+      "translated": "Honor declared filesystem permissions in Windows sandboxes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64422 Require a resolved filesystem policy before probing Bubblewrap",
+      "translated": "Require a resolved filesystem policy before probing Bubblewrap"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64425 Keep MCP guardian elicitation fixtures local in remote tests",
+      "translated": "Keep MCP guardian elicitation fixtures local in remote tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64527 Filter MCP server status tools by connector ID",
+      "translated": "Filter MCP server status tools by connector ID"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64540 Limit per-stream buffering in the Noise relay",
+      "translated": "Limit per-stream buffering in the Noise relay"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64616 Fix untracked file handling in the TUI Git diff",
+      "translated": "Fix untracked file handling in the TUI Git diff"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64629 Make Ctrl+C quit the startup folder trust prompt",
+      "translated": "Make Ctrl+C quit the startup folder trust prompt"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64641 Build TUI startup preferences from the final config layers",
+      "translated": "Build TUI startup preferences from the final config layers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64643 Carry local TUI settings through startup",
+      "translated": "Carry local TUI settings through startup"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64645 Reload TUI preferences from configuration layers",
+      "translated": "Reload TUI preferences from configuration layers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64650 Load TUI client preferences from configuration layers",
+      "translated": "Load TUI client preferences from configuration layers"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64651 Add metadata-only reads to the thread store",
+      "translated": "Add metadata-only reads to the thread store"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64653 Verify Guardian network approvals against a mock origin",
+      "translated": "Verify Guardian network approvals against a mock origin"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64659 Ignore `RUSTSEC-2026-0620` in Cargo advisory checks",
+      "translated": "Ignore `RUSTSEC-2026-0620` in Cargo advisory checks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64672 Allow local MCP HTTP header helpers to receive selected env vars",
+      "translated": "Allow local MCP HTTP header helpers to receive selected env vars"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64678 Clarify the Code Mode result default and scope the Bazel test helper",
+      "translated": "Clarify the Code Mode result default and scope the Bazel test helper"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64680 Wake sleeping hosted roots on injected agent mail",
+      "translated": "Wake sleeping hosted roots on injected agent mail"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64704 Streamline rollout history handling for thread forks",
+      "translated": "Streamline rollout history handling for thread forks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64729 Frame pending native multi-agent calls in Guardian reviews",
+      "translated": "Frame pending native multi-agent calls in Guardian reviews"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64731 Centralize multi-agent V2 runtime checks",
+      "translated": "Centralize multi-agent V2 runtime checks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64735 Support the V3 multi-agent selector on the V2 runtime",
+      "translated": "Support the V3 multi-agent selector on the V2 runtime"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64740 Honor Stop while recording a declined command approval",
+      "translated": "Honor Stop while recording a declined command approval"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64744 Assert the turn stays active after declining exec approval",
+      "translated": "Assert the turn stays active after declining exec approval"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64750 Resume idle V3 workers with `send_message`",
+      "translated": "Resume idle V3 workers with `send_message`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64752 Avoid unnecessary TUI redraws on terminal focus changes",
+      "translated": "Avoid unnecessary TUI redraws on terminal focus changes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64753 Honor interrupts during resumable `exec_command` startup",
+      "translated": "Honor interrupts during resumable `exec_command` startup"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64765 Separate TUI transcript rendering from input handling",
+      "translated": "Separate TUI transcript rendering from input handling"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64767 Enable `/archive` in TUI side chats",
+      "translated": "Enable `/archive` in TUI side chats"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64770 Recover cloud conversation history on idle TUI reconnect",
+      "translated": "Recover cloud conversation history on idle TUI reconnect"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64772 Open `/status` in an interactive TUI modal",
+      "translated": "Open `/status` in an interactive TUI modal"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64773 Add list elements to custom status lines",
+      "translated": "Add list elements to custom status lines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64774 Add named icons to custom statuslines",
+      "translated": "Add named icons to custom statuslines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64775 Fix blank gaps and backgrounds in TUI flex rows",
+      "translated": "Fix blank gaps and backgrounds in TUI flex rows"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64777 Preserve Git root casing in the folder trust prompt",
+      "translated": "Preserve Git root casing in the folder trust prompt"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64781 Keep one-shot command timeouts active after approval decisions",
+      "translated": "Keep one-shot command timeouts active after approval decisions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64782 Shadow fresh Guardian V2 approvals with Guardian V3",
+      "translated": "Shadow fresh Guardian V2 approvals with Guardian V3"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64783 Measure Guardian v3 shadow review outcomes and latency",
+      "translated": "Measure Guardian v3 shadow review outcomes and latency"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64784 Retire Guardian V3 shadow boards when intake stops",
+      "translated": "Retire Guardian V3 shadow boards when intake stops"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64785 Keep hosted agent corrections behind pending follow-up tasks",
+      "translated": "Keep hosted agent corrections behind pending follow-up tasks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64788 Remove special-case instructions from the web search tool",
+      "translated": "Remove special-case instructions from the web search tool"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64790 Select the Amazon Bedrock Runtime provider during TUI onboarding",
+      "translated": "Select the Amazon Bedrock Runtime provider during TUI onboarding"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64791 Enable the gateway setup wizard by default",
+      "translated": "Enable the gateway setup wizard by default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64795 Enable the Google Cloud Vertex AI setup wizard by default",
+      "translated": "Enable the Google Cloud Vertex AI setup wizard by default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64796 Reject mid-turn service tier overrides for hosted children",
+      "translated": "Reject mid-turn service tier overrides for hosted children"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64797 Use an in-memory clipboard in TUI tests",
+      "translated": "Use an in-memory clipboard in TUI tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64798 Reject positional arrays for TUI tree elements and props",
+      "translated": "Reject positional arrays for TUI tree elements and props"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64799 Record pre-sampling overhead in turn telemetry",
+      "translated": "Record pre-sampling overhead in turn telemetry"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64800 Trace MCP runtime refresh contention",
+      "translated": "Trace MCP runtime refresh contention"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64804 Record model attribution in persisted token usage",
+      "translated": "Record model attribution in persisted token usage"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64805 Honor the skill installation named in an explicit mention",
+      "translated": "Honor the skill installation named in an explicit mention"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64807 Make agent center help scrollable and status tabs clickable",
+      "translated": "Make agent center help scrollable and status tabs clickable"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64808 Enable mouse-wheel scrolling in the Agent command center",
+      "translated": "Enable mouse-wheel scrolling in the Agent command center"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64810 Require fresh Guardian review after tool input rewrites",
+      "translated": "Require fresh Guardian review after tool input rewrites"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64811 Include direct MCP screenshots in synchronous Guardian reviews",
+      "translated": "Include direct MCP screenshots in synchronous Guardian reviews"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64812 Extract Guardian review evaluation from approval handling",
+      "translated": "Extract Guardian review evaluation from approval handling"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64813 Cancel Guardian V3 shadow reviews on interruption",
+      "translated": "Cancel Guardian V3 shadow reviews on interruption"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64814 Expand the bundled MCP statusline authoring guide",
+      "translated": "Expand the bundled MCP statusline authoring guide"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64819 Keep TUI launch model overrides independent",
+      "translated": "Keep TUI launch model overrides independent"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64820 Preserve service tier intent when starting, resuming, and forking",
+      "translated": "Preserve service tier intent when starting, resuming, and forking"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64821 Use destination app-server defaults for new TUI sessions",
+      "translated": "Use destination app-server defaults for new TUI sessions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64822 Prompt before replacing an existing transcript export",
+      "translated": "Prompt before replacing an existing transcript export"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64823 Use `then_some` for Notes metadata in the multi-environment MCP test",
+      "translated": "Use `then_some` for Notes metadata in the multi-environment MCP test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64826 Add test-only JWT claim disclosure for network proxy aliases",
+      "translated": "Add test-only JWT claim disclosure for network proxy aliases"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64827 Skip host skill discovery in the remote command approval test",
+      "translated": "Skip host skill discovery in the remote command approval test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64828 Connect plugin MCP servers over launcher-provided Unix sockets",
+      "translated": "Connect plugin MCP servers over launcher-provided Unix sockets"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64829 Preserve read-only permissions across repeated thread resumes",
+      "translated": "Preserve read-only permissions across repeated thread resumes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64833 Fix cleanup when unified exec startup is canceled",
+      "translated": "Fix cleanup when unified exec startup is canceled"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64834 Add refreshable JWT bearer grants for network proxy tests",
+      "translated": "Add refreshable JWT bearer grants for network proxy tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64836 Track whether Guardian v3 shadow verdicts are ready by v2",
+      "translated": "Track whether Guardian v3 shadow verdicts are ready by v2"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64837 Allow model catalogs to omit writable-root sentences",
+      "translated": "Allow model catalogs to omit writable-root sentences"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64839 Support prepared creation of persisted threads",
+      "translated": "Support prepared creation of persisted threads"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64882 Size the transcript layout cache to the viewport",
+      "translated": "Size the transcript layout cache to the viewport"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64891 Preserve line breaks in plugin detail descriptions",
+      "translated": "Preserve line breaks in plugin detail descriptions"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64893 Reject colon-containing plugin archive paths on Windows",
+      "translated": "Reject colon-containing plugin archive paths on Windows"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64894 Enable unified exec process tests on non-Unix platforms",
+      "translated": "Enable unified exec process tests on non-Unix platforms"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64899 Use the current MCP runtime context for skill dependency OAuth",
+      "translated": "Use the current MCP runtime context for skill dependency OAuth"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64915 Stabilize span assertions in spawn publication tests",
+      "translated": "Stabilize span assertions in spawn publication tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64917 Trace capability discovery and cloud catalog refresh",
+      "translated": "Trace capability discovery and cloud catalog refresh"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64920 Add a crate for one-shot turn milestone watches",
+      "translated": "Add a crate for one-shot turn milestone watches"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64923 Record why Responses WebSockets fall back to HTTP",
+      "translated": "Record why Responses WebSockets fall back to HTTP"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64930 Discover local and cloud tasks together in the agents overview",
+      "translated": "Discover local and cloud tasks together in the agents overview"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64932 Recover Cloud sessions with paginated TUI history",
+      "translated": "Recover Cloud sessions with paginated TUI history"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64935 Add critical-path snapshots for turn milestones",
+      "translated": "Add critical-path snapshots for turn milestones"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64939 Expose TypeScript signatures in Code Mode's `ALL_TOOLS`",
+      "translated": "Expose TypeScript signatures in Code Mode's `ALL_TOOLS`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64942 Bind JWT bearer grants to HTTPS proxy hooks",
+      "translated": "Bind JWT bearer grants to HTTPS proxy hooks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64960 Handle Stop after multiple command approval declines",
+      "translated": "Handle Stop after multiple command approval declines"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64976 Fix relative `TMPDIR` resolution in the Linux filesystem sandbox",
+      "translated": "Fix relative `TMPDIR` resolution in the Linux filesystem sandbox"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#64993 Always track retained command sessions in world state",
+      "translated": "Always track retained command sessions in world state"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65004 Wait for the Command Center grouping header in the startup test",
+      "translated": "Wait for the Command Center grouping header in the startup test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65007 Preview large JPEGs in the TUI sidebar",
+      "translated": "Preview large JPEGs in the TUI sidebar"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65008 Wait for V3 workers to release their slots when stopped",
+      "translated": "Wait for V3 workers to release their slots when stopped"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65012 Wait for an attached thread in TUI job-control tests",
+      "translated": "Wait for an attached thread in TUI job-control tests"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65017 Avoid delaying sandboxed process exits after output closes",
+      "translated": "Avoid delaying sandboxed process exits after output closes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65021 Wait for complete PTY input in the TUI startup test",
+      "translated": "Wait for complete PTY input in the TUI startup test"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65022 Reject oversized remote sidebar file previews before reading",
+      "translated": "Reject oversized remote sidebar file previews before reading"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65025 Let V3 workers stop after their tool calls finish",
+      "translated": "Let V3 workers stop after their tool calls finish"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65027 Make Guardian V3 housekeeper batch size configurable",
+      "translated": "Make Guardian V3 housekeeper batch size configurable"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65028 Add message-count batching to the Guardian v3 housekeeper",
+      "translated": "Add message-count batching to the Guardian v3 housekeeper"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65029 Accept LF and CRLF checksums for SQLite migrations",
+      "translated": "Accept LF and CRLF checksums for SQLite migrations"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65030 Honor the session directory when resuming after `/cd`",
+      "translated": "Honor the session directory when resuming after `/cd`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65033 Remember the TUI's Cloud environment choice per project",
+      "translated": "Remember the TUI's Cloud environment choice per project"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65034 Rank TUI slash commands by recent usage",
+      "translated": "Rank TUI slash commands by recent usage"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65035 Restore token usage after compaction on paginated thread resume",
+      "translated": "Restore token usage after compaction on paginated thread resume"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65036 Abort pending terminal writes when their turn is cancelled",
+      "translated": "Abort pending terminal writes when their turn is cancelled"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65038 Preserve the exit summary when Ctrl+C is pressed again on Windows",
+      "translated": "Preserve the exit summary when Ctrl+C is pressed again on Windows"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65040 Keep Sixel pets visible during composer sparkle redraws",
+      "translated": "Keep Sixel pets visible during composer sparkle redraws"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65043 Fix app-server daemon startup with BusyBox `ps`",
+      "translated": "Fix app-server daemon startup with BusyBox `ps`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65046 Repair app-server daemon packages with `update --from-cli`",
+      "translated": "Repair app-server daemon packages with `update --from-cli`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65049 Add failure stages and OS error kinds to daemon startup metrics",
+      "translated": "Add failure stages and OS error kinds to daemon startup metrics"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65052 Render web URLs in TUI file citations as hyperlinks",
+      "translated": "Render web URLs in TUI file citations as hyperlinks"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65054 Allow hosts to bind JWT bearer grants to proxy routes",
+      "translated": "Allow hosts to bind JWT bearer grants to proxy routes"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65057 Overlap Noise handshakes with remote environment provisioning",
+      "translated": "Overlap Noise handshakes with remote environment provisioning"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65060 Trace each MCP tool-list page and its retries",
+      "translated": "Trace each MCP tool-list page and its retries"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65061 Add `stop_agent` for multi-agent V3",
+      "translated": "Add `stop_agent` for multi-agent V3"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65062 Trace per-server MCP startup waits during binding capture",
+      "translated": "Trace per-server MCP startup waits during binding capture"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#65063 Add `--cloud` to launch interactive Codex sessions on Cloud",
+      "translated": "Add `--cloud` to launch interactive Codex sessions on Cloud"
+    }
+  ],
+  "translatedAt": "2026-12-04T08:17:42.688Z",
+  "translationEngine": "mock",
+  "translationProvider": "mock",
+  "translationModel": "",
+  "translationEndpointType": "",
+  "translationCharCount": 31991
+}
