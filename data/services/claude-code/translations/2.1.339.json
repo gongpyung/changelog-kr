@@ -1,0 +1,752 @@
+{
+  "version": "2.1.339",
+  "date": "2026-12-07",
+  "parsedAt": "2026-12-08T02:08:30.262Z",
+  "translationStatus": "pending",
+  "entries": [
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry",
+      "translated": "Bedrock, Vertex, Foundry의 `/model`에 Haiku 5.5를 추가했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
+      "translated": "대화가 시작된 계정이나 조직과 다른 환경에서 대화를 계속하기 전에 터미널에 프롬프트를 추가했습니다. 종료, 로그인 변경 또는 복사본에서 계속하기 옵션이 제공됩니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)",
+      "translated": "\"This session belongs to another account\" 대화 상자에 \"다시 묻지 않음\" 선택지를 추가하고, 대화 상자를 비활성화할 수 있는 `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` 옵션을 추가했습니다 (anthropics/claude-code#113656)."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added Remote Control, `/background` and `/fork` to Code Mode",
+      "translated": "Code Mode에 Remote Control, `/background`, `/fork`를 추가했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added View live output to running commands in Remote Control sessions",
+      "translated": "Remote Control 세션에서 실행 중인 명령의 실시간 출력을 볼 수 있는 기능을 추가했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it",
+      "translated": "Anthropic에 직접 또는 게이트웨이를 통해 연결되어 서버 측 보안 검사를 받지 않는 세션에 대해, auto mode의 내장 보안 검사가 종료된다는 경고를 추가했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway",
+      "translated": "Anthropic에 직접 또는 게이트웨이를 통해 연결된 세션에서, auto mode의 내장 보안 검사 종료 후 도구 입력을 수정하는 훅(hook)의 변경 사항에 대한 경고를 추가했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Mods: Added messages, tools and a `from` option to `$.model.complete` and `$.model.stream`; `from` continues a conversation from its cached prefix",
+      "translated": "Mods: `$.model.complete` 및 `$.model.stream`에 messages, tools 및 `from` 옵션을 추가했습니다. `from`은 캐시된 접두사부터 대화를 이어갑니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update",
+      "translated": "Self-hosted runner: 호스트 설정을 복사할 수 없을 때 발생하는 시작 경고를 추가했습니다. 다음 업데이트 전에 원인을 해결하세요."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them",
+      "translated": "작업이 방금 저장되었거나 워크플로가 실행 중이거나 세션이 시작된 상태임에도 불구하고 worktree가 삭제되는 문제를 수정했습니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Edit rewriting every line ending in files that mix CRLF and LF",
+      "translated": "CRLF와 LF가 혼용된 파일에서 Edit 기능이 모든 줄 바꿈 문자를 다시 쓰는 문제를 수정했습니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a partly shown reply disappearing when the connection drops and Claude can't finish it",
+      "translated": "연결이 끊겨 Claude가 답변을 완료하지 못했을 때 부분적으로 표시된 답변이 사라지는 문제를 수정했습니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the first message after a pause, or after resuming a session, occasionally being sent twice and counted twice toward usage",
+      "translated": "일시 중지 후 또는 세션 재개 후 첫 번째 메시지가 간혹 두 번 전송되어 사용량에 두 번 집계되는 문제를 수정했습니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/btw` after a break making your next message pay for the whole conversation again; it now follows `promptCacheTtl`, not `subagentPromptCacheTtl`",
+      "translated": "중단 후 `/btw`를 사용하면 다음 메시지에서 전체 대화 비용이 다시 발생하는 문제를 수정했습니다. 이제 `subagentPromptCacheTtl` 대신 `promptCacheTtl`을 따릅니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed recurring scheduled tasks skipping a run after a resume or restart, and firing extra times on `*/11` and `*/55` minute schedules",
+      "translated": "재개 또는 재시작 후 반복 예약 작업이 실행되지 않거나, `*/11` 및 `*/55` 분 단위 일정에서 추가로 실행되는 문제를 수정했습니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed conversations not being saved on encrypted Linux home folders when the project path is long",
+      "translated": "프로젝트 경로가 길 때 암호화된 Linux 홈 폴더에 대화 내용이 저장되지 않는 문제를 수정했습니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed text that you paste, dictate or type in Japanese, Chinese or Korean at a permission prompt being lost: it now goes to your message",
+      "translated": "권한 요청 프롬프트에서 일본어, 중국어 또는 한국어로 붙여넣거나 받아쓰거나 입력한 텍스트가 손실되는 문제를 수정했습니다. 이제 해당 텍스트는 메시지로 전달됩니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms and in `claude setup-token`: pressed twice, they now cancel or exit",
+      "translated": "권한 요청 프롬프트, MCP 서버 양식 및 `claude setup-token`에서 Ctrl+C와 Ctrl+D가 작동하지 않던 문제를 수정했습니다. 이제 두 번 누르면 취소되거나 종료됩니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed more menus, lists and forms ignoring keys and clicks just after they open, and background sessions on Windows doing the same",
+      "translated": "메뉴, 목록, 양식이 열린 직후 키 입력과 클릭을 무시하는 문제와 Windows의 백그라운드 세션에서 발생하는 동일한 문제를 추가로 수정했습니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a multi-line paste being sent line by line when a slow connection interrupts it",
+      "translated": "연결 속도가 느려 중단될 때 여러 줄 붙여넣기가 한 줄씩 전송되는 문제를 수정했습니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Page Up skipping messages in a fullscreen session reopened after a compaction",
+      "translated": "컴팩션 이후 다시 열린 전체 화면 세션에서 Page Up 키가 메시지를 건너뛰던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the mouse wheel scrolling lists and panels that the pointer isn't over in fullscreen",
+      "translated": "전체 화면에서 포인터가 위치하지 않은 리스트와 패널이 마우스 휠로 스크롤되던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a middle click pasting twice in fullscreen in the VS Code and JetBrains terminals on Linux",
+      "translated": "Linux 환경의 VS Code 및 JetBrains 터미널 전체 화면에서 마우스 휠 클릭 시 내용이 두 번 붙여넣어지던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Ctrl+B not moving a command to the background when pressed in the command's first seconds",
+      "translated": "명령 실행 직후 처음 몇 초 동안 Ctrl+B를 눌러도 명령이 백그라운드로 전환되지 않던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed usage limit warnings that came too early on phones, and that never came in the terminal for Team and Enterprise members whose usage credits won't cover them",
+      "translated": "모바일에서 사용량 제한 경고가 너무 일찍 표시되던 문제와, 사용 크레딧이 부족한 Team 및 Enterprise 멤버의 터미널에서 경고가 표시되지 않던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed numeric environment variables dropping a unit: `64k` now means 64000, and durations like `60s` are ignored instead of read as 60",
+      "translated": "숫자형 환경 변수에서 단위가 누락되던 문제 수정: 이제 `64k`는 64000으로 인식되며, `60s`와 같은 시간 단위는 60으로 읽히는 대신 무시됩니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `~` not being expanded in some flags written with `=`, such as `--settings=~/settings.json` and `--debug-file=~/debug.log`",
+      "translated": "`--settings=~/settings.json` 및 `--debug-file=~/debug.log`와 같이 `=`를 사용하는 일부 플래그에서 `~`가 확장되지 않던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/add-dir`, `/cd` and `/export` not accepting a quoted or dragged-in path",
+      "translated": "`/add-dir`, `/cd`, `/export` 명령에서 따옴표가 포함되거나 드래그 앤 드롭한 경로를 인식하지 못하던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `CLAUDE.md` imports of Markdown files not loading when a comma or period follows, and `@agent-name` mentions being ignored when a period follows",
+      "translated": "`CLAUDE.md`에서 Markdown 파일 임포트 시 뒤에 쉼표나 마침표가 있으면 로드되지 않던 문제와, `@agent-name` 멘션 뒤에 마침표가 있으면 무시되던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the external editor not opening on macOS and Linux when `$EDITOR` or `$VISUAL` contains quotes",
+      "translated": "macOS 및 Linux에서 `$EDITOR` 또는 `$VISUAL`에 따옴표가 포함된 경우 외부 에디터가 열리지 않던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed MCP prompt commands splitting quoted arguments, and Claude not seeing images in failed MCP tool results",
+      "translated": "MCP 프롬프트 명령이 따옴표로 묶인 인자를 분리하던 문제와, MCP 도구 실행 실패 시 Claude가 결과 내 이미지를 인식하지 못하던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed artifact updates being refused when Claude sent edits to the page together with its other files",
+      "translated": "Claude가 다른 파일과 함께 페이지 편집 내용을 보낼 때 아티팩트 업데이트가 거부되던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/code-review` showing \"Invalid tool parameters\" instead of accepting its findings when one had a label that was too long",
+      "translated": "`/code-review` 실행 결과 중 레이블이 너무 긴 항목이 있을 때, 결과를 수락하는 대신 \"Invalid tool parameters\" 오류가 표시되던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Stop hooks receiving an earlier turn's reply in `last_assistant_message` when a turn ended with no text",
+      "translated": "텍스트 없이 턴이 종료될 때 Stop 훅의 `last_assistant_message`에 이전 턴의 응답이 전달되던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude not being told when a message it sent to another session on the same computer was lost because that session ended before reading it",
+      "translated": "동일한 컴퓨터의 다른 세션으로 보낸 메시지가 해당 세션 종료로 인해 전달되지 않았을 때, Claude가 이를 알지 못하던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the desktop app's automatic \"continue\" after a restart, sleep or a usage limit showing as your own message on phones and claude.ai with Remote Control on",
+      "translated": "Remote Control이 켜진 상태에서 재시작, 절전 모드 전환 또는 사용량 제한 이후 데스크톱 앱의 자동 \"continue\"가 모바일 및 claude.ai에서 사용자가 직접 보낸 메시지로 표시되던 문제 수정"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude starting a reply by itself after you press Stop all tasks in a cloud session",
+      "translated": "클라우드 세션에서 모든 작업 중지(Stop all tasks)를 누른 후 Claude가 자동으로 응답을 시작하던 문제 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Remote Control: Fixed Changes and Create PR using the default branch instead of the branch the session's worktree was made from",
+      "translated": "Remote Control: Changes 및 Create PR 기능이 세션의 worktree가 생성된 브랜치 대신 기본 브랜치를 사용하던 문제 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Remote Control: Fixed answers picked on a question card being lost when you typed the last answer as a message",
+      "translated": "Remote Control: 질문 카드에서 선택한 답변이 마지막 답변을 메시지로 직접 입력할 때 유실되던 문제 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Remote Control: Fixed the goal set with `/goal` not showing when you follow a session on claude.ai/code",
+      "translated": "Remote Control: claude.ai/code에서 세션을 팔로우할 때 `/goal`로 설정한 목표가 표시되지 않던 문제 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Fixed `.claude.json` being replaced with default settings when it was online-only in a cloud drive and could not be read",
+      "translated": "Windows: 클라우드 드라이브에서 온라인 전용 상태라 `.claude.json` 파일을 읽을 수 없을 때 기본 설정으로 대체되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Fixed worktrees being refused in VS Code; they now use the main checkout's trust, auto memory and MCP servers, so servers you added in a worktree must be added again",
+      "translated": "Windows: VS Code에서 worktrees가 거부되던 문제를 수정했습니다. 이제 메인 체크아웃의 신뢰 설정, 자동 메모리 및 MCP 서버를 사용하므로, worktree에서 추가했던 서버는 다시 추가해야 합니다."
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude --bg` crashing on Windows when stdin is a named pipe that nothing has connected to; `-p` now warns there, and stream-json input exits with an error",
+      "translated": "연결된 대상이 없는 명명된 파이프(named pipe)가 stdin일 때 Windows에서 `claude --bg`가 충돌하던 문제를 수정했습니다. 이제 `-p`는 경고를 표시하며, stream-json 입력은 오류와 함께 종료됩니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Fixed running sessions ending when tokens couldn't be renewed for a few minutes, and sessions failing to start on SHA-256 git repositories",
+      "translated": "셀프 호스트 러너: 몇 분 동안 토큰을 갱신할 수 없을 때 실행 중인 세션이 종료되던 문제와 SHA-256 git 저장소에서 세션 시작이 실패하던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Reverted the 2.1.337 fix for repeated refused requests in cloud sessions at a usage limit, because it could make Claude start again after you pressed Stop",
+      "translated": "사용량 제한에 도달한 클라우드 세션에서 거부된 요청이 반복되던 문제에 대한 2.1.337 수정을 되돌렸습니다. 해당 수정이 중지(Stop)를 누른 후에도 Claude가 다시 시작되게 할 수 있기 때문입니다."
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved subagent launches: Claude is now less likely to pick a costlier model than your session's without being asked",
+      "translated": "서브 에이전트 실행 개선: 이제 Claude가 요청 없이 현재 세션보다 더 비싼 모델을 선택할 가능성이 줄어듭니다."
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved memory use, especially in folders with very many files, such as a home folder",
+      "translated": "메모리 사용량을 개선했습니다. 특히 홈 폴더와 같이 파일이 매우 많은 폴더에서의 성능이 향상되었습니다."
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved Claude's multiple-choice questions: type on any option to answer in your own words, and Esc moves what you typed to the prompt",
+      "translated": "Claude의 객관식 질문 기능을 개선했습니다. 옵션에 직접 입력하여 답변할 수 있으며, Esc를 누르면 입력한 내용이 프롬프트로 이동합니다."
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved switching to auto mode during a reply when connected to Anthropic directly: fewer of its remaining edits and commands ask for approval",
+      "translated": "Anthropic에 직접 연결된 상태에서 답변 중 자동 모드로 전환하는 기능을 개선했습니다. 이제 남은 편집 및 명령에 대해 승인을 요청하는 횟수가 줄어듭니다."
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved recovery on Vertex and Foundry when a server error cuts off a response: `claude -p` and subagents now wait between retries and retry up to the retry limit",
+      "translated": "서버 오류로 응답이 끊겼을 때 Vertex 및 Foundry에서의 복구 기능을 개선했습니다. 이제 `claude -p`와 서브 에이전트는 재시도 간에 대기하며 재시도 횟수 제한까지 다시 시도합니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed the binaries for every platform to be compiled ahead of time; they ignore `BUN_INSPECT` and most `BUN_OPTIONS` flags, and on Linux and macOS need a stack limit of at least 540 KB",
+      "translated": "모든 플랫폼의 바이너리가 사전 컴파일(ahead of time)되도록 변경되었습니다. 이제 `BUN_INSPECT` 및 대부분의 `BUN_OPTIONS` 플래그를 무시하며, Linux 및 macOS에서는 최소 540 KB의 스택 제한이 필요합니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Linux: Changed what Claude Code needs to start: it may fail to start with `vm.overcommit_memory=2`, at some `ulimit -d` values under 7 GB, or as x64 under Rosetta with its cache on",
+      "translated": "Linux: Claude Code 실행 요구 사항이 변경되었습니다. `vm.overcommit_memory=2` 설정, 7 GB 미만의 일부 `ulimit -d` 값, 또는 캐시가 켜진 Rosetta 환경의 x64에서는 실행이 실패할 수 있습니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed permission prompts and questions to wait while you have an unsent message: send, clear or stash it (Ctrl+S) to answer",
+      "translated": "전송하지 않은 메시지가 있는 경우 권한 요청 및 질문이 대기하도록 변경되었습니다. 답변하려면 메시지를 전송하거나, 삭제하거나, 보관(Ctrl+S)해야 합니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed Remote Control to ask in the terminal before it turns on by default; admins can still turn it on with `remoteControlAtStartup` in MDM or `managed-settings.json`",
+      "translated": "Remote Control이 기본적으로 켜지기 전에 터미널에서 확인하도록 변경되었습니다. 관리자는 여전히 MDM의 `remoteControlAtStartup` 또는 `managed-settings.json`을 통해 이를 활성화할 수 있습니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed how `disableRemoteControl` is read: to get Remote Control back where it's now off, remove `disableRemoteControl: true` from your settings files",
+      "translated": "`disableRemoteControl`을 읽는 방식이 변경되었습니다. 현재 비활성화된 Remote Control을 다시 사용하려면 설정 파일에서 `disableRemoteControl: true`를 제거하십시오."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed auto mode to ask you in more cases, instead of refusing, when its safety check can't run: about actions, and about new hosts that sandboxed commands try to reach",
+      "translated": "안전 검사를 실행할 수 없을 때 자동 모드가 요청을 거부하는 대신 사용자에게 확인하는 경우가 늘어났습니다. 이는 작업 수행 및 샌드박스 명령이 접근하려는 새로운 호스트에 해당됩니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed edits to a plugin loaded from a local marketplace folder to ask first in default and accept edits modes",
+      "translated": "로컬 마켓플레이스 폴더에서 로드된 플러그인을 편집할 때, 기본 모드 및 편집 수락 모드에서 먼저 확인하도록 변경되었습니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `/plugin install <name>@<marketplace>` to install at user scope right away when you type it, instead of opening the details screen",
+      "translated": "`/plugin install <name>@<marketplace>` 입력 시 상세 화면을 여는 대신 즉시 사용자 범위에 설치하도록 변경되었습니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed open sessions to load newly installed plugins on their own, instead of asking or waiting for `/reload-plugins`",
+      "translated": "열려 있는 세션에서 `/reload-plugins`를 기다리거나 묻지 않고 새로 설치된 플러그인을 자동으로 로드하도록 변경되었습니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed resuming a Code Mode session where Code Mode is off: it usually moves to the ordinary tools for good instead of being refused",
+      "translated": "Code Mode가 꺼진 상태에서 Code Mode 세션을 재개할 때의 동작이 변경되었습니다. 이제 요청이 거부되는 대신 일반 도구 사용으로 완전히 전환됩니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed how HTTP hooks are sent behind a company proxy with the Bash sandbox on; list each hook's host in `sandbox.network.allowedDomains`",
+      "translated": "Bash 샌드박스가 활성화된 상태에서 사내 프록시를 통해 HTTP 훅을 전송하는 방식이 변경되었습니다. 각 훅의 호스트를 `sandbox.network.allowedDomains`에 등록해야 합니다."
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed the question about your organization's managed settings at startup to open on \"No, exit Claude Code\"",
+      "translated": "시작 시 조직의 관리 설정에 대해 묻는 질문의 기본 선택 항목이 \"No, exit Claude Code\"로 변경되었습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "macOS: Changed computer use to require macOS 14 or later, and to refuse apps on the Claude desktop app's denied apps list",
+      "translated": "macOS: 컴퓨터 사용 시 macOS 14 이상 버전이 필요하며, Claude 데스크톱 앱의 거부된 앱 목록에 포함된 앱은 실행되지 않도록 변경되었습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Changed Claude Code's temp paths to long names where `%TEMP%` has a short (8.3) name; hooks and permission rules that name the short path should name the long one too",
+      "translated": "Windows: `%TEMP%`가 짧은(8.3) 이름인 경우 Claude Code의 임시 경로를 긴 이름으로 사용하도록 변경되었습니다. 짧은 경로를 사용하는 훅 및 권한 규칙도 긴 경로를 사용하도록 업데이트해야 합니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Mods: Changed a mod's own code to run without a JIT, so heavy computation takes longer",
+      "translated": "Mods: 모드 자체 코드가 JIT 없이 실행되도록 변경되어, 복잡한 연산 시 시간이 더 오래 걸릴 수 있습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed (breaking) `--trust-workspace false`: before you update, put the allow rules, folders (full paths), sandbox hosts and model that sessions need in the host's `settings.json`",
+      "translated": "Self-hosted runner: `--trust-workspace false` 관련 중대 변경 사항이 있습니다. 업데이트 전, 세션에 필요한 허용 규칙, 폴더(전체 경로), 샌드박스 호스트 및 모델 정보를 호스트의 `settings.json`에 설정하십시오."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed (breaking) how config mounted read-only from a Kubernetes ConfigMap or Secret is read: review its settings, rules, hooks and `env` before you update",
+      "translated": "Self-hosted runner: Kubernetes ConfigMap 또는 Secret에서 읽기 전용으로 마운트된 설정을 읽는 방식에 중대 변경 사항이 있습니다. 업데이트 전 설정, 규칙, 훅 및 `env`를 검토하십시오."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed Kubernetes-mounted config: hook scripts need `defaultMode: 0755`, and a step that links or copies the config into sessions should add only the files that are absent",
+      "translated": "Self-hosted runner: Kubernetes에 마운트된 설정이 변경되었습니다. 훅 스크립트에는 `defaultMode: 0755`가 필요하며, 설정을 세션으로 링크하거나 복사하는 단계에서는 누락된 파일만 추가해야 합니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed how HTTP hooks are sent with `--proxy-authorization-*` and the Bash sandbox on; list each hook's host in `sandbox.network.allowedDomains`",
+      "translated": "Self-hosted runner: Bash 샌드박스가 활성화된 상태에서 `--proxy-authorization-*`을 사용하여 HTTP 훅을 전송하는 방식이 변경되었습니다. 각 훅의 호스트를 `sandbox.network.allowedDomains`에 등록해야 합니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed which variables a wrapper script must pass on: a fixed list now needs `SESSION_INGRESS_URL`, `CLAUDE_RUNNER_API_BASE_URL` and `CLAUDE_CODE_RUNNER_FORWARDER_ORIGIN`",
+      "translated": "Self-hosted runner: 래퍼 스크립트가 전달해야 하는 변수 목록이 변경되었습니다. 이제 `SESSION_INGRESS_URL`, `CLAUDE_RUNNER_API_BASE_URL`, `CLAUDE_CODE_RUNNER_FORWARDER_ORIGIN`이 포함된 고정된 목록이 필요합니다."
+    },
+    {
+      "category": "removed",
+      "scope": null,
+      "original": "Removed auto mode's one-time question before its first read outside the working directories; `permissions.blockReadsOutsideWorkingDirectories` still blocks such reads",
+      "translated": "디렉터리 외부를 처음 읽기 전 자동 모드에서 표시되던 일회성 질문을 제거했습니다. `permissions.blockReadsOutsideWorkingDirectories` 설정은 여전히 해당 읽기 작업을 차단합니다."
+    },
+    {
+      "category": "removed",
+      "scope": null,
+      "original": "Removed option previews and the \"Chat about this\" row from Claude's questions in the terminal",
+      "translated": "터미널 내 Claude의 질문에서 옵션 미리보기와 \"Chat about this\" 행을 제거했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed new installs to start in the panel's new look; to go back, turn off `claudeCode.newLook` in the settings",
+      "translated": "[VSCode] 신규 설치 시 패널의 새로운 디자인이 기본으로 적용되도록 변경되었습니다. 이전 디자인으로 돌아가려면 설정에서 `claudeCode.newLook`을 비활성화하십시오."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added suggested tasks in the new look: Claude can suggest a follow-up, and one click starts it in a new session",
+      "translated": "[VSCode] 새로운 디자인에 추천 작업 기능이 추가되었습니다. Claude가 후속 작업을 제안하며, 클릭 한 번으로 새 세션에서 시작할 수 있습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added Find to the chat in the new look, with Ctrl+F (Cmd+F on macOS)",
+      "translated": "[VSCode] 새로운 디자인의 채팅창에 찾기 기능이 추가되었습니다. Ctrl+F(macOS는 Cmd+F)로 사용할 수 있습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added a way for Claude to rename its session in the new look, when you ask or when the topic has clearly changed",
+      "translated": "[VSCode] 새로운 디자인에서 사용자가 요청하거나 주제가 명확히 바뀔 때 Claude가 세션 이름을 변경하는 기능이 추가되었습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added forms to the new look for answering MCP servers that ask for your input",
+      "translated": "[VSCode] 새로운 디자인에 사용자 입력을 요청하는 MCP 서버에 응답하기 위한 양식이 추가되었습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added commands to the new look that switch to the next or previous session, and go to your next or previous prompt",
+      "translated": "[VSCode] 새로운 디자인에 다음/이전 세션으로 전환하거나 다음/이전 프롬프트로 이동하는 명령어가 추가되었습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed most cases of Claude's edit missing from an open file, or lost at the next save, when you type in the file while Claude asks to edit it",
+      "translated": "[VSCode] Claude가 파일 수정을 요청하는 동안 사용자가 파일에 직접 입력할 때, 수정 사항이 누락되거나 다음 저장 시 손실되는 문제의 대부분을 해결했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed both sides of a merge conflict being lost from the file when Claude reads it while VS Code's merge editor is open",
+      "translated": "[VSCode] VS Code의 머지 에디터가 열려 있는 동안 Claude가 파일을 읽을 때 머지 충돌의 양쪽 내용이 모두 손실되는 문제를 해결했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed losing queued messages when the window reloads (they come back unsent), answers you'd begun when you switch sessions, and Claude's unfinished reply when you close its tab",
+      "translated": "[VSCode] 창을 새로고침할 때 대기 중인 메시지가 유실되던 문제(전송되지 않은 상태로 복구됨), 세션을 전환할 때 작성 중이던 답변이 사라지던 문제, 탭을 닫을 때 Claude의 미완성 답변이 유실되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed queued messages being lost when Claude Code stops unexpectedly, and messages staying unsent after you trust a folder",
+      "translated": "[VSCode] Claude Code가 예기치 않게 중단될 때 대기 중인 메시지가 유실되는 문제와 폴더를 신뢰한 후에도 메시지가 전송되지 않은 상태로 남아있는 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed a message being lost when you stopped it while a `UserPromptSubmit` hook was running",
+      "translated": "[VSCode] `UserPromptSubmit` 훅이 실행 중일 때 중단하면 메시지가 유실되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed chat tabs not coming back when the window reloads after a lost remote connection or a crash: a notification now offers to reopen them",
+      "translated": "[VSCode] 원격 연결이 끊기거나 충돌 후 창을 새로고침했을 때 채팅 탭이 복구되지 않던 문제를 수정했습니다. 이제 알림을 통해 탭을 다시 열 수 있습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed most cases of Claude Code not starting when another extension uses the same command names",
+      "translated": "[VSCode] 다른 확장이 동일한 명령 이름을 사용하여 Claude Code가 시작되지 않던 대부분의 사례를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed open chats failing after an update removed the version that the window was running",
+      "translated": "[VSCode] 업데이트로 인해 실행 중이던 버전이 삭제된 후 열려 있는 채팅이 실패하던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed an error in one permission prompt or dialog making the whole chat panel unusable until a reload",
+      "translated": "[VSCode] 권한 요청 프롬프트나 대화 상자에서 발생한 오류로 인해 새로고침 전까지 전체 채팅 패널을 사용할 수 없게 되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed typed text being lost or landing in the editor after picking a model or mode, closing the session history or opening Claude's side bar in a new window",
+      "translated": "[VSCode] 모델이나 모드를 선택하거나, 세션 기록을 닫거나, 새 창에서 Claude 사이드바를 열 때 입력한 텍스트가 유실되거나 에디터에 입력되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed most cases of Claude's proposed edit taking the keyboard from the file you're typing in",
+      "translated": "[VSCode] Claude의 제안된 편집이 입력 중인 파일에서 키보드 포커스를 가져가던 대부분의 사례를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed permission prompts ignoring clicks in their first half second, and losing words typed on them when you chose Yes or pressed Esc",
+      "translated": "[VSCode] 권한 요청 프롬프트가 처음 0.5초 동안 클릭을 무시하던 문제와 'Yes'를 선택하거나 Esc를 눌렀을 때 입력한 내용이 유실되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed a permission request showing beside another session's diff or plan",
+      "translated": "[VSCode] 다른 세션의 diff나 계획 옆에 권한 요청이 표시되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed proposed diffs: accepting one change also marked others with the same text as accepted, and, in the new look, closing the tab declined the edit",
+      "translated": "[VSCode] 제안된 diff 관련 수정: 하나의 변경 사항을 수락하면 동일한 텍스트를 가진 다른 변경 사항도 수락된 것으로 표시되던 문제와, 새로운 디자인에서 탭을 닫으면 편집이 거절되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed replies in remote windows (SSH, WSL, dev containers) appearing only once complete; they now show as Claude writes",
+      "translated": "[VSCode] 원격 창(SSH, WSL, dev containers)에서 답변이 완료된 후에만 나타나던 문제를 수정했습니다. 이제 Claude가 작성하는 대로 실시간으로 표시됩니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed `localhost` links in remote windows opening the port of your own computer instead of the forwarded one",
+      "translated": "[VSCode] 원격 창의 `localhost` 링크가 전달된 포트 대신 로컬 컴퓨터의 포트를 열던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed sessions missing from the session list: those that Claude moved into a worktree, and those that only got messages from other sessions",
+      "translated": "[VSCode] 세션 목록에서 세션이 누락되던 문제(Claude가 worktree로 이동시킨 세션 및 다른 세션으로부터 메시지만 받은 세션)를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Rewind listing only the latest prompts in long sessions, and Fork and Rewind dropping a prompt's images and files",
+      "translated": "[VSCode] 긴 세션에서 Rewind가 최신 프롬프트만 나열하던 문제와 Fork 및 Rewind 시 프롬프트의 이미지와 파일이 누락되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed cloud sessions having no Cancel button while they load, and not showing a question that waits for your answer when you open them",
+      "translated": "[VSCode] 클라우드 세션이 로드되는 동안 취소 버튼이 없던 문제와 세션을 열 때 답변을 기다리는 질문이 표시되지 않던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Remote Control ending when the window reloads, and finished replies showing as still working for a few seconds while it's on",
+      "translated": "[VSCode] 창을 새로고침할 때 Remote Control이 종료되는 문제와 Remote Control이 켜져 있을 때 완료된 답변이 몇 초 동안 여전히 작업 중인 것으로 표시되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed file links in replies opening the same-named file of another workspace folder, or saying a file was moved or deleted when it's in an agent's worktree",
+      "translated": "[VSCode] 답변의 파일 링크가 다른 워크스페이스 폴더의 동일한 이름의 파일을 열거나, 파일이 에이전트의 worktree에 있을 때 이동 또는 삭제되었다고 표시되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed background agents that keep running after `/clear` filling the new chat with their steps and missing from the agent map",
+      "translated": "[VSCode] `/clear` 이후에도 계속 실행되는 백그라운드 에이전트가 새 채팅을 자신의 단계로 채우고 에이전트 맵에서 누락되던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed spreadsheet cells pasting as a picture, attached `.jsonl`, `.tf` and other text files being refused, and attached CSV files from Excel on Windows losing accented letters",
+      "translated": "[VSCode] 스프레드시트 셀이 이미지로 붙여넣어지는 문제, 첨부된 `.jsonl`, `.tf` 및 기타 텍스트 파일이 거부되는 문제, 윈도우용 엑셀에서 첨부한 CSV 파일의 악센트 기호가 소실되는 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the @ file menu missing files in other workspace folders, and missing files and folders when ripgrep is not installed",
+      "translated": "[VSCode] @ 파일 메뉴에서 다른 워크스페이스 폴더의 파일이 누락되는 문제와 ripgrep이 설치되지 않았을 때 파일 및 폴더가 누락되는 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed voice dictation stopping right after a slow press of the microphone, and losing your words if you stopped while Claude Code was starting",
+      "translated": "[VSCode] 마이크 버튼을 길게 눌렀을 때 음성 받아쓰기가 바로 중단되는 문제와 Claude Code가 시작되는 동안 중단할 경우 입력한 내용이 사라지는 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed dictation tools and Shift+Insert inserting nothing into Claude Code in the integrated terminal on Windows",
+      "translated": "[VSCode] 윈도우의 통합 터미널에서 받아쓰기 도구 및 Shift+Insert가 Claude Code에 아무것도 입력하지 못하는 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Shift+Tab sticking when Bypass permissions can't be switched on, and allow rules that auto mode turns off missing from the Permission rules dialog",
+      "translated": "[VSCode] 권한 우회(Bypass permissions)를 켤 수 없을 때 Shift+Tab이 고정되는 문제와 자동 모드에서 비활성화된 허용 규칙이 권한 규칙 대화 상자에서 누락되는 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed long formulas and matrices in replies showing as typed code, and numbered lists showing other numbers than Claude wrote",
+      "translated": "[VSCode] 답변의 긴 수식과 행렬이 입력된 코드 형태로 표시되는 문제와 번호 매기기 목록이 Claude가 작성한 것과 다른 번호로 표시되는 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved the @ file list in the new look: it now lists files outside the workspace for paths such as `@~/` and `@../`, and finds names with spaces",
+      "translated": "[VSCode] 새로운 디자인의 @ 파일 목록을 개선했습니다. 이제 `@~/` 및 `@../`와 같은 경로를 통해 워크스페이스 외부의 파일을 나열하며, 공백이 포함된 이름도 찾을 수 있습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved the session list in the new look: search also finds text in messages, and the menus have Delete for sessions and Archive Sessions for groups",
+      "translated": "[VSCode] 새로운 디자인의 세션 목록을 개선했습니다. 검색 시 메시지 내 텍스트도 찾을 수 있으며, 메뉴에 세션 삭제(Delete) 및 그룹 세션 보관(Archive Sessions) 기능이 추가되었습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved startup: the message box of a new or reopened session appears sooner while other extensions are starting",
+      "translated": "[VSCode] 시작 성능을 개선했습니다. 다른 확장이 시작되는 동안 새 세션이나 다시 열린 세션의 메시지 상자가 더 빨리 나타납니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved speed when Claude edits a file and then runs a command: the command often no longer waits for the editor to look for problems",
+      "translated": "[VSCode] Claude가 파일을 편집한 후 명령을 실행할 때의 속도를 개선했습니다. 이제 명령 실행 시 에디터가 문제를 확인하기까지 기다리지 않는 경우가 많아졌습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed rewinding a session in the new look to continue in the same tab, with the later messages in an archived copy",
+      "translated": "[VSCode] 새로운 디자인에서 세션 되감기 시 동일한 탭에서 계속 진행되도록 변경되었으며, 이후 메시지들은 보관된 복사본에 저장됩니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed the Up key in the new look to keep your draft instead of replacing it with an earlier prompt",
+      "translated": "[VSCode] 새로운 디자인에서 위쪽 화살표(Up) 키를 눌렀을 때 초안을 이전 프롬프트로 교체하는 대신 그대로 유지하도록 변경했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed the shortcut that focuses Claude to work from the terminal too. On Windows, programs in the terminal no longer receive Alt+Y",
+      "translated": "[VSCode] Claude에 포커스를 맞추는 단축키가 터미널에서도 작동하도록 변경했습니다. 윈도우의 터미널 프로그램에서 더 이상 Alt+Y가 전달되지 않습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Changed `/effort` without a level to open the model picker, which has the Effort slider",
+      "translated": "[VSCode] 레벨 없이 `/effort`를 입력하면 Effort 슬라이더가 포함된 모델 선택기가 열리도록 변경했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added Copy session ID to the session menu for cloud and Remote Control sessions",
+      "translated": "[Claude Code on the web] 클라우드 및 원격 제어(Remote Control) 세션의 세션 메뉴에 세션 ID 복사(Copy session ID) 기능을 추가했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some cloud sessions failing to start on repositories that use Git's SHA-256 object format",
+      "translated": "[Claude Code on the web] Git의 SHA-256 객체 형식을 사용하는 저장소에서 일부 클라우드 세션이 시작되지 않는 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some cloud sessions failing to reopen when the branch they started from had been deleted; they now start on the session's own branch if it was pushed",
+      "translated": "[Claude Code on the web] 시작된 브랜치가 삭제된 경우 일부 클라우드 세션을 다시 열 수 없던 문제를 수정했습니다. 이제 브랜치가 푸시된 상태라면 세션 자체 브랜치에서 시작됩니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some scheduled task runs triggered by a new pull request failing to start when the pull request couldn't yet be fetched from GitHub; the fetch is now retried",
+      "translated": "[Claude Code on the web] 새 풀 리퀘스트에 의해 트리거된 일부 예약 작업이 GitHub에서 풀 리퀘스트를 아직 가져올 수 없을 때 시작되지 않는 문제를 수정했습니다. 이제 가져오기를 재시도합니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed the scheduled task form offering Add cloud environment in organizations that hide Anthropic-hosted environments, where saving the new environment failed",
+      "translated": "[Claude Code on the web] Anthropic 호스팅 환경을 숨긴 조직에서 예약 작업 양식에 클라우드 환경 추가(Add cloud environment) 옵션이 표시되어 새 환경 저장이 실패하던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed Claude being unable to add a repository named .github to most running cloud sessions",
+      "translated": "[Claude Code on the web] 실행 중인 대부분의 클라우드 세션에서 Claude가 .github라는 이름의 저장소를 추가할 수 없던 문제를 수정했습니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved the error when a cloud session can't clone a GitHub repository: it can now name single sign-on, an IP allow list or a missing GitHub connection as the cause",
+      "translated": "[Claude Code on the web] 클라우드 세션이 GitHub 리포지토리를 클론할 수 없을 때 발생하는 오류 메시지를 개선했습니다. 이제 single sign-on, IP allow list 또는 GitHub connection 누락을 원인으로 표시합니다."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Remote Control] Added a folder picker for new sessions at claude.ai/code, to start in a subfolder of the one `claude remote-control` runs in (requires Claude Code v2.1.334 or later)",
+      "translated": "[Remote Control] claude.ai/code에서 새 세션을 시작할 때 `claude remote-control`이 실행 중인 폴더의 하위 폴더에서 시작할 수 있도록 폴더 선택 기능을 추가했습니다 (Claude Code v2.1.334 이상 버전 필요)."
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Fixed members with the Claude Tag Admin permission getting \"Couldn't load scheduled work\" on the Activity page; they can now see, pause, resume and delete channels' scheduled tasks",
+      "translated": "[Claude Tag] Claude Tag Admin 권한이 있는 멤버가 Activity 페이지에서 \"Couldn't load scheduled work\" 메시지가 표시되던 문제를 수정했습니다. 이제 해당 멤버는 채널의 예약된 작업을 확인, 일시 중지, 재개 및 삭제할 수 있습니다."
+    }
+  ],
+  "translatedAt": "2026-12-08T02:11:45.594Z",
+  "translationEngine": "gemini",
+  "translationProvider": "gemini",
+  "translationModel": "gemini-3-flash-preview",
+  "translationEndpointType": "native",
+  "translationCharCount": 16436
+}
