@@ -1,0 +1,644 @@
+{
+  "version": "2.1.345",
+  "date": "2026-12-10",
+  "parsedAt": "2026-12-10T22:54:28.647Z",
+  "translationStatus": "pending",
+  "entries": [
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again",
+      "translated": "(2.1.283 버전의 중대 변경 사항) 래퍼의 `--system-prompt` 또는 `--append-system-prompt` 텍스트가 서버 프롬프트에 추가되도록 변경되었습니다. 이를 대체하려면 해당 플래그의 `-file` 형식을 사용하세요."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
+      "translated": "(2.1.283 버전 이후 중대 변경 사항) TLS를 검사하는 프록시 뒤에 있는 Anthropic 관리형 git의 경우, `GIT_SSL_NO_VERIFY`만으로는 부족할 수 있으므로 `GIT_SSL_CAINFO`를 해당 CA 파일로 설정하도록 변경되었습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`",
+      "translated": "`--push-outcome-on-release` 관련 변경: 푸시 속도가 느릴 경우 세션이 최대 15분 동안 유지될 수 있으므로, 러너가 중지될 때까지 최소 110초의 여유를 두어야 합니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5",
+      "translated": "온디맨드 러너 관련 변경: 러너가 등록을 계속 시도하는 동안 `/healthz`가 응답하지 않으므로, liveness probe에 2분 이상의 시간을 할당해야 합니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to `/login`, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az",
+      "translated": "호스트의 `settings.json`에 있는 백그라운드 훅이 프로젝트에 동일한 훅이 있더라도 실행되도록 변경되었습니다. 한 곳에만 기재하지 않으면 두 번 실행될 수 있습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added `permissions.webFetchAllowRulesSkipAsk` to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others",
+      "translated": "알림 설정에 영향을 줄 수 있는 로그 라인이 변경되었습니다. 러너 종료 시 `account workload drained`를 확인하고"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added the managed setting `sandbox.allowManagedExcludedCommandsOnly`: with it, only admins can exclude commands from the sandbox",
+      "translated": "Added the managed setting `sandbox.allowManagedExcludedCommandsOnly`: with it, only admins can exclude commands from the sandbox"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added `model` and `context_window.context_window_size` to what tool, permission and Stop hooks receive",
+      "translated": "Added `model` and `context_window.context_window_size` to what tool, permission and Stop hooks receive"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added to OpenTelemetry: `canonical_model`, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load",
+      "translated": "Added to OpenTelemetry: `canonical_model`, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have `[1m]`",
+      "translated": "Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have `[1m]`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `npm install` on Node.js 18 and 20 installing 2.1.197, a version from June: unless you pin a version, you now get the current one",
+      "translated": "Fixed `npm install` on Node.js 18 and 20 installing 2.1.197, a version from June: unless you pin a version, you now get the current one"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed conversations staying stuck on \"Prompt is too long\" when your MCP tools are too large for one request (anthropics/claude-code#102389)",
+      "translated": "Fixed conversations staying stuck on \"Prompt is too long\" when your MCP tools are too large for one request (anthropics/claude-code#102389)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed MCP servers being skipped for up to 15 minutes after you correct their settings, and long calls to local MCP servers timing out when your computer wakes from sleep",
+      "translated": "Fixed MCP servers being skipped for up to 15 minutes after you correct their settings, and long calls to local MCP servers timing out when your computer wakes from sleep"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux",
+      "translated": "Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed plugins being uninstalled after a rename when their marketplace can't be read, and no longer loading after a marketplace's update brought a bad `marketplace.json`",
+      "translated": "Fixed plugins being uninstalled after a rename when their marketplace can't be read, and no longer loading after a marketplace's update brought a bad `marketplace.json`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude plugin install` failing for official plugins on a computer where you had never opened Claude Code",
+      "translated": "Fixed `claude plugin install` failing for official plugins on a computer where you had never opened Claude Code"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed plugin marketplaces on Bitbucket failing over SSH after Bitbucket's move from bitbucket.org to ssh.bitbucket.org",
+      "translated": "Fixed plugin marketplaces on Bitbucket failing over SSH after Bitbucket's move from bitbucket.org to ssh.bitbucket.org"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/model` on Bedrock, Vertex and Foundry leaving you on a model that your account can't use, and hiding other versions of the model you're on",
+      "translated": "Fixed `/model` on Bedrock, Vertex and Foundry leaving you on a model that your account can't use, and hiding other versions of the model you're on"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/model` showing and running the wrong default model for Enterprise members who had saved a model, when their admin had set a default",
+      "translated": "Fixed `/model` showing and running the wrong default model for Enterprise members who had saved a model, when their admin had set a default"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed resumed conversations behind an `ANTHROPIC_BASE_URL` gateway switching to another model ID, which could make your next message fail",
+      "translated": "Fixed resumed conversations behind an `ANTHROPIC_BASE_URL` gateway switching to another model ID, which could make your next message fail"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed rewind overwriting your own changes to a file after Claude's edit to it was refused",
+      "translated": "Fixed rewind overwriting your own changes to a file after Claude's edit to it was refused"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed pictures and documents being removed from the conversation without notice when the API refuses one",
+      "translated": "Fixed pictures and documents being removed from the conversation without notice when the API refuses one"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed background hooks failing silently: you now see when one fails, and Claude gets the message of an `async` hook that exits with code 2",
+      "translated": "Fixed background hooks failing silently: you now see when one fails, and Claude gets the message of an `async` hook that exits with code 2"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed hooks in a project's settings getting the wrong `$CLAUDE_PROJECT_DIR` after `/cd`, and a CLAUDE.md that a `SessionStart` hook creates not being read",
+      "translated": "Fixed hooks in a project's settings getting the wrong `$CLAUDE_PROJECT_DIR` after `/cd`, and a CLAUDE.md that a `SessionStart` hook creates not being read"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed rules in `~/.claude/rules` being ignored when that folder has a link that Claude Code can't read",
+      "translated": "Fixed rules in `~/.claude/rules` being ignored when that folder has a link that Claude Code can't read"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed worktree sessions and subagents refusing ordinary Bash commands, such as loops and `source`",
+      "translated": "Fixed worktree sessions and subagents refusing ordinary Bash commands, such as loops and `source`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Bash commands of parallel subagents waiting, sometimes for minutes, in repositories where `git status` is slow",
+      "translated": "Fixed Bash commands of parallel subagents waiting, sometimes for minutes, in repositories where `git status` is slow"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed subagents in a scheduled task getting the whole task and sometimes doing all of it (anthropics/claude-code#115578)",
+      "translated": "Fixed subagents in a scheduled task getting the whole task and sometimes doing all of it (anthropics/claude-code#115578)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed subagents' worktrees staying locked after their background work ended, or being deleted when a message arrived as the subagent finished",
+      "translated": "Fixed subagents' worktrees staying locked after their background work ended, or being deleted when a message arrived as the subagent finished"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude waiting for background agents that had already finished, after you rewind, retry or edit a message",
+      "translated": "Fixed Claude waiting for background agents that had already finished, after you rewind, retry or edit a message"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Stop and Esc not ending a command that the \"Send now\" button had moved to the background",
+      "translated": "Fixed Stop and Esc not ending a command that the \"Send now\" button had moved to the background"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/stop` typed in `claude agents` starting a new session; it now tells you to open the session you mean and run `/stop` there",
+      "translated": "Fixed `/stop` typed in `claude agents` starting a new session; it now tells you to open the session you mean and run `/stop` there"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed long background sessions stalling on the first turn after a restart",
+      "translated": "Fixed long background sessions stalling on the first turn after a restart"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/code-review` asking for permission at every read when the branch or commit isn't checked out",
+      "translated": "Fixed `/code-review` asking for permission at every read when the branch or commit isn't checked out"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed \"Unknown skill\" errors when Claude calls a skill it just saved with Write or Edit in an existing skills folder",
+      "translated": "Fixed \"Unknown skill\" errors when Claude calls a skill it just saved with Write or Edit in an existing skills folder"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed auto mode blocking ordinary work as if it were a way around tools that Claude Code itself had turned off, such as PowerShell on Windows",
+      "translated": "Fixed auto mode blocking ordinary work as if it were a way around tools that Claude Code itself had turned off, such as PowerShell on Windows"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude still saving memories in an open conversation after you turn auto-memory off",
+      "translated": "Fixed Claude still saving memories in an open conversation after you turn auto-memory off"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude purge` reporting success while leaving data behind when `~/.claude/projects`, or a project's folder in it, is a symlink; it now exits with status 1 and lists what to delete by hand",
+      "translated": "Fixed `claude purge` reporting success while leaving data behind when `~/.claude/projects`, or a project's folder in it, is a symlink; it now exits with status 1 and lists what to delete by hand"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed high memory use at each prompt in sessions where Claude edits very large files",
+      "translated": "Fixed high memory use at each prompt in sessions where Claude edits very large files"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed small or narrow windows hiding the selected option in questions and `/model`, \"don't ask again\" in prompts for MCP tools, and long setting names in `/config`",
+      "translated": "Fixed small or narrow windows hiding the selected option in questions and `/model`, \"don't ask again\" in prompts for MCP tools, and long setting names in `/config`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed copied text being repeated or out of order when you scroll while selecting in fullscreen mode",
+      "translated": "Fixed copied text being repeated or out of order when you scroll while selecting in fullscreen mode"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed macOS asking for access to your folders for no clear reason when you start Claude Code in your home folder",
+      "translated": "Fixed macOS asking for access to your folders for no clear reason when you start Claude Code in your home folder"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed sandboxed commands sometimes not starting on Linux when a folder they can't write to is inside one they can't read (anthropics/claude-code#111621)",
+      "translated": "Fixed sandboxed commands sometimes not starting on Linux when a folder they can't write to is inside one they can't read (anthropics/claude-code#111621)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `CLAUDE_CODE_SUBPROCESS_ENV_SCRUB` on Linux stopping Bash from loading `~/.profile`",
+      "translated": "Fixed `CLAUDE_CODE_SUBPROCESS_ENV_SCRUB` on Linux stopping Bash from loading `~/.profile`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/voice on` being refused as an unknown mode (anthropics/claude-code#113361)",
+      "translated": "Fixed `/voice on` being refused as an unknown mode (anthropics/claude-code#113361)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed an `opusplan` row from the `modelPicker` setting not showing in `/model` (anthropics/claude-code#89690)",
+      "translated": "Fixed an `opusplan` row from the `modelPicker` setting not showing in `/model` (anthropics/claude-code#89690)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed OpenTelemetry's active time counting the time that a computer slept during a reply (anthropics/claude-code#109242)",
+      "translated": "Fixed OpenTelemetry's active time counting the time that a computer slept during a reply (anthropics/claude-code#109242)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed cloud and Remote Control sessions sometimes waiting forever on a permission prompt, ignoring a model switch, or replacing the permission mode you picked",
+      "translated": "Fixed cloud and Remote Control sessions sometimes waiting forever on a permission prompt, ignoring a model switch, or replacing the permission mode you picked"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Remote Control: Fixed sessions ending after one refused request on a computer whose clock is ahead, and `claude remote-control` writing screen codes into log files",
+      "translated": "Remote Control: Fixed sessions ending after one refused request on a computer whose clock is ahead, and `claude remote-control` writing screen codes into log files"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Remote Control: Fixed a session keeping its old name when you rename it while the terminal or VS Code is closed",
+      "translated": "Remote Control: Fixed a session keeping its old name when you rename it while the terminal or VS Code is closed"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Fixed garbled command output in Japanese, Chinese and Korean, and slow downloads and zip commands in PowerShell",
+      "translated": "Windows: Fixed garbled command output in Japanese, Chinese and Korean, and slow downloads and zip commands in PowerShell"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Fixed subagents and workflows failing when your computer wakes from sleep",
+      "translated": "Windows: Fixed subagents and workflows failing when your computer wakes from sleep"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved startup: the prompt can now appear up to 2 seconds sooner",
+      "translated": "Improved startup: the prompt can now appear up to 2 seconds sooner"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved screen reader mode: MCP questions and forms, tabs and `/diff` now say what's selected, and Ctrl+C clears the text field in prompts",
+      "translated": "Improved screen reader mode: MCP questions and forms, tabs and `/diff` now say what's selected, and Ctrl+C clears the text field in prompts"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved screen reader mode: Up and Down move through the `/` and `@` suggestions, and Enter runs a command only if you arrow to it or type its full name",
+      "translated": "Improved screen reader mode: Up and Down move through the `/` and `@` suggestions, and Enter runs a command only if you arrow to it or type its full name"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved automatic session titles: they now name the goal of the work",
+      "translated": "Improved automatic session titles: they now name the goal of the work"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved costs behind an `ANTHROPIC_BASE_URL` proxy: status lines of subagents now use far fewer tokens",
+      "translated": "Improved costs behind an `ANTHROPIC_BASE_URL` proxy: status lines of subagents now use far fewer tokens"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed plan mode: Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the right approach is unclear",
+      "translated": "Changed plan mode: Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the right approach is unclear"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed what happens after Claude asks you a question: other actions that it had planned in the same reply no longer run, and Claude decides again with your answer",
+      "translated": "Changed what happens after Claude asks you a question: other actions that it had planned in the same reply no longer run, and Claude decides again with your answer"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed auto memory: Claude can again act on a go-ahead that you asked it to remember, such as \"always push after you commit\", without asking each time",
+      "translated": "Changed auto memory: Claude can again act on a go-ahead that you asked it to remember, such as \"always push after you commit\", without asking each time"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `/release-notes` to `/changelog`, which shows what's new since your last update and can be searched; the old name still works",
+      "translated": "Changed `/release-notes` to `/changelog`, which shows what's new since your last update and can be searched; the old name still works"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `claude login` and `claude logout` to point you to `claude auth login` and `claude auth logout`, instead of starting a session",
+      "translated": "Changed `claude login` and `claude logout` to point you to `claude auth login` and `claude auth logout`, instead of starting a session"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed auto mode to ignore approvals from hooks of skills, commands and agents; hooks in your settings and plugins can still approve",
+      "translated": "Changed auto mode to ignore approvals from hooks of skills, commands and agents; hooks in your settings and plugins can still approve"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed auto mode to check sandboxed Bash commands like any other: `sandbox.autoAllowBashIfSandboxed` no longer approves them, and an ask rule on all of `Bash` asks for them too",
+      "translated": "Changed auto mode to check sandboxed Bash commands like any other: `sandbox.autoAllowBashIfSandboxed` no longer approves them, and an ask rule on all of `Bash` asks for them too"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `/model` on Bedrock and Vertex to also list versions older than one pinned with a setting such as `ANTHROPIC_DEFAULT_OPUS_MODEL`; use `modelPicker` to set your own list",
+      "translated": "Changed `/model` on Bedrock and Vertex to also list versions older than one pinned with a setting such as `ANTHROPIC_DEFAULT_OPUS_MODEL`; use `modelPicker` to set your own list"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed macOS managed preferences profiles: `cleanupPeriodDays` and `desktopSessionCleanupPeriodDays` under `Settings` are ignored again, as before 2.1.341. Set them outside `Settings`",
+      "translated": "Changed macOS managed preferences profiles: `cleanupPeriodDays` and `desktopSessionCleanupPeriodDays` under `Settings` are ignored again, as before 2.1.341. Set them outside `Settings`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed computer use on macOS: when you type a new prompt, Claude can again use the apps that you allowed in the last 24 hours",
+      "translated": "Changed computer use on macOS: when you type a new prompt, Claude can again use the apps that you allowed in the last 24 hours"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed the sandbox to look for `@anthropic-ai/sandbox-runtime` on your PATH; if Java tools lose the network, reinstall it with `--prefix ~/.npm-global`",
+      "translated": "Changed the sandbox to look for `@anthropic-ai/sandbox-runtime` on your PATH; if Java tools lose the network, reinstall it with `--prefix ~/.npm-global`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed (breaking, since 2.1.283) managed `sandbox` settings that hold an invalid value: they're no longer ignored, and can restrict commands or stop startup. `claude doctor` lists most such values",
+      "translated": "Changed (breaking, since 2.1.283) managed `sandbox` settings that hold an invalid value: they're no longer ignored, and can restrict commands or stop startup. `claude doctor` lists most such values"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed for Workforce Identity admins: before people update, register the redirect address that ends in `/gateway-sign-in/callback` with your identity provider, or they can't sign in",
+      "translated": "Changed for Workforce Identity admins: before people update, register the redirect address that ends in `/gateway-sign-in/callback` with your identity provider, or they can't sign in"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed for Claude Desktop admins: when only `allowedWorkspaceFolders` turns the sandbox on, sandboxed commands in the Code tab can again read saved SSH and cloud logins",
+      "translated": "Changed for Claude Desktop admins: when only `allowedWorkspaceFolders` turns the sandbox on, sandboxed commands in the Code tab can again read saved SSH and cloud logins"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Changed `claude purge` to leave data in place and exit with status 1 in a few setups, such as `~/.claude` linked to a network share; its output lists what to delete by hand",
+      "translated": "Windows: Changed `claude purge` to leave data in place and exit with status 1 in a few setups, such as `~/.claude` linked to a network share; its output lists what to delete by hand"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Added log lines and metrics on how long each step of a session's start takes, and on tool calls that a failing `PreToolUse` hook didn't check",
+      "translated": "Self-hosted runner: Added log lines and metrics on how long each step of a session's start takes, and on tool calls that a failing `PreToolUse` hook didn't check"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Added warnings when Anthropic stops trying to start a runner for a session, and when `--exec-path` names a file that can't be run",
+      "translated": "Self-hosted runner: Added warnings when Anthropic stops trying to start a runner for a session, and when `--exec-path` names a file that can't be run"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Fixed sessions with `--push-outcome-on-release` losing their commits after a slow push",
+      "translated": "Self-hosted runner: Fixed sessions with `--push-outcome-on-release` losing their commits after a slow push"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Fixed runners exiting on output that they can't handle, and taking sessions with no usable temporary folder; those with a work order now keep trying to register",
+      "translated": "Self-hosted runner: Fixed runners exiting on output that they can't handle, and taking sessions with no usable temporary folder; those with a work order now keep trying to register"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed resumed sessions on a kept disk with `--push-outcome-on-release`: old copies of files can undo a teammate's work when you commit. Use a new disk for each session",
+      "translated": "Self-hosted runner: Changed resumed sessions on a kept disk with `--push-outcome-on-release`: old copies of files can undo a teammate's work when you commit. Use a new disk for each session"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed (breaking) what Claude Code passes to git. If you put your own `git` script in git's place and it blocks what it doesn't know, sessions and plugin installs can fail",
+      "translated": "Self-hosted runner: Changed (breaking) what Claude Code passes to git. If you put your own `git` script in git's place and it blocks what it doesn't know, sessions and plugin installs can fail"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed (breaking) who can edit a runner's `--base-dir` on macOS and Linux: other sandboxed sessions must start in it, or allow it in user or managed settings",
+      "translated": "Self-hosted runner: Changed (breaking) who can edit a runner's `--base-dir` on macOS and Linux: other sandboxed sessions must start in it, or allow it in user or managed settings"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed (breaking) runners with `--hooks-dir`: the runner or a session can now fail to start if that folder hangs or errors for 60 seconds",
+      "translated": "Self-hosted runner: Changed (breaking) runners with `--hooks-dir`: the runner or a session can now fail to start if that folder hangs or errors for 60 seconds"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed (breaking, in 2.1.283) a wrapper's `--system-prompt` or `--append-system-prompt` text to add to the server's prompt. To replace it, use the flag's `-file` form",
+      "translated": "Self-hosted runner: Changed (breaking, in 2.1.283) a wrapper's `--system-prompt` or `--append-system-prompt` text to add to the server's prompt. To replace it, use the flag's `-file` form"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed (breaking, since 2.1.283) Anthropic-managed git behind a proxy that inspects TLS: set `GIT_SSL_CAINFO` to its CA file, since `GIT_SSL_NO_VERIFY` may no longer be enough",
+      "translated": "Self-hosted runner: Changed (breaking, since 2.1.283) Anthropic-managed git behind a proxy that inspects TLS: set `GIT_SSL_CAINFO` to its CA file, since `GIT_SSL_NO_VERIFY` may no longer be enough"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed `--push-outcome-on-release`: a slow push can hold its session for up to 15 minutes. Give a runner at least 110 seconds to stop",
+      "translated": "Self-hosted runner: Changed `--push-outcome-on-release`: a slow push can hold its session for up to 15 minutes. Give a runner at least 110 seconds to stop"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed on-demand runners: they keep trying to register, and `/healthz` doesn't answer meanwhile. Give a liveness probe two minutes or more",
+      "translated": "Self-hosted runner: Changed on-demand runners: they keep trying to register, and `/healthz` doesn't answer meanwhile. Give a liveness probe two minutes or more"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed background hooks in the host's `settings.json` to run even if a project lists the same hook; list it in one place, or it can run twice",
+      "translated": "Self-hosted runner: Changed background hooks in the host's `settings.json` to run even if a project lists the same hook; list it in one place, or it can run twice"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed log lines that your alerts may match: look for `account workload drained` when a runner exits, and for `RefreshToken call:` and `IssueSessionToken call:`",
+      "translated": "Self-hosted runner: Changed log lines that your alerts may match: look for `account workload drained` when a runner exits, and for `RefreshToken call:` and `IssueSessionToken call:`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added tools that let Claude see your recent terminal commands with their output, and list your open tabs; permission rules can make each ask, or turn it off",
+      "translated": "[VSCode] Added tools that let Claude see your recent terminal commands with their output, and list your open tabs; permission rules can make each ask, or turn it off"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed pressing Enter twice, after typing a message under a permission prompt, approving the request",
+      "translated": "[VSCode] Fixed pressing Enter twice, after typing a message under a permission prompt, approving the request"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the session list starting your MCP servers and running your session hooks each time a window opens",
+      "translated": "[VSCode] Fixed the session list starting your MCP servers and running your session hooks each time a window opens"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the window freezing when Claude reads part of a very large file",
+      "translated": "[VSCode] Fixed the window freezing when Claude reads part of a very large file"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed `/model` typed in the Claude panel not saving the model for new chats",
+      "translated": "[VSCode] Fixed `/model` typed in the Claude panel not saving the model for new chats"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the model picker on Bedrock, Vertex and Foundry leaving you on a model that your account can't use",
+      "translated": "[VSCode] Fixed the model picker on Bedrock, Vertex and Foundry leaving you on a model that your account can't use"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed a chat taking the keyboard from the file or chat you type in when its permission prompt closes by itself",
+      "translated": "[VSCode] Fixed a chat taking the keyboard from the file or chat you type in when its permission prompt closes by itself"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed sign-in to your company's organization being refused while you're signed in to another one, and an MCP server's \"Reopen sign-in page\" leading to a dead page",
+      "translated": "[VSCode] Fixed sign-in to your company's organization being refused while you're signed in to another one, and an MCP server's \"Reopen sign-in page\" leading to a dead page"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved CPU use while Claude replies, and how fast long, compacted sessions open",
+      "translated": "[VSCode] Improved CPU use while Claude replies, and how fast long, compacted sessions open"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved permission prompts and questions in a short chat panel: No and Submit are less often out of view",
+      "translated": "[VSCode] Improved permission prompts and questions in a short chat panel: No and Submit are less often out of view"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added a message box to a running subagent's panel in most new cloud and Remote Control sessions (Remote Control needs Claude Code v2.1.339 or later)",
+      "translated": "[Claude Code on the web] Added a message box to a running subagent's panel in most new cloud and Remote Control sessions (Remote Control needs Claude Code v2.1.339 or later)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added a \"Retry on any runner\" option for admins when a queued session in a self-hosted environment is being kept off runners that already failed it",
+      "translated": "[Claude Code on the web] Added a \"Retry on any runner\" option for admins when a queued session in a self-hosted environment is being kept off runners that already failed it"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed Add repository in a cloud session showing nothing in the side panel while Claude is working; the repository you pick now appears there right away",
+      "translated": "[Claude Code on the web] Fixed Add repository in a cloud session showing nothing in the side panel while Claude is working; the repository you pick now appears there right away"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved /autocompact: the size you set is now saved for most of your later cloud sessions on the same model (in a terminal or VS Code, this needs v2.1.340 or later)",
+      "translated": "[Claude Code on the web] Improved /autocompact: the size you set is now saved for most of your later cloud sessions on the same model (in a terminal or VS Code, this needs v2.1.340 or later)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved one-time, Run now and API-triggered scheduled task runs: most that hit a temporary problem while starting are now retried instead of failing",
+      "translated": "[Claude Code on the web] Improved one-time, Run now and API-triggered scheduled task runs: most that hit a temporary problem while starting are now retried instead of failing"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved the card shown when Claude can't access a repository you want in a cloud session: it can now name it, and \"See how to fix\" opens a check of your GitHub access",
+      "translated": "[Claude Code on the web] Improved the card shown when Claude can't access a repository you want in a cloud session: it can now name it, and \"See how to fix\" opens a check of your GitHub access"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Improved the message when repositories or branches can't load because your GitHub email is unverified: it now links to GitHub's email settings",
+      "translated": "[Claude Code on the web] Improved the message when repositories or branches can't load because your GitHub email is unverified: it now links to GitHub's email settings"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Remote Control] Added the Fast mode switch to the model menu at claude.ai/code, shown in sessions where fast mode is available (requires Claude Code v2.1.340 or later)",
+      "translated": "[Remote Control] Added the Fast mode switch to the model menu at claude.ai/code, shown in sessions where fast mode is available (requires Claude Code v2.1.340 or later)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Tag] Changed Claude Tag in Slack from beta to generally available on Team and Enterprise plans",
+      "translated": "[Claude Tag] Changed Claude Tag in Slack from beta to generally available on Team and Enterprise plans"
+    }
+  ],
+  "translatedAt": "2026-12-10T22:56:41.185Z",
+  "translationEngine": "mock",
+  "translationProvider": "mock",
+  "translationModel": "",
+  "translationEndpointType": "",
+  "translationCharCount": 13621
+}
