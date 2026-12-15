@@ -1,0 +1,668 @@
+{
+  "version": "2.1.347",
+  "date": "2026-12-14",
+  "parsedAt": "2026-12-15T14:00:08.150Z",
+  "translationStatus": "pending",
+  "entries": [
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps",
+      "translated": "Claude Code가 worktree를 생성한 후, `core.hooksPath`가 `~`로 시작하는 경우 저장소의 git hooks가 더 이상 실행되지 않던 문제를 수정했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once",
+      "translated": "tmux 및 iTerm2 창에서 `←`를 누르거나 `/background`, `/tui`, `/setup-bedrock`, `/setup-vertex`를 실행할 때 팀원이 팀을 이탈하던 문제를 수정했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)",
+      "translated": "`@./`와 같은 경로 목록에서 Windows의 경우 Tab 키를 누르면 목록이 닫히거나, Enter 또는 Tab 키를 누를 때 다른 단어를 덮어쓰거나 유사한 이름의 파일이 선택되던 문제를 수정했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder",
+      "translated": "전체 화면 모드에서 복사한 텍스트에 `@` 및 `/` 메뉴 뒤의 불필요한 줄이 포함되거나, \"Jump to bottom\" 레이블 아래의 단어가 누락되던 문제를 수정했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop",
+      "translated": "창 너비가 좁을 때 `/memory`의 파일 이름과 `/model`의 기본 모델명이 잘리거나, Web Search의 \"don't ask again\" 옵션이 가려지던 문제를 수정했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added company sign-in through device management: set `inferenceIdpOidc` and `ANTHROPIC_BASE_URL` in managed settings, and people sign in through your identity provider with no `apiKeyHelper` script",
+      "translated": "스크린 리더 모드 수정: 백그라운드 세션의 프롬프트에서 Esc 키만 작동하던 문제와 macOS Terminal에서 VoiceOver가 새로운 텍스트를 건너뛰던 문제를 수정했습니다."
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in `claude -p`, if an admin sets `disableDirectMcpSkills` to `false` in managed settings",
+      "translated": "`/design-sync` 실행 시 일부 글꼴, 컴포넌트, 문서가 누락되거나 일부"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_MCP_TASKS=1` turns them off",
+      "translated": "Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_MCP_TASKS=1` turns them off"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`",
+      "translated": "Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and `user:password@` in endpoints",
+      "translated": "Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and `user:password@` in endpoints"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added search to Claude's Artifact tool, so that it can find your artifacts by title",
+      "translated": "Added search to Claude's Artifact tool, so that it can find your artifacts by title"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets",
+      "translated": "Added a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Added a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked",
+      "translated": "Added a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude being told to carry on with its last task and ask you nothing after `/compact`, or when a compaction runs just before your new prompt",
+      "translated": "Fixed Claude being told to carry on with its last task and ask you nothing after `/compact`, or when a compaction runs just before your new prompt"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed auto mode ignoring what you say when it decides what to allow: to a running subagent, in the terminal when you decline a prompt or plan, and, behind gateways, in answer to Claude's questions",
+      "translated": "Fixed auto mode ignoring what you say when it decides what to allow: to a running subagent, in the terminal when you decline a prompt or plan, and, behind gateways, in answer to Claude's questions"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `WebFetch` allow rules not covering pages that Claude reads through a subagent: auto mode reviewed each one, and an `ask` rule for `Agent` made them ask, or fail in `claude -p`",
+      "translated": "Fixed `WebFetch` allow rules not covering pages that Claude reads through a subagent: auto mode reviewed each one, and an `ask` rule for `Agent` made them ask, or fail in `claude -p`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude Code telling you to run `/login` or sign in when a firewall, proxy or organization policy refuses a request (403)",
+      "translated": "Fixed Claude Code telling you to run `/login` or sign in when a firewall, proxy or organization policy refuses a request (403)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Re-authenticate in `/mcp` signing you out of some servers; to revoke the old token, choose Clear authentication first (anthropics/claude-code#113862)",
+      "translated": "Fixed Re-authenticate in `/mcp` signing you out of some servers; to revoke the old token, choose Clear authentication first (anthropics/claude-code#113862)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed MCP tools missing or out of date for a whole session when an HTTP server's first list of them is cut off, or they change while Claude Code loads them",
+      "translated": "Fixed MCP tools missing or out of date for a whole session when an HTTP server's first list of them is cut off, or they change while Claude Code loads them"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed messages from a channel (`--channels`) being lost in the terminal when it sent them before Claude Code had listed its tools",
+      "translated": "Fixed messages from a channel (`--channels`) being lost in the terminal when it sent them before Claude Code had listed its tools"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude --continue` in a worktree opening an old copy of a Claude Desktop conversation, and `/resume` listing a stopped background conversation twice or giving Claude an old `CLAUDE.md`",
+      "translated": "Fixed `claude --continue` in a worktree opening an old copy of a Claude Desktop conversation, and `/resume` listing a stopped background conversation twice or giving Claude an old `CLAUDE.md`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/rewind` leaving agents running that the removed messages had started, and not saying when a file has no usable backup; `--rewind-files` now exits with status 1 if that left nothing restored",
+      "translated": "Fixed `/rewind` leaving agents running that the removed messages had started, and not saying when a file has no usable backup; `--rewind-files` now exits with status 1 if that left nothing restored"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude overwriting saved memories that it hadn't read, or lines that another session had added to `MEMORY.md`",
+      "translated": "Fixed Claude overwriting saved memories that it hadn't read, or lines that another session had added to `MEMORY.md`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Claude deleting or overwriting the wrong cells in Jupyter notebooks whose cells have no IDs",
+      "translated": "Fixed Claude deleting or overwriting the wrong cells in Jupyter notebooks whose cells have no IDs"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed subagents restarting after you stop them if a late message arrives from the Claude app, and \"Send now\" sometimes stopping a subagent instead of moving it to the background",
+      "translated": "Fixed subagents restarting after you stop them if a late message arrives from the Claude app, and \"Send now\" sometimes stopping a subagent instead of moving it to the background"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed subagents being unable to write `.md` files whose names start with report, summary, findings or analysis (anthropics/claude-code#44657, anthropics/claude-code#81475)",
+      "translated": "Fixed subagents being unable to write `.md` files whose names start with report, summary, findings or analysis (anthropics/claude-code#44657, anthropics/claude-code#81475)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed subagents and tools being unable to open images that you send while Claude is working",
+      "translated": "Fixed subagents and tools being unable to open images that you send while Claude is working"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed prices such as `$20` in skills and commands being overwritten by arguments; `$N` is now one digit, so use `$ARGUMENTS[10]` for later ones (anthropics/claude-code#87109)",
+      "translated": "Fixed prices such as `$20` in skills and commands being overwritten by arguments; `$N` is now one digit, so use `$ARGUMENTS[10]` for later ones (anthropics/claude-code#87109)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed plugins in your own `enabledPlugins` settings not loading when they weren't on your computer yet (anthropics/claude-code#76759), and claude.ai plugins never loading in short `claude -p` runs",
+      "translated": "Fixed plugins in your own `enabledPlugins` settings not loading when they weren't on your computer yet (anthropics/claude-code#76759), and claude.ai plugins never loading in short `claude -p` runs"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed sessions with `--plugin-dir`, `--mcp-config` or `--agents` still being refused after an admin removed `disableSideloadFlags` from server-managed settings",
+      "translated": "Fixed sessions with `--plugin-dir`, `--mcp-config` or `--agents` still being refused after an admin removed `disableSideloadFlags` from server-managed settings"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `SessionStart` hooks that append to `CLAUDE_ENV_FILE` adding the same lines at every resume and compaction, which could make every Bash command fail",
+      "translated": "Fixed `SessionStart` hooks that append to `CLAUDE_ENV_FILE` adding the same lines at every resume and compaction, which could make every Bash command fail"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `SessionStart` hook messages not showing after `/clear`, plain text from `mcp_tool` hooks on a prompt not reaching Claude, and plugin `InstructionsLoaded` hooks not running as `claude -p` starts",
+      "translated": "Fixed `SessionStart` hook messages not showing after `/clear`, plain text from `mcp_tool` hooks on a prompt not reaching Claude, and plugin `InstructionsLoaded` hooks not running as `claude -p` starts"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed typing freezing for seconds when a hook's `watchPaths` names a huge folder, or at startup when your keybindings file is very large",
+      "translated": "Fixed typing freezing for seconds when a hook's `watchPaths` names a huge folder, or at startup when your keybindings file is very large"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Enter, pressed to send a message at startup, accepting the offer to try fullscreen instead, which restarted Claude Code and lost the message",
+      "translated": "Fixed Enter, pressed to send a message at startup, accepting the offer to try fullscreen instead, which restarted Claude Code and lost the message"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed every turn failing after `/effort` or a compaction behind a gateway that drops or rewrites effort settings, and turns failing behind LiteLLM when it falls back to an older model",
+      "translated": "Fixed every turn failing after `/effort` or a compaction behind a gateway that drops or rewrites effort settings, and turns failing behind LiteLLM when it falls back to an older model"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed Esc while `/ultrareview` starts saying \"cancelled\" when the review still ran and could bill you; it now stops it, or says that it couldn't",
+      "translated": "Fixed Esc while `/ultrareview` starts saying \"cancelled\" when the review still ran and could bill you; it now stops it, or says that it couldn't"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/cost` and the status line reporting a prompt cache miss that didn't happen after Claude asked the advisor (anthropics/claude-code#114031)",
+      "translated": "Fixed `/cost` and the status line reporting a prompt cache miss that didn't happen after Claude asked the advisor (anthropics/claude-code#114031)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed the red \"Auto-update failed\" line staying until you quit, even after a later update check succeeds",
+      "translated": "Fixed the red \"Auto-update failed\" line staying until you quit, even after a later update check succeeds"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed plan mode in `claude -p` spending turns looking for a tool that isn't there before it gives the plan",
+      "translated": "Fixed plan mode in `claude -p` spending turns looking for a tool that isn't there before it gives the plan"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `claude purge` saying that it deletes memory that it keeps, such as a worktree's; it now warns about what it leaves",
+      "translated": "Fixed `claude purge` saying that it deletes memory that it keeps, such as a worktree's; it now warns about what it leaves"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed a repository's git hooks no longer running after Claude Code makes a worktree, if its `core.hooksPath` starts with `~`",
+      "translated": "Fixed a repository's git hooks no longer running after Claude Code makes a worktree, if its `core.hooksPath` starts with `~`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed teammates in tmux and iTerm2 panes leaving their team when you press `←` there or run `/background`, `/tui`, `/setup-bedrock` or `/setup-vertex`",
+      "translated": "Fixed teammates in tmux and iTerm2 panes leaving their team when you press `←` there or run `/background`, `/tui`, `/setup-bedrock` or `/setup-vertex`"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed path lists such as `@./`: Tab closed the list on Windows, and Enter or Tab could overwrite another word or pick a file with a similar name",
+      "translated": "Fixed path lists such as `@./`: Tab closed the list on Windows, and Enter or Tab could overwrite another word or pick a file with a similar name"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed copied text in fullscreen mode holding extra lines from behind the `@` and `/` menus, or missing words under the \"Jump to bottom\" label",
+      "translated": "Fixed copied text in fullscreen mode holding extra lines from behind the `@` and `/` menus, or missing words under the \"Jump to bottom\" label"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed narrow windows cutting off file names in `/memory` and the default model in `/model`, and hiding \"don't ask again\" for Web Search",
+      "translated": "Fixed narrow windows cutting off file names in `/memory` and the default model in `/model`, and hiding \"don't ask again\" for Web Search"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed screen reader mode: prompts in background sessions took only Esc, and VoiceOver skipped new text in macOS Terminal",
+      "translated": "Fixed screen reader mode: prompts in background sessions took only Esc, and VoiceOver skipped new text in macOS Terminal"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed `/design-sync` leaving out some fonts, components and docs, and cropping some toasts and dialogs",
+      "translated": "Fixed `/design-sync` leaving out some fonts, components and docs, and cropping some toasts and dialogs"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed failed commands being blamed on low inodes when the disk doesn't report how many are free (anthropics/claude-code#113387)",
+      "translated": "Fixed failed commands being blamed on low inodes when the disk doesn't report how many are free (anthropics/claude-code#113387)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed connection failures behind company certificates that limit the IP addresses they cover",
+      "translated": "Fixed connection failures behind company certificates that limit the IP addresses they cover"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Fixed for mods: messages that a compaction hook removed came back on resume, tool calls from some third-party models were lost, and claude.ai connectors asked for a second sign-in",
+      "translated": "Fixed for mods: messages that a compaction hook removed came back on resume, tool calls from some third-party models were lost, and claude.ai connectors asked for a second sign-in"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "macOS: Fixed sandboxed commands taking minutes to start on network and cloud drives when a wildcard `Read` deny rule is set (regression in 2.1.346)",
+      "translated": "macOS: Fixed sandboxed commands taking minutes to start on network and cloud drives when a wildcard `Read` deny rule is set (regression in 2.1.346)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Linux: Fixed Claude Code crashing at startup where a seccomp profile blocks the `personality` system call",
+      "translated": "Linux: Fixed Claude Code crashing at startup where a seccomp profile blocks the `personality` system call"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Remote Control: Fixed a message running though you pressed Stop before Claude started on it, and Claude Desktop and VS Code sessions showing as idle while an auto mode prompt waits",
+      "translated": "Remote Control: Fixed a message running though you pressed Stop before Claude started on it, and Claude Desktop and VS Code sessions showing as idle while an auto mode prompt waits"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Fixed a crash at startup when Astrill VPN is installed",
+      "translated": "Windows: Fixed a crash at startup when Astrill VPN is installed"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Fixed folders and file links opening in an Explorer window that you can't see",
+      "translated": "Windows: Fixed folders and file links opening in an Explorer window that you can't see"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved `/effort` and `ultrathink` on Bedrock, Google Cloud and the Claude apps gateway: with newer models, changing effort keeps the prompt cache, and `ultrathink` runs its turn at xhigh",
+      "translated": "Improved `/effort` and `ultrathink` on Bedrock, Google Cloud and the Claude apps gateway: with newer models, changing effort keeps the prompt cache, and `ultrathink` runs its turn at xhigh"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved reading on Bedrock, Vertex and Foundry, and with telemetry off: Claude opens short PDFs that you @-mention, reads the first 10 pages of long ones, and finds up to 500 files at once",
+      "translated": "Improved reading on Bedrock, Vertex and Foundry, and with telemetry off: Claude opens short PDFs that you @-mention, reads the first 10 pages of long ones, and finds up to 500 files at once"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved compaction on Bedrock, Vertex and Foundry, and with telemetry off: Claude is told which skills were cut short, so that it can load them again",
+      "translated": "Improved compaction on Bedrock, Vertex and Foundry, and with telemetry off: Claude is told which skills were cut short, so that it can load them again"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved mouse use in fullscreen mode: scrollbars, panel close buttons and slider arrows are easier to click",
+      "translated": "Improved mouse use in fullscreen mode: scrollbars, panel close buttons and slider arrows are easier to click"
+    },
+    {
+      "category": "improved",
+      "scope": null,
+      "original": "Improved screen reader mode: headings and quotes say what they are, `/` and `@` say how many suggestions there are, and VoiceOver in macOS Terminal reads each reply once it's finished",
+      "translated": "Improved screen reader mode: headings and quotes say what they are, `/` and `@` say how many suggestions there are, and VoiceOver in macOS Terminal reads each reply once it's finished"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Windows: Improved startup time for projects on mapped network drives",
+      "translated": "Windows: Improved startup time for projects on mapped network drives"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed (breaking) `CLAUDE_CONFIG_DIR`: when it's set, `~/.claude` instructions stop loading. To keep them, add `@~/.claude/CLAUDE.md` to its `CLAUDE.md` and link its `rules` to `~/.claude/rules`",
+      "translated": "Changed (breaking) `CLAUDE_CONFIG_DIR`: when it's set, `~/.claude` instructions stop loading. To keep them, add `@~/.claude/CLAUDE.md` to its `CLAUDE.md` and link its `rules` to `~/.claude/rules`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed (breaking) TLS to refuse trusted root and intermediate certificates that aren't marked as a certificate authority, or that are limited to another use. Reissue them and remove old copies",
+      "translated": "Changed (breaking) TLS to refuse trusted root and intermediate certificates that aren't marked as a certificate authority, or that are limited to another use. Reissue them and remove old copies"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed (breaking) Bash allow rules such as `Bash(rm *)` and `Bash(sed *)` to no longer cover those commands when `xargs` runs them: they now ask, or are refused in `claude -p`",
+      "translated": "Changed (breaking) Bash allow rules such as `Bash(rm *)` and `Bash(sed *)` to no longer cover those commands when `xargs` runs them: they now ask, or are refused in `claude -p`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed (breaking) Agent SDK apps and Claude Code GitHub Actions: read-only Bash commands with shell syntax, such as `$` or brackets, now need the app's permission or a `Bash` allow rule",
+      "translated": "Changed (breaking) Agent SDK apps and Claude Code GitHub Actions: read-only Bash commands with shell syntax, such as `$` or brackets, now need the app's permission or a `Bash` allow rule"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed plan mode to ask you more often before it plans, where what you want is unclear",
+      "translated": "Changed plan mode to ask you more often before it plans, where what you want is unclear"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `/remote-control <message>` to turn Remote Control on and send the message to Claude; to name the session, use `/rename`. `/remote-control off` now turns it off",
+      "translated": "Changed `/remote-control <message>` to turn Remote Control on and send the message to Claude; to name the session, use `/rename`. `/remote-control off` now turns it off"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `claude remote-control --only-plugins claude-science`: root can use it with `--dangerously-skip-sandbox`, it asks about GPUs where there's a job scheduler, and most updates don't make it ask",
+      "translated": "Changed `claude remote-control --only-plugins claude-science`: root can use it with `--dangerously-skip-sandbox`, it asks about GPUs where there's a job scheduler, and most updates don't make it ask"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed a `$N` written after one or two capitals, such as `ID$1`, to stay as written in skills and commands; use `$ARGUMENTS[1]` instead",
+      "translated": "Changed a `$N` written after one or two capitals, such as `ID$1`, to stay as written in skills and commands; use `$ARGUMENTS[1]` instead"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `/logout` and `claude auth logout` to ask MCP servers to revoke recently used logins where possible; some servers also sign you out on your other computers",
+      "translated": "Changed `/logout` and `claude auth logout` to ask MCP servers to revoke recently used logins where possible; some servers also sign you out on your other computers"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `/code-review` with no target to review only the current branch of a Graphite or git-town stack. For all of it: `/code-review origin/main...HEAD plus uncommitted changes`",
+      "translated": "Changed `/code-review` with no target to review only the current branch of a Graphite or git-town stack. For all of it: `/code-review origin/main...HEAD plus uncommitted changes`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed `/code-review`'s findings: ones about security or your `REVIEW.md` are labeled, and \"Important\" is gone, because any finding with no label is important",
+      "translated": "Changed `/code-review`'s findings: ones about security or your `REVIEW.md` are labeled, and \"Important\" is gone, because any finding with no label is important"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed recovery from unexplained 400 errors behind gateways and on Bedrock, Vertex and Foundry: Claude Code retries once, then turns off optional API features until `/clear`",
+      "translated": "Changed recovery from unexplained 400 errors behind gateways and on Bedrock, Vertex and Foundry: Claude Code retries once, then turns off optional API features until `/clear`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed Bedrock, Google Cloud and Claude apps gateway requests to carry one more beta header. If a proxy refuses it, let it through, or drop them all with `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`",
+      "translated": "Changed Bedrock, Google Cloud and Claude apps gateway requests to carry one more beta header. If a proxy refuses it, let it through, or drop them all with `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed the wait for a first response on custom base URLs, gateways, Bedrock, Vertex and Foundry to end at 5 minutes instead of 5 to 6. To wait longer, raise `CLAUDE_STREAM_IDLE_TIMEOUT_MS`",
+      "translated": "Changed the wait for a first response on custom base URLs, gateways, Bedrock, Vertex and Foundry to end at 5 minutes instead of 5 to 6. To wait longer, raise `CLAUDE_STREAM_IDLE_TIMEOUT_MS`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed files that Claude saves from connectors and the web, when you're signed in to Claude: only you can read them on macOS and Linux, and macOS and Windows mark them as downloaded",
+      "translated": "Changed files that Claude saves from connectors and the web, when you're signed in to Claude: only you can read them on macOS and Linux, and macOS and Windows mark them as downloaded"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed Claude's `PATH` for the new `rm` check: if Bazel 8 or earlier rebuilds as you and Claude take turns, set `--action_env=PATH=<your PATH>` and `--host_action_env=PATH=<your PATH>` in its config",
+      "translated": "Changed Claude's `PATH` for the new `rm` check: if Bazel 8 or earlier rebuilds as you and Claude take turns, set `--action_env=PATH=<your PATH>` and `--host_action_env=PATH=<your PATH>` in its config"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed OpenTelemetry `claude_code.llm_request` spans: `gen_ai.request.model` drops the `[1m]` tag, and `gen_ai.response.id` is now the message ID, absent on failed requests",
+      "translated": "Changed OpenTelemetry `claude_code.llm_request` spans: `gen_ai.request.model` drops the `[1m]` tag, and `gen_ai.response.id` is now the message ID, absent on failed requests"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed gateway hint headers: teammates in tmux or iTerm2 panes now send `x-claude-code-request-class: subagent` instead of `main`",
+      "translated": "Changed gateway hint headers: teammates in tmux or iTerm2 panes now send `x-claude-code-request-class: subagent` instead of `main`"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Changed mods to keep routine lines, such as loads and reloads, out of the transcript; failures still show",
+      "translated": "Changed mods to keep routine lines, such as loads and reloads, out of the transcript; failures still show"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Added secret rotation without a restart: the orchestrator picks up a new secret from `--environment-secret-file`",
+      "translated": "Self-hosted runner: Added secret rotation without a restart: the orchestrator picks up a new secret from `--environment-secret-file`"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Added a log warning and two `/metrics` gauges for low memory on Linux, and `connected` and `last_error` in `GET /healthz`, which show why a runner isn't polling",
+      "translated": "Self-hosted runner: Added a log warning and two `/metrics` gauges for low memory on Linux, and `connected` and `last_error` in `GET /healthz`, which show why a runner isn't polling"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Fixed the runner exiting, and stopping all its sessions, when reading one session's output failed",
+      "translated": "Self-hosted runner: Fixed the runner exiting, and stopping all its sessions, when reading one session's output failed"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "Self-hosted runner: Changed (breaking) sessions with `--nested-model-access` and server-managed settings: an older Claude Code started inside one is refused. Update it, or turn the option off",
+      "translated": "Self-hosted runner: Changed (breaking) sessions with `--nested-model-access` and server-managed settings: an older Claude Code started inside one is refused. Update it, or turn the option off"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added a \"Show older messages\" button that brings back earlier messages in reopened compacted sessions and in very long ones",
+      "translated": "[VSCode] Added a \"Show older messages\" button that brings back earlier messages in reopened compacted sessions and in very long ones"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added the `claudeCode.transcriptWidth` setting (narrow, medium or wide) for the new look, which now uses more of a wide tab by default",
+      "translated": "[VSCode] Added the `claudeCode.transcriptWidth` setting (narrow, medium or wide) for the new look, which now uses more of a wide tab by default"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Added to the new look: a Delete button in a chat's session history (anthropics/claude-code#91945), and the minutes left on the prompt cache (anthropics/claude-code#115157)",
+      "translated": "[VSCode] Added to the new look: a Delete button in a chat's session history (anthropics/claude-code#91945), and the minutes left on the prompt cache (anthropics/claude-code#115157)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Claude missing unsaved changes in a file that you",
+      "translated": "[VSCode] Fixed Claude missing unsaved changes in a file that you"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed rewinding code deleting text that you had typed, but not saved, before sending the message",
+      "translated": "[VSCode] Fixed rewinding code deleting text that you had typed, but not saved, before sending the message"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed edits to a proposed diff being lost when you save it right away or the file changes before you accept it, and a slow format on save losing Claude's next edit",
+      "translated": "[VSCode] Fixed edits to a proposed diff being lost when you save it right away or the file changes before you accept it, and a slow format on save losing Claude's next edit"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed reopened conversations missing their later turns after a question or permission prompt that you left unanswered",
+      "translated": "[VSCode] Fixed reopened conversations missing their later turns after a question or permission prompt that you left unanswered"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed turns made in a terminal going missing when you return to the session in the panel, or after Kill Terminal",
+      "translated": "[VSCode] Fixed turns made in a terminal going missing when you return to the session in the panel, or after Kill Terminal"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed `/model` saying that it switched back to the session's first model while prompts kept going to another",
+      "translated": "[VSCode] Fixed `/model` saying that it switched back to the session's first model while prompts kept going to another"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed subagents losing their earlier work (\"No transcript found\") after you fork or rewind a session",
+      "translated": "[VSCode] Fixed subagents losing their earlier work (\"No transcript found\") after you fork or rewind a session"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed Claude being unable to use the Chrome tab that `@browser` opens or that you pick from its list; `/clear` closes that tab unless you picked a page",
+      "translated": "[VSCode] Fixed Claude being unable to use the Chrome tab that `@browser` opens or that you pick from its list; `/clear` closes that tab unless you picked a page"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed @-mention suggestions following links with `search.followSymlinks` off and, in very large folders, missing files or ranking an exact name low",
+      "translated": "[VSCode] Fixed @-mention suggestions following links with `search.followSymlinks` off and, in very large folders, missing files or ranking an exact name low"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed code pasted at the start of a line losing its first line's indentation when you send it",
+      "translated": "[VSCode] Fixed code pasted at the start of a line losing its first line's indentation when you send it"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed renamed sessions getting their old name back after a large message",
+      "translated": "[VSCode] Fixed renamed sessions getting their old name back after a large message"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the microphone button looking ready before it was recording, so that your first words were lost",
+      "translated": "[VSCode] Fixed the microphone button looking ready before it was recording, so that your first words were lost"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed sessions that are working, run a background task or use Remote Control still sending usage events after you turn off VS Code's telemetry setting",
+      "translated": "[VSCode] Fixed sessions that are working, run a background task or use Remote Control still sending usage events after you turn off VS Code's telemetry setting"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed in the new look: text typed under an open prompt vanished from the fifth line on, and Session history and New session were missing from Cursor's side bar",
+      "translated": "[VSCode] Fixed in the new look: text typed under an open prompt vanished from the fifth line on, and Session history and New session were missing from Cursor's side bar"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Fixed the plan link doing nothing in the new look while the plan's tab is open (anthropics/claude-code#116606)",
+      "translated": "[VSCode] Fixed the plan link doing nothing in the new look while the plan's tab is open (anthropics/claude-code#116606)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[VSCode] Improved the new look's speed: opening and switching between long sessions, Find, and the file list after `@`, which now updates as you type",
+      "translated": "[VSCode] Improved the new look's speed: opening and switching between long sessions, Find, and the file list after `@`, which now updates as you type"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added an Owner setting on Team and Enterprise plans that turns off personal cloud environments, so members can start new sessions only in ones shared with the organization",
+      "translated": "[Claude Code on the web] Added an Owner setting on Team and Enterprise plans that turns off personal cloud environments, so members can start new sessions only in ones shared with the organization"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Added a \"Download all\" button for when Claude sends you several files at once in a cloud session",
+      "translated": "[Claude Code on the web] Added a \"Download all\" button for when Claude sends you several files at once in a cloud session"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed an MCP server's form or link request not appearing in your sessions on self-hosted runners, which could leave Claude waiting until it timed out",
+      "translated": "[Claude Code on the web] Fixed an MCP server's form or link request not appearing in your sessions on self-hosted runners, which could leave Claude waiting until it timed out"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed some cloud sessions offering to edit environment settings that couldn't be saved",
+      "translated": "[Claude Code on the web] Fixed some cloud sessions offering to edit environment settings that couldn't be saved"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Claude Code on the web] Fixed scheduled tasks showing a run as completed when it had ended with a question from Claude",
+      "translated": "[Claude Code on the web] Fixed scheduled tasks showing a run as completed when it had ended with a question from Claude"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "[Remote Control] Fixed a disconnected terminal session sometimes looking as if Claude was replying after you sent a message; the page now says messages wait until it reconnects",
+      "translated": "[Remote Control] Fixed a disconnected terminal session sometimes looking as if Claude was replying after you sent a message; the page now says messages wait until it reconnects"
+    }
+  ],
+  "translatedAt": "2026-12-15T14:01:49.710Z",
+  "translationEngine": "mock",
+  "translationProvider": "mock",
+  "translationModel": "",
+  "translationEndpointType": "",
+  "translationCharCount": 14887
+}
