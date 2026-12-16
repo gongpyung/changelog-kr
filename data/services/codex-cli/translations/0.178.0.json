@@ -1,0 +1,1436 @@
+{
+  "version": "0.178.0",
+  "date": "2026-12-15",
+  "parsedAt": "2026-12-16T08:39:03.866Z",
+  "translationStatus": "pending",
+  "entries": [
+    {
+      "category": "added",
+      "scope": null,
+      "original": "New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)",
+      "translated": "모델이 설정되지 않은 적격 개인 및 비즈니스 계정의 경우, 새 채팅의 기본 모델이 GPT-6.3 Astra로 설정됩니다. 저장된 기본 설정을 변경하지 않고 전환하려면 **Try in this thread**를 선택하세요. (#67276, #67370, #67380)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)",
+      "translated": "지원되는 채팅에서 `/goal`을 단독으로 실행한 후 작업을 전송하세요. `/persistent`를 사용하여 Persistent mode를 토글하고, 대기 중일 때도 `Tab`을 사용하여 현재 턴을 제어할 수 있습니다. (#67312, #67313, #67314, #67315)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. (#66826, #66867, #66941, #67294)",
+      "translated": "Windows 사용자는 이제 실험적인 `/agents` 통합을 통해 Cloud chats를 열 수 있습니다. Cloud chats에서 `$`를 입력하여 업로드된 스킬, 내장된 ChatGPT 스킬 또는 설치된 플러그인의 스킬을 선택할 수 있습니다. (#66826, #66867, #66941, #67294)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex. (#66774)",
+      "translated": "실험적 설정을 활성화하거나 Codex를 재시작하지 않고도 로컬 채팅의 `/statusline`에서 커스텀 MCP 푸터를 선택할 수 있습니다. (#66774)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "`/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783)",
+      "translated": "`/status`에서 지원되는 제공업체 및 게이트웨이의 월간 지출액을 확인할 수 있습니다. 지출 한도의 70%와 85%에 도달하면 Codex가 경고를 보냅니다. (#66752, #66772, #66783)"
+    },
+    {
+      "category": "added",
+      "scope": null,
+      "original": "`codex exec --json` reports previously missing tool calls, hook prompts, and subagent activity. It also labels warnings so scripts can distinguish them from errors. (#66906)",
+      "translated": "`codex exec --json`이 이전에는 누락되었던 도구 호출, 훅 프롬프트 및 서브에이전트 활동을 보고합니다. 또한 경고에 라벨을 지정하여 스크립트가 오류와 구분할 수 있도록 합니다. (#66906)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Switching, resuming, or forking chats preserves each chat’s permissions and workspace folders. Codex holds queued prompts if it can’t confirm a permission change after reconnecting. (#67507, #67508, #67511, #67512, #67519)",
+      "translated": "채팅을 전환, 재개 또는 포크할 때 각 채팅의 권한과 워크스페이스 폴더가 유지됩니다. 재연결 후 권한 변경을 확인할 수 없는 경우 Codex는 대기 중인 프롬프트를 보류합니다. (#67507, #67508, #67511, #67512, #67519)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "`codex exec resume` and `codex exec fork` retain the saved model, provider, and reasoning effort unless overridden. Both now append piped input to an explicit prompt. (#66960, #67523)",
+      "translated": "`codex exec resume` 및 `codex exec fork`는 별도로 재설정하지 않는 한 저장된 모델, 제공업체 및 추론 노력을 유지합니다. 이제 두 명령 모두 파이프된 입력을 명시적 프롬프트에 추가합니다. (#66960, #67523)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "`codex exec` waits for an active goal’s follow-up turns before returning the final answer. (#66928)",
+      "translated": "`codex exec`는 최종 답변을 반환하기 전에 활성화된 목표의 후속 턴이 완료될 때까지 기다립니다. (#66928)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Reconnecting to Cloud recovers missed replies and keeps your draft editable. Codex holds messages for review when it can’t tell whether they were delivered. (#67295, #67361)",
+      "translated": "Cloud에 재연결하면 누락된 답장을 복구하고 초안을 편집 가능한 상태로 유지합니다. 메시지 전달 여부를 확인할 수 없는 경우 Codex는 검토를 위해 메시지를 보류합니다. (#67295, #67361)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "Linux and macOS sandboxes keep protected workspace metadata read-only when writable folders overlap. (#66733, #67048, #67096)",
+      "translated": "Linux 및 macOS 샌드박스에서 쓰기 가능한 폴더가 겹칠 때 보호된 워크스페이스 메타데이터를 읽기 전용으로 유지합니다. (#66733, #67048, #67096)"
+    },
+    {
+      "category": "fixed",
+      "scope": null,
+      "original": "On Unix, Codex now stops child processes left behind by local MCP servers during shutdown or after startup fails. (#66779)",
+      "translated": "Unix에서 Codex는 이제 종료 시 또는 시작 실패 후 로컬 MCP 서버가 남긴 자식 프로세스를 중지합니다. (#66779)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "The custom status line guide explains how to check which UI elements a Codex client supports and handle older clients. (#66773)",
+      "translated": "커스텀 상태 표시줄 가이드에서 Codex 클라이언트가 지원하는 UI 요소를 확인하고 이전 버전의 클라이언트를 처리하는 방법을 설명합니다. (#66773)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "The app-server reference shows how to load images and tool output on demand when reading chat history. (#66785, #67260)",
+      "translated": "app-server 레퍼런스에서 채팅 기록을 읽을 때 이미지와 도구 출력을 필요에 따라 로드하는 방법을 보여줍니다. (#66785, #67260)"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "Linux x86-64 musl builds now run on older CPUs that lack AVX or BMI2. (#66998)",
+      "translated": "Linux x86-64 musl 빌드가 이제 AVX 또는 BMI2가 없는 구형 CPU에서도 실행됩니다. (#66998)"
+    },
+    {
+      "category": "changed",
+      "scope": null,
+      "original": "The exec server now handles up to 32 requests per connection concurrently by default. File changes and writes to each process’s standard input still run in order. (#66666, #67159, #67263)",
+      "translated": "exec server는 이제 기본적으로 연결당 최대 32개의 요청을 동시에 처리합니다. 파일 변경 및 각 프로세스의 표준 입력 쓰기는 여전히 순서대로 실행됩니다. (#66666, #67159, #67263)"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66606 Preserve agent messages during hosted turn handoff",
+      "translated": "호스팅된 턴 핸드오프 중 에이전트 메시지 보존"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66608 Bump `aws-config` to 1.8.13",
+      "translated": "`aws-config`를 1.8.13으로 업데이트"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66615 Make exec-server file opens safe to cancel",
+      "translated": "Exec-server의 파일 열기 취소를 안전하게 처리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66620 Share MCP tool call event helpers with resource operations",
+      "translated": "MCP 도구 호출 이벤트 헬퍼를 리소스 작업과 공유"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66624 Make Guardian checkpoint recovery expectations explicit",
+      "translated": "Guardian 체크포인트 복구 기대치를 명시적으로 설정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66626 Resolve network approvals alongside their telemetry outcomes",
+      "translated": "네트워크 승인을 텔레메트리 결과와 함께 처리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66630 Consolidate `view_image` detail and resolution tests",
+      "translated": "`view_image` 상세 정보 및 해상도 테스트 통합"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66631 Expose generated images in thread turn metadata",
+      "translated": "스레드 턴 메타데이터에 생성된 이미지 노출"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66635 Consolidate legacy warning detection in contextual user messages",
+      "translated": "문맥 사용자 메시지의 레거시 경고 감지 로직 통합"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66636 Centralize tool call and output matching in conversation history",
+      "translated": "대화 기록의 도구 호출 및 출력 매칭 로직 중앙화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66637 Use a semaphore to serialize session network approvals",
+      "translated": "세마포어를 사용하여 세션 네트워크 승인 직렬화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66638 Avoid unnecessary clones when filtering tool call metadata",
+      "translated": "도구 호출 메타데이터 필터링 시 불필요한 복제 방지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66639 Normalize unsupported images and audio in one pass",
+      "translated": "지원되지 않는 이미지 및 오디오를 한 번의 패스로 정규화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66640 Keep TUI prompt text readable on tinted backgrounds",
+      "translated": "색조가 있는 배경에서도 TUI 프롬프트 텍스트 가독성 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66644 Route TUI conversations by the selected view's backend",
+      "translated": "선택된 뷰의 백엔드에 따라 TUI 대화 라우팅"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66647 Test that network approval reads wait for session policy commits",
+      "translated": "네트워크 승인 읽기 시 세션 정책 커밋 대기 여부 테스트"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66650 Add metrics for Guardian probe comparisons",
+      "translated": "Guardian 프로브 비교를 위한 메트릭 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66651 Stabilize safety buffering retry confirmation snapshots",
+      "translated": "안전 버퍼링 재시도 확인 스냅샷 안정화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66656 Summarize intermediate activity in turn metadata",
+      "translated": "턴 메타데이터에 중간 활동 요약 정보 포함"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66664 Reject FIFO destinations in exec-server writes and copies",
+      "translated": "Exec-server 쓰기 및 복사 시 FIFO 대상 거부"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66666 Preserve filesystem mutation order in exec-server",
+      "translated": "Exec-server 내 파일 시스템 변경 순서 보존"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66668 Avoid copying command output in unified exec",
+      "translated": "Unified exec 시 명령 출력 복사 방지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66669 Share JSON output handling across multi-agent tools",
+      "translated": "멀티 에이전트 도구 간 JSON 출력 처리 로직 공유"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66672 Reduce path processing when refreshing turn diffs",
+      "translated": "턴 차이(diff) 갱신 시 경로 처리 최적화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66675 Pin Linux sandbox helpers across Codex upgrades",
+      "translated": "Codex 업그레이드 시 Linux 샌드박스 헬퍼 고정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66676 Keep cleaning stale helper directories after an error",
+      "translated": "오류 발생 후에도 오래된 헬퍼 디렉터리 정리 계속 수행"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66678 Expose subagent activity in thread turn metadata",
+      "translated": "스레드 턴 메타데이터에 서브에이전트 활동 노출"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66685 Share Guardian elastic limits across sync review and async scoring",
+      "translated": "동기 리뷰와 비동기 스코어링 간 Guardian 탄력적 제한 공유"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66686 Ignore Git replacement refs in baseline repositories",
+      "translated": "베이스라인 리포지토리에서 Git replacement ref 무시"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66689 Recover rejected config server OAuth grants at startup",
+      "translated": "시작 시 거부된 설정 서버 OAuth 권한 복구"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66691 Report uncollected Code Mode cells as unavailable",
+      "translated": "수집되지 않은 Code Mode 셀을 사용 불가능으로 보고"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66692 Group web search details in one turn metadata record per item",
+      "translated": "웹 검색 세부 정보를 항목당 하나의 턴 메타데이터 레코드로 그룹화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66693 Use a base WebSocket warm-up on cold resume",
+      "translated": "콜드 재개 시 기본 WebSocket 웜업 사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66696 Extract macOS release signing and verification into composite actions",
+      "translated": "MacOS 릴리스 서명 및 검증을 composite actions로 분리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66699 Cache intrinsic height measurements in TUI tree layout",
+      "translated": "TUI 트리 레이아웃의 고유 높이 측정값 캐싱"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66700 Remove JSON size telemetry from MCP binding capture",
+      "translated": "MCP 바인딩 캡처에서 JSON 크기 텔레메트리 제거"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66701 Fall back to native web search when a thread cannot use Search MCP",
+      "translated": "스레드에서 Search MCP를 사용할 수 없는 경우 기본 웹 검색으로 폴백"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66702 Allow Search MCP through local Apps gateways",
+      "translated": "로컬 Apps 게이트웨이를 통한 Search MCP 허용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66707 Update Windows CI setup and filesystem regression tests",
+      "translated": "Windows CI 설정 및 파일 시스템 회귀 테스트 업데이트"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66710 Adopt Apps tool catalog updates during active MCP calls",
+      "translated": "활성 MCP 호출 중 Apps 도구 카탈로그 업데이트 적용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66713 Retry transient WinGet fork sync failures",
+      "translated": "일시적인 WinGet 포크 동기화 실패 재시도"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66714 Dismiss TUI getting-started tips after the first submission",
+      "translated": "첫 제출 후 TUI 시작 팁 닫기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66721 Support Daybreak with command-authenticated model providers",
+      "translated": "명령어로 인증된 모델 제공자에서 Daybreak 지원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66723 Scope `command/exec` workspace writes to the selected project",
+      "translated": "`command/exec` 워크스페이스 쓰기 범위를 선택된 프로젝트로 제한"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66724 Extract request preparation helpers and add prewarm test controls",
+      "translated": "요청 준비 헬퍼를 추출하고 prewarm 테스트 제어 기능 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66725 Add opt-in workspace roots to hook inputs",
+      "translated": "Hook 입력에 선택적 workspace roots 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66731 Cancel one-shot fuzzy file searches on client disconnect",
+      "translated": "클라이언트 연결 해제 시 일회성 fuzzy 파일 검색 취소"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66732 Pass turn and tool call IDs to the time provider",
+      "translated": "Time provider에 turn 및 tool call ID 전달"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66733 Harden sandbox write protections for workspace metadata",
+      "translated": "Workspace 메타데이터에 대한 sandbox 쓰기 보호 강화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66734 Keep filesystem watch cleanup from delaying `SessionEnd` hooks",
+      "translated": "파일 시스템 감시 정리 작업이 `SessionEnd` hook을 지연시키지 않도록 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66735 Add a test-only credential file masker to the network proxy",
+      "translated": "네트워크 프록시에 테스트 전용 자격 증명 파일 마스커 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66736 Preserve native scrollback over SSH with VTE 0.76.0",
+      "translated": "VTE 0.76.0을 사용하는 SSH 연결에서 네이티브 스크롤백 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66737 Use the built-in status line in native Cloud sessions",
+      "translated": "네이티브 Cloud 세션에서 내장 상태 표시줄 사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66738 Honor app-server policy for custom TUI status lines",
+      "translated": "커스텀 TUI 상태 표시줄에 app-server 정책 적용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66740 Add model catalog time budgets for root Persistent turns",
+      "translated": "루트 Persistent turn에 대한 모델 카탈로그 시간 예산 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66742 Revalidate plugin recommendations after initial inventory sync",
+      "translated": "초기 인벤토리 동기화 후 플러그인 추천 재검증"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66743 Reduce filesystem work during skill discovery",
+      "translated": "스킬 탐색 중 파일 시스템 작업 감소"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66744 Discover Search MCP tools for the active model",
+      "translated": "활성 모델에 대한 Search MCP 도구 탐색"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66749 Enforce sandbox mode allowlists for root-write profiles",
+      "translated": "Root-write 프로필에 대해 sandbox 모드 허용 목록 적용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66750 Reuse executor config reads for HTTP MCP discovery",
+      "translated": "HTTP MCP 탐색 시 executor 설정 읽기 재사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66752 Show custom provider monthly spend in the TUI",
+      "translated": "TUI에 커스텀 제공자의 월간 지출 표시"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66753 Resolve image edit paths in the selected environment",
+      "translated": "선택한 환경에서 이미지 편집 경로 확인"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66758 Expose file edits in app-server turn metadata",
+      "translated": "App-server turn 메타데이터에 파일 편집 내용 노출"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66761 Name Cloud threads from their first saved prompt",
+      "translated": "첫 번째로 저장된 프롬프트를 기반으로 Cloud 스레드 이름 지정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66762 Hand off realtime voice between Codex terminals",
+      "translated": "Codex 터미널 간 실시간 음성 핸드오프"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66763 Share resolved TUI keymaps across the composer and editor",
+      "translated": "컴포저와 에디터 간에 해석된 TUI 키맵 공유"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66766 Skip filesystem normalization for exact thread cwd matches",
+      "translated": "스레드 `cwd`가 정확히 일치하는 경우 파일 시스템 정규화 건너뛰기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66770 Trim tool completion payloads when parsing model context",
+      "translated": "모델 컨텍스트 파싱 시 도구 완성 페이로드 트리밍"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66771 Attribute engine timing to sampling on the turn critical path",
+      "translated": "턴 임계 경로의 샘플링에 엔진 타이밍 할당"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66772 Warn about approaching monthly provider spend limits in the TUI",
+      "translated": "TUI에서 월간 제공업체 지출 한도 도달 임박 시 경고 표시"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66773 Version the TUI rendering contract for UI extensions",
+      "translated": "UI 확장을 위한 TUI 렌더링 규약 버전 관리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66774 Enable custom MCP status line providers by default",
+      "translated": "커스텀 MCP 상태 표시줄 프로바이더 기본 활성화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66775 Improve context token estimates for inline audio",
+      "translated": "인라인 오디오의 컨텍스트 토큰 추정치 개선"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66779 Clean up local stdio MCP descendants on Unix",
+      "translated": "Unix에서 로컬 `stdio` MCP 하위 프로세스 정리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66782 Skip MCP startup notifications for ChatGPT mobile remote control",
+      "translated": "ChatGPT 모바일 원격 제어 시 MCP 시작 알림 건너뛰기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66783 Read usage and spend limits from managed gateways",
+      "translated": "관리형 게이트웨이에서 사용량 및 지출 한도 읽기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66784 Honor configured read roots in Windows sandbox setup",
+      "translated": "Windows 샌드박스 설정에서 구성된 읽기 루트 준수"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66785 Defer inline images in app-server thread history lists",
+      "translated": "`app-server` 스레드 기록 목록에서 인라인 이미지 로드 지연"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66789 Preserve subagent and side-chat views across TUI thread switches",
+      "translated": "TUI 스레드 전환 시 서브에이전트 및 사이드 채팅 뷰 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66792 Reuse the first history batch across Agents Overview search edits",
+      "translated": "Agents Overview 검색 편집 시 첫 번째 기록 배치 재사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66793 Fix PID file publication on Windows daemon startup",
+      "translated": "Windows 데몬 시작 시 PID 파일 게시 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66794 Add `g` and `G` navigation to the Agent Command Center",
+      "translated": "Agent Command Center에 `g` 및 `G` 탐색 기능 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66796 Preserve Cloud plugin and connector mentions in the TUI",
+      "translated": "TUI에서 Cloud 플러그인 및 커넥터 멘션 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66798 Expose thread item revisions for cache reuse across resume",
+      "translated": "재개 시 캐시 재사용을 위해 스레드 항목 리비전 노출"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66812 Expose MCP tool calls in app-server turn metadata",
+      "translated": "`app-server` 턴 메타데이터에 MCP 도구 호출 노출"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66818 Let hosts disable app tool preapprovals",
+      "translated": "호스트가 앱 도구 사전 승인을 비활성화할 수 있도록 허용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66826 Support uploaded skill mentions in Cloud TUI threads",
+      "translated": "Cloud TUI 스레드에서 업로드된 스킬 멘션 지원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66830 Fix JSON-RPC response matching in app-server tests",
+      "translated": "`app-server` 테스트의 JSON-RPC 응답 매칭 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66831 Show thread renames immediately in the TUI",
+      "translated": "TUI에서 스레드 이름 변경 사항을 즉시 표시"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66839 Suppress completion reports for standalone subagent compaction",
+      "translated": "독립형 서브에이전트 압축에 대한 완료 보고서 억제"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66848 Keep user input queued in the conditional interrupt test",
+      "translated": "조건부 인터럽트 테스트 중에 사용자 입력을 대기열에 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66860 Queue TUI prompts while switching to Cloud",
+      "translated": "Cloud로 전환하는 동안 TUI 프롬프트를 대기열에 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66867 Enable the experimental Cloud backend in the Windows TUI",
+      "translated": "Windows TUI에서 실험적인 Cloud 백엔드 활성화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66900 Keep the Command Center dock visible while a new session loads",
+      "translated": "새 세션이 로드되는 동안 Command Center 독을 표시 상태로 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66901 Show task startup progress in the Command Center",
+      "translated": "Command Center에 작업 시작 진행 상황 표시"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66903 Batch line scrolling in the TUI transcript",
+      "translated": "TUI 트랜스크립트의 행 스크롤을 일괄 처리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66904 Resolve local `codex exec` sessions by name in session commands",
+      "translated": "세션 명령어에서 로컬 `codex exec` 세션을 이름으로 확인"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66906 Report more tool and sub-agent activity in `codex exec --json`",
+      "translated": "`codex exec --json`에서 더 많은 도구 및 서브에이전트 활동 보고"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66907 Add an opt-in Search MCP preference for local CLI threads",
+      "translated": "로컬 CLI 스레드에 선택형 Search MCP 설정 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66924 Expose tool cards in app-server turn metadata",
+      "translated": "`app-server` 턴 메타데이터에 도구 카드 노출"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66925 Make Guardian direct review preparation explicit",
+      "translated": "Guardian 직접 검토 준비 과정을 명시적으로 변경"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66926 Support guardian review of recorded native agent calls",
+      "translated": "기록된 네이티브 에이전트 호출에 대한 Guardian 검토 지원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66928 Keep codex exec running across active goal turns",
+      "translated": "활성 목표 턴 전반에 걸쳐 `codex exec` 실행 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66931 Classify early app-server exits in daemon startup metrics",
+      "translated": "데몬 시작 메트릭에서 조기 `app-server` 종료 분류"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66932 Add display-only previews for native Cloud threads",
+      "translated": "네이티브 Cloud 스레드에 표시 전용 미리보기 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66934 Retry transient rusty_v8 release asset download failures",
+      "translated": "일시적인 `rusty_v8` 릴리스 에셋 다운로드 실패 시 재시도 수행"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66935 Add plugin metadata for grouped skill catalogs",
+      "translated": "그룹화된 스킬 카탈로그를 위한 플러그인 메타데이터 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66936 Let skills.read open host skills by name",
+      "translated": "`skills.read`가 호스트 스킬을 이름으로 열 수 있도록 허용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66937 Repaint styled spaces exposed by overlapping wide glyphs",
+      "translated": "겹치는 와이드 글리프(wide glyphs)로 인해 노출된 스타일이 적용된 공백 다시 그리기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66941 Support installed plugin skill mentions in Cloud threads",
+      "translated": "Cloud 스레드에서 설치된 플러그인 스킬 멘션 지원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66943 Keep Linux sandbox workloads tied to their launchers",
+      "translated": "Linux 샌드박스 워크로드를 런처와 연결된 상태로 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66947 Add hosted MCP tool cards to turn metadata",
+      "translated": "턴 메타데이터에 호스팅된 MCP 도구 카드 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66951 Hide the safety buffering UI when the server releases buffering",
+      "translated": "서버가 버퍼링을 해제할 때 안전 버퍼링 UI 숨기기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66956 Route policy discovery by ChatGPT account",
+      "translated": "ChatGPT 계정별로 정책 검색 라우팅"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66958 Tell Guardian reviewers not to execute proposed actions",
+      "translated": "Guardian 리뷰어에게 제안된 작업을 실행하지 않도록 안내"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66960 Preserve saved model settings in `codex exec`",
+      "translated": "`codex exec`에서 저장된 모델 설정 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66966 List host skills by name when `skills.read` is available",
+      "translated": "`skills.read`를 사용할 수 있을 때 호스트 스킬을 이름별로 나열"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66968 Broker file-based credentials through the HTTPS proxy",
+      "translated": "HTTPS 프록시를 통해 파일 기반 자격 증명 중계"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66969 Show retry guidance for terminal rate-limit errors",
+      "translated": "최종 속도 제한(rate-limit) 오류에 대한 재시도 안내 표시"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66970 Enable active Tempest review for the TUI",
+      "translated": "TUI용 활성 Tempest 리뷰 활성화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66971 Move default shell detection off the async worker",
+      "translated": "기본 셸 감지 기능을 비동기 워커에서 분리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66972 Reuse discovered skill roots when loading plugins",
+      "translated": "플러그인 로드 시 검색된 스킬 루트 재사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66973 Forward OpenAI credentials through authenticated gateways",
+      "translated": "인증된 게이트웨이를 통해 OpenAI 자격 증명 전달"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66974 Skip rusty_v8 Git submodules in macOS Cargo release builds",
+      "translated": "MacOS Cargo 릴리스 빌드에서 `rusty_v8` Git 서브모듈 건너뛰기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66979 Skip redundant config reloads for repeated feature settings",
+      "translated": "중복된 기능 설정에 대한 불필요한 설정 재로드 건너뛰기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66985 Wait for artifact DNS before uploading macOS release packages",
+      "translated": "MacOS 릴리스 패키지 업로드 전 아티팩트 DNS 대기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66987 Support file credential placeholders in Bearer and Basic auth",
+      "translated": "Bearer 및 Basic 인증에서 파일 자격 증명 플레이스홀더 지원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66989 Add test-only support for grouping prompt catalog skills by plugin",
+      "translated": "프롬프트 카탈로그 스킬을 플러그인별로 그룹화하는 테스트 전용 지원 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66993 Budget prior reviews in the Guardian async scorer",
+      "translated": "Guardian 비동기 스코어러에서 이전 리뷰 예산 할당"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66994 Check managed worktree source trust independently of permissions",
+      "translated": "권한과 독립적으로 관리형 작업 트리 소스 신뢰 여부 확인"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66995 Reuse sandboxed filesystem helpers for read requests",
+      "translated": "읽기 요청 시 샌드박스 파일 시스템 헬퍼 재사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66997 Add plugin filtering to `skills.list`",
+      "translated": "`skills.list`에 플러그인 필터링 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66998 Preserve baseline x86-64 compatibility for Linux musl releases",
+      "translated": "Linux musl 릴리스에 대한 기본 x86-64 호환성 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#66999 Surface gateway spend-limit errors with actionable guidance",
+      "translated": "게이트웨이 지출 한도 오류를 조치 가능한 안내와 함께 표시"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67005 Preview Cloud tasks while opening them from Command Center",
+      "translated": "Command Center에서 Cloud 태스크를 열 때 미리 보기 제공"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67010 Correct the shell output budget descriptions in Code Mode",
+      "translated": "Code Mode의 셸 출력 예산 설명 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67019 Add budgeted rendering for grouped skill catalogs",
+      "translated": "그룹화된 스킬 카탈로그에 대한 예산 기반 렌더링 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67023 Retry Responses WebSockets after an HTTP fallback cooldown",
+      "translated": "HTTP 폴백 쿨다운 후 Responses WebSockets 재시도"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67029 Add support for saving a second ChatGPT login",
+      "translated": "두 번째 ChatGPT 로그인 저장 지원 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67030 Report deferred tools in incremental tool updates",
+      "translated": "증분 도구 업데이트 시 지연된 도구 보고"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67043 Keep Linux sandbox credential files masked across host rotation",
+      "translated": "호스트 교체 시 Linux 샌드박스 자격 증명 파일의 마스킹 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67048 Preserve sandbox metadata protections across temporary write grants",
+      "translated": "일시적인 쓰기 권한 부여 시에도 샌드박스 메타데이터 보호 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67052 Render grouped skill catalogs in World State",
+      "translated": "World State에서 그룹화된 스킬 카탈로그 렌더링"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67057 Trace step preparation timing and candidate selection",
+      "translated": "단계 준비 타이밍 및 후보 선택 추적"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67060 Add retry and exit choices after TUI reconnect failures",
+      "translated": "TUI 재연결 실패 후 재시도 및 종료 옵션 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67066 Share model defaults between Local and Cloud conversations",
+      "translated": "Local 및 Cloud 대화 간 모델 기본값 공유"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67074 Skip speculative WebSocket warmup when a turn arrives first",
+      "translated": "턴(turn)이 먼저 도착할 경우 추측성 WebSocket 워밍업 건너뛰기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67075 Measure first-turn waits for startup WebSocket prewarm",
+      "translated": "시작 시 WebSocket 사전 워밍을 위한 첫 번째 턴 대기 시간 측정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67076 Make the skill catalog layout configurable per model",
+      "translated": "모델별로 스킬 카탈로그 레이아웃을 설정할 수 있도록 개선"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67077 Accept image responses with unknown quality values",
+      "translated": "품질 값을 알 수 없는 이미지 응답 허용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67096 Preserve write restrictions across overlapping Seatbelt grants",
+      "translated": "중첩된 Seatbelt 권한 부여 시 쓰기 제한 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67107 Defer command environment setup to the sandboxed credential-file child",
+      "translated": "명령 환경 설정을 샌드박스 처리된 credential-file 자식 프로세스로 지연"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67125 Forward turn submitter session attribution over Responses WebSockets",
+      "translated": "Responses WebSockets를 통해 턴 제출자 세션 속성 전달"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67130 Keep writable roots visible when sandbox metadata cannot resolve",
+      "translated": "샌드박스 메타데이터를 확인할 수 없을 때 쓰기 가능한 루트 표시 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67139 Wake idle hosted roots on agent messages",
+      "translated": "에이전트 메시지 수신 시 유휴 상태의 호스팅된 루트 활성화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67142 Use stable fixture auth in the Dot image reconnect test",
+      "translated": "Dot 이미지 재연결 테스트에서 안정적인 fixture 인증 사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67159 Preserve stdin write order in exec-server",
+      "translated": "Exec-server에서 stdin 쓰기 순서 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67227 Restore the previous sidebar view after closing a link",
+      "translated": "링크를 닫은 후 이전 사이드바 뷰 복원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67243 Add Bazel schema exporters and analysis-only CI checks",
+      "translated": "Bazel 스키마 내보내기 및 분석 전용 CI 체크 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67245 Box TUI sidebar agent navigation futures",
+      "translated": "TUI 사이드바 에이전트 탐색 futures를 Box 처리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67246 Reuse TUI UI Tree layouts across measurement and repaint",
+      "translated": "측정 및 repaint 시 TUI UI Tree 레이아웃 재사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67248 Allocate TUI row widths up front and verify them against Chromium",
+      "translated": "TUI 행 너비를 미리 할당하고 Chromium을 기준으로 검증"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67257 Use the per-thread store for TUI root session state",
+      "translated": "TUI 루트 세션 상태에 스레드별 저장소 사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67259 Reduce package smoke test work and trim the Bazel V8 checkout",
+      "translated": "패키지 스모크 테스트 작업량 감소 및 Bazel V8 체크아웃 축소"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67260 Support image and output deferral in `thread/items/read`",
+      "translated": "`thread/items/read`에서 이미지 및 출력 지연 처리 지원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67261 Update thread recency when `turn/steer` succeeds",
+      "translated": "`turn/steer` 성공 시 스레드 최신성 업데이트"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67262 Add opt-in Seatbelt protection for credential files",
+      "translated": "자격 증명 파일에 대한 선택형 Seatbelt 보호 기능 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67263 Enable concurrent exec-server requests by default",
+      "translated": "`exec-server` 동시 요청을 기본으로 활성화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67268 Keep visible Cloud threads subscribed across navigation",
+      "translated": "탐색 중에도 표시되는 Cloud 스레드 구독 상태 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67272 Batch Bazel libtest shard selection for Codex CLI suites",
+      "translated": "Codex CLI 스위트용 Bazel libtest 샤드 선택 일괄 처리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67273 Resolve plugin metrics against canonical executor paths",
+      "translated": "표준 실행기 경로를 기준으로 플러그인 메트릭 확인"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67275 Estimate streamed WAV audio tokens from complete frames",
+      "translated": "완료된 프레임을 기반으로 스트리밍된 WAV 오디오 토큰 추정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67276 Add GPT-6.3 Astra to the Codex model catalogs",
+      "translated": "Codex 모델 카탈로그에 GPT-6.3 Astra 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67278 Support fixed dynamic tool catalogs on ephemeral threads",
+      "translated": "휘발성 스레드에서 고정된 동적 도구 카탈로그 지원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67279 Expose item revisions on experimental turn summary pages",
+      "translated": "실험용 턴 요약 페이지에 항목 리비전 노출"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67280 Group login tests by Bazel shard and split large suites across workers",
+      "translated": "로그인 테스트를 Bazel 샤드별로 그룹화하고 대규모 스위트를 워커 간에 분할"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67284 Speed up package smoke builds",
+      "translated": "패키지 스모크 빌드 속도 향상"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67285 Track task roots per TUI thread view",
+      "translated": "TUI 스레드 뷰별 작업 루트 추적"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67286 Extract plugin materialization into a dedicated crate",
+      "translated": "플러그인 구체화 기능을 전용 크레이트로 분리"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67288 Add an extension lifecycle hook for thread reattach",
+      "translated": "스레드 재연결을 위한 확장 프로그램 수명 주기 훅 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67290 Unload idle V2 child threads with only progress observers",
+      "translated": "진행 상황 관찰자만 있는 유휴 V2 하위 스레드 언로드"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67291 Keep TUI subagent navigation state with its task",
+      "translated": "TUI 하위 에이전트 탐색 상태를 해당 작업과 함께 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67292 Require recovery when a sealed realtime handoff is canceled",
+      "translated": "봉인된 실시간 핸드오프 취소 시 복구 요구"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67294 Support built-in ChatGPT skills in Cloud prompts",
+      "translated": "Cloud 프롬프트에서 내장 ChatGPT 스킬 지원"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67295 Preserve transcript continuity when reconnecting to Cloud",
+      "translated": "Cloud 재연결 시 대화 기록의 연속성 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67298 Verify Dot room access against the selected ChatGPT account",
+      "translated": "선택된 ChatGPT 계정을 기준으로 Dot room 접근 권한 확인"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67303 Make model-facing ID maps serializable and share allocation logic",
+      "translated": "모델용 ID 맵을 직렬화 가능하게 변경하고 할당 로직 공유"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67304 Scope inherited Bazel skip filters to two Windows test targets",
+      "translated": "상속된 Bazel 스킵 필터의 범위를 두 개의 Windows 테스트 타겟으로 제한"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67305 Preload visible cloud threads without selecting them",
+      "translated": "선택하지 않은 상태에서 표시되는 클라우드 스레드 미리 로드"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67306 Add per-command revocation for proxy file credentials",
+      "translated": "프록시 파일 자격 증명에 대해 명령어별 권한 취소 기능 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67312 Add a `/persistent` toggle to the TUI",
+      "translated": "TUI에 `/persistent` 토글 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67313 Show persistent turn status and let Tab steer in the TUI",
+      "translated": "TUI에서 지속적인 턴 상태를 표시하고 Tab 키로 조작 가능하게 개선"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67314 Enable persistent mode with `/goal` in the TUI",
+      "translated": "TUI에서 `/goal` 사용 시 지속 모드 활성화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67315 Use persistent mode for goals in eligible new TUI chats",
+      "translated": "적합한 새 TUI 채팅의 목표 설정에 지속 모드 사용"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67320 Replay unfinished items when clients resume a running thread",
+      "translated": "클라이언트가 실행 중인 스레드를 재개할 때 완료되지 않은 항목 다시 재생"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67321 Retry macOS voice release builds on transient GitHub download failures",
+      "translated": "일시적인 GitHub 다운로드 실패 시 macOS 음성 릴리스 빌드 재시도"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67322 Install and remove remote plugin bundles with their receipts",
+      "translated": "영수증(receipts)과 함께 원격 플러그인 번들 설치 및 제거"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67324 Preserve trailing line endings when masking whole credential files",
+      "translated": "자격 증명 파일 전체를 마스킹할 때 마지막 줄 바꿈 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67328 Keep Apps verification prompts open when users steer a turn",
+      "translated": "사용자가 턴을 조작할 때 앱 확인 프롬프트를 열린 상태로 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67337 Initialize `response_tasks` in `ThreadState::default()`",
+      "translated": "`ThreadState::default()`에서 `response_tasks` 초기화"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67338 Defer Statsig setup when account credentials have a refresh failure",
+      "translated": "계정 자격 증명 갱신 실패 시 Statsig 설정 연기"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67347 Exclude parent reasoning ciphertext from Guardian history",
+      "translated": "Guardian 기록에서 상위 추론 암호문 제외"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67348 Validate app-server config overrides and preserve saved daemon toggles",
+      "translated": "App-server 설정 재정의 유효성을 검사하고 저장된 데몬 토글 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67349 Use current chat settings for TUI actions and reload preferences locally",
+      "translated": "TUI 작업에 현재 채팅 설정을 사용하고 로컬에서 환경 설정 다시 로드"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67350 Add 1.5, 3, and 5 MiB bucket boundaries to rollout size histograms",
+      "translated": "배포 크기 히스토그램에 1.5, 3, 5 MiB 버킷 경계 추가"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67352 Update when Guardian requests a rationale for scored reviews",
+      "translated": "Guardian이 점수가 매겨진 리뷰에 대한 근거를 요청하는 시점 업데이트"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67353 Place additional context before `AGENTS.md` instructions",
+      "translated": "`AGENTS.md` 지침 앞에 추가 컨텍스트 배치"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67359 Upgrade `rmcp` to 3.12.1 and preserve MCP client compatibility",
+      "translated": "`rmcp`를 3.12.1로 업그레이드하고 MCP 클라이언트 호환성 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67360 Page older history on demand for preloaded Cloud threads in the TUI",
+      "translated": "TUI에서 미리 로드된 Cloud 스레드의 이전 기록을 필요에 따라 페이징"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67361 Keep TUI drafts editable while connecting to Cloud",
+      "translated": "Cloud에 연결하는 동안 TUI 초안을 편집 가능한 상태로 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67365 Track visible Cloud threads for Command Center subscriptions",
+      "translated": "Command Center 구독을 위해 표시되는 Cloud 스레드 추적"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67370 Offer a thread-only GPT-6.3 Astra trial in the TUI",
+      "translated": "TUI에서 스레드 전용 GPT-6.3 Astra 체험판 제공"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67380 Select TUI model defaults by plan and honor upgrade opt-outs",
+      "translated": "요금제에 따라 TUI 모델 기본값을 선택하고 업그레이드 거부 설정 준수"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67412 Build sandboxed V8 with Bazel for Cargo builds of the Code Mode host",
+      "translated": "Code Mode 호스트의 Cargo 빌드를 위해 Bazel로 샌드박스 처리된 V8 빌드"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67501 Stop inheriting the source turn’s access program for composer predictions",
+      "translated": "Composer 예측 시 소스 턴(turn)의 액세스 프로그램을 상속하지 않도록 수정"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67507 Keep TUI permissions scoped to the active thread",
+      "translated": "TUI 권한 범위를 활성 스레드로 제한"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67508 Preserve saved permissions when switching threads in the TUI",
+      "translated": "TUI에서 스레드 전환 시 저장된 권한 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67511 Preserve saved workspace roots when resuming threads in the TUI",
+      "translated": "TUI에서 스레드 재개 시 저장된 워크스페이스 루트 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67512 Preserve parent permissions and workspace roots in TUI session forks",
+      "translated": "TUI 세션 포크 시 부모 권한 및 워크스페이스 루트 유지"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67519 Preserve saved permissions and verify overrides in `codex fork`",
+      "translated": "`codex fork`에서 저장된 권한을 유지하고 재정의 확인"
+    },
+    {
+      "category": "other",
+      "scope": null,
+      "original": "#67523 Append piped stdin to explicit prompts in `exec resume` and `exec fork`",
+      "translated": "`exec resume` 및 `exec fork`에서 파이프된 stdin을 명시적 프롬프트 뒤에 추가"
+    }
+  ],
+  "translatedAt": "2026-12-16T08:46:14.829Z",
+  "translationEngine": "gemini",
+  "translationProvider": "gemini",
+  "translationModel": "gemini-3-flash-preview",
+  "translationEndpointType": "native",
+  "translationCharCount": 16076
+}
